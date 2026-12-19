@@ -1,0 +1,12 @@
+#!/bin/sh
+# Refuses a commit that adds a private or local-only file, or that deletes .gitignore.
+here=$(dirname "$0")
+if git diff --cached --name-only --diff-filter=D | grep -q -x '\.gitignore'; then
+  echo "BLOCKED: this commit deletes .gitignore, which is what keeps private files out." >&2
+  echo "Undo with:  git reset -q   (your files are not touched)" >&2
+  exit 1
+fi
+git -c core.quotepath=false diff --cached --name-only --diff-filter=ACMR | sh "$here/check-paths.sh" || {
+  echo "Nothing was committed. Undo the staging with:  git reset -q   (your files are not touched)" >&2
+  exit 1
+}

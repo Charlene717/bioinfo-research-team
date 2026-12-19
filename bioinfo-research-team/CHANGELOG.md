@@ -2,6 +2,14 @@
 
 **English** | [繁體中文](CHANGELOG.zh-TW.md)
 
+## 0.7.1 — 2026-12-19
+
+### Added (maintainer tooling; the plugin itself is unchanged)
+- `tools/update_repo.sh` (`git update-from-zip`): updates the repository from a release zip in one step. It unpacks into a temporary folder, never touches untracked files, never copies private files, and stops before committing if anything private or local-only is staged.
+- Git hooks (`pre-commit`, `pre-push`; sources in `tools/git-hooks/`, installed into `.git/hooks/` so they survive even if every tracked file is removed): refuse to commit or push private files (`private/` other than its README and template), old release archives, RStudio files, or the deletion of `.gitignore`.
+- The same exclusions are written to `.git/info/exclude`, so they hold even if `.gitignore` is missing.
+- `LICENSE` at the repository root.
+
 ## 0.7.0 — 2026-12-19
 
 ### Changed

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "bioinfo-research-team",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "description": "A bioinformatics research and publication team: role skills, slash-style workflows, quality gates, trap tests and tested analysis skills (scRNA-seq, bulk RNA-seq, enrichment, multi-omics).",
   "license": "MIT",
   "author": {

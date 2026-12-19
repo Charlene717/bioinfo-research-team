@@ -49,6 +49,16 @@ GitHub 是唯一來源。只修改 `bioinfo-research-team/`；`bioinfo-research-
 4. `git add -A && git commit && git push`。
 5. Claude 帳號：在 Plugins 頁重新整理 marketplace，或上傳 `dist/bioinfo-research-team-claude-<版本>.zip`。`dist/RELEASE.md` 會列出每個檔案該放哪裡。
 
+### 用發布壓縮檔更新 repo（安全流程）
+
+私人檔案放在 plugin 旁邊的 `bioinfo-research-team/private/`，由三層互相獨立的保護擋在 git 之外：`.gitignore`、`.git/info/exclude`，以及 git hook（原始檔在 `tools/git-hooks/`，安裝到 `.git/hooks/`）。要用壓縮檔更新 repo 時，不要手動解壓縮；在 repo 資料夾執行：
+
+```
+git update-from-zip            # 使用 Code_Old_Version/ 裡版本最高的 bioinfo-research-team_repo_v*.zip（這個本機資料夾不會被發布）
+```
+
+它會檢查壓縮檔、替換已追蹤的檔案，只要有私人或僅限本機的檔案被加入提交就拒絕繼續；通過後顯示摘要，你回答 `y` 才提交並推送。剛 clone 下來的 repo 要先執行一次 `cp tools/git-hooks/* .git/hooks/` 和 `git config alias.update-from-zip '!sh tools/update_repo.sh'` 開啟保護。
+
 ## Repo 結構
 
 ```
@@ -57,7 +67,7 @@ GitHub 是唯一來源。只修改 `bioinfo-research-team/`；`bioinfo-research-
 ├── .agents/plugins/marketplace.json  ChatGPT／Codex 的 marketplace 設定
 ├── bioinfo-research-team/            Claude plugin 本體（唯一來源）：agents/、skills/、hooks/、scripts/、tests/
 ├── bioinfo-research-team-chatgpt/    ChatGPT／Codex 版（自動產生，不要直接改）
-├── tools/                            sync_account_skills.py、build_chatgpt_plugin.py、build_release.py
+├── tools/                            sync_account_skills.py、build_chatgpt_plugin.py、build_release.py、update_repo.sh、git-hooks/
 ├── README.md · README.zh-TW.md       本頁（英文／中文）
 └── .gitignore                        擋住 private/ 與本機 R 檔案，不讓它們進 repo
 ```

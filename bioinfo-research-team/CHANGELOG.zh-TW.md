@@ -2,6 +2,14 @@
 
 [English](CHANGELOG.md) | **繁體中文**
 
+## 0.7.1 — 2026-12-19
+
+### 新增（維護者工具；plugin 本身沒有變動）
+- `tools/update_repo.sh`（`git update-from-zip`）：一個步驟從發布壓縮檔更新 repo。它先解壓縮到暫存資料夾，不會動到未追蹤的檔案，不會複製私人檔案，只要有私人或僅限本機的檔案被加入提交就會在提交前停止。
+- git hook（`pre-commit`、`pre-push`；原始檔在 `tools/git-hooks/`，安裝到 `.git/hooks/`，所以即使所有已追蹤的檔案都被移除也仍然有效）：拒絕提交或推送私人檔案（`private/` 裡除了 README 和範本以外的檔案）、舊的發布壓縮檔、RStudio 檔案，也拒絕刪除 `.gitignore`。
+- 同樣的排除規則會寫進 `.git/info/exclude`，所以即使 `.gitignore` 不見也仍然有效。
+- repo 最外層加上 `LICENSE`。
+
 ## 0.7.0 — 2026-12-19
 
 ### 變更

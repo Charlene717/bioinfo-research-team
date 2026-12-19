@@ -49,6 +49,16 @@ GitHub is the single source of truth. Edit only `bioinfo-research-team/`; `bioin
 4. `git add -A && git commit && git push`.
 5. Claude account: refresh the marketplace on the Plugins page, or upload `dist/bioinfo-research-team-claude-<version>.zip`. `dist/RELEASE.md` lists what goes where.
 
+### Updating the repository from a release zip (safe path)
+
+Private files live next to the plugin in `bioinfo-research-team/private/` and are kept out of git by three independent layers: `.gitignore`, `.git/info/exclude`, and git hooks (kept in `tools/git-hooks/`, installed into `.git/hooks/`). To update the repository from a zip, do not unpack it by hand; run, in the repository folder:
+
+```
+git update-from-zip            # highest-version bioinfo-research-team_repo_v*.zip in Code_Old_Version/ (a local folder that is never published)
+```
+
+It checks the zip, replaces the tracked files, refuses to continue if a private or local-only file is staged, shows a summary, and commits and pushes after you answer `y`. On a fresh clone, turn the protections on once with `cp tools/git-hooks/* .git/hooks/` and `git config alias.update-from-zip '!sh tools/update_repo.sh'`.
+
 ## Repository layout
 
 ```
@@ -57,7 +67,7 @@ GitHub is the single source of truth. Edit only `bioinfo-research-team/`; `bioin
 ├── .agents/plugins/marketplace.json  ChatGPT / Codex marketplace entry
 ├── bioinfo-research-team/            the Claude plugin (source of truth): agents/, skills/, hooks/, scripts/, tests/
 ├── bioinfo-research-team-chatgpt/    ChatGPT / Codex edition (generated; do not edit)
-├── tools/                            sync_account_skills.py, build_chatgpt_plugin.py, build_release.py
+├── tools/                            sync_account_skills.py, build_chatgpt_plugin.py, build_release.py, update_repo.sh, git-hooks/
 ├── README.md · README.zh-TW.md       this page
 └── .gitignore                        keeps private/ and local R files out of the repository
 ```

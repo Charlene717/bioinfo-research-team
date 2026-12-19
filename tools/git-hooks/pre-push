@@ -1,0 +1,12 @@
+#!/bin/sh
+# Refuses a push if any commit being pushed contains or adds a private or local-only file.
+here=$(dirname "$0")
+zero=0000000000000000000000000000000000000000
+while read local_ref local_sha remote_ref remote_sha; do
+  [ "$local_sha" = "$zero" ] && continue
+  if [ "$remote_sha" = "$zero" ] || ! git cat-file -e "$remote_sha" 2>/dev/null; then range="$local_sha"; else range="$remote_sha..$local_sha"; fi
+  { git -c core.quotepath=false ls-tree -r --name-only "$local_sha"
+    git -c core.quotepath=false log --format= --name-only --diff-filter=ACMR $range; } | sort -u | sh "$here/check-paths.sh" || {
+    echo "Nothing was pushed." >&2; exit 1; }
+done
+exit 0
