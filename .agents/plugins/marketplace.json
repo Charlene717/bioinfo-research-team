@@ -1,0 +1,12 @@
+{
+  "name": "bioinfo-research-team",
+  "interface": { "displayName": "Bioinfo Research Team" },
+  "plugins": [
+    {
+      "name": "bioinfo-research-team",
+      "source": { "source": "local", "path": "./bioinfo-research-team-chatgpt" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Research"
+    }
+  ]
+}

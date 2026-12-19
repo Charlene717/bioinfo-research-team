@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bioinfo-research-team",
+  "version": "0.7.0",
+  "description": "A bioinformatics research and publication team: role skills, slash-style workflows, quality gates, trap tests and tested analysis skills (scRNA-seq, bulk RNA-seq, enrichment, multi-omics).",
+  "license": "MIT",
+  "author": {
+    "name": "Chia-Jung Chang"
+  },
+  "repository": "https://github.com/Charlene717/bioinfo-research-team",
+  "keywords": [
+    "bioinformatics",
+    "single-cell",
+    "rna-seq",
+    "reproducibility",
+    "research"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Bioinfo Research Team"
+      }
+    }
+  }
+}

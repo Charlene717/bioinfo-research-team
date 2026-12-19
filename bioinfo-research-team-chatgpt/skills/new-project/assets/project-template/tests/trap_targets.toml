@@ -1,0 +1,28 @@
+# Connect the project's OWN analysis code to the trap tests (tests/test_traps.py).
+# Each entry is a shell command template; the test fills in the placeholders and
+# reads the output file. Any language works (Rscript, python, bash).
+# Leave an entry empty ("") until the code exists: its test is then SKIPPED and
+# reported as "not connected" -- the biostatistician treats an unconnected trap
+# for a primary analysis as a finding.
+
+# Pseudobulk / bulk differential expression.
+#   {counts}  TSV, first column "gene", one column per sample (raw counts)
+#   {sheet}   TSV with columns sample_id, group  (group levels: ctrl, case)
+#   {out}     write TSV with columns gene, log2FC, padj   (case vs ctrl)
+# example: de = "Rscript analysis/lib/de_cli.R {counts} {sheet} {out}"
+de = ""
+
+# Condition test starting from CELL-level data (must aggregate to samples itself).
+#   {counts}  TSV, first column "gene", one column per cell
+#   {meta}    TSV with columns cell_id, sample_id, group
+#   {out}     write TSV with columns gene, log2FC, padj
+de_from_cells = ""
+
+# Cell-type proportions per sample.
+#   {cells}   TSV with columns cell_id, sample_id, cell_type, qc_pass (True/False)
+#   {out}     write TSV with columns sample_id, cell_type, proportion
+proportions = ""
+
+# Read a table with the project's I/O helper and write it back unchanged.
+#   {table} input TSV   {out} output TSV
+roundtrip = ""

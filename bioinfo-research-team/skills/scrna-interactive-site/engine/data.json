@@ -1,0 +1,20 @@
+{
+  "tables": {
+    "ds_overview": {
+      "cols": ["dataset", "cells", "donors"],
+      "rows": [["GSE111111", 120345, 28], ["GSE222222", 98210, 24], ["GSE333333", 143900, 31]]
+    },
+    "de_results": {
+      "cols": ["cell_type", "gene", "log2FC", "padj", "baseMean"],
+      "rows": [
+        ["Fibroblast", "COL1A1",  1.82, 0.0000041, 420.5],
+        ["Fibroblast", "CTHRC1",  2.41, 0.0000002, 88.2],
+        ["Fibroblast", "COL1A1",   0.76, 0.012,     210.9],
+        ["Fibroblast", "SFRP2",  -1.05, 0.004,     65.3],
+        ["Macrophage", "SPP1",    2.95, 0.0000001, 980.1],
+        ["Macrophage", "COL1A1",   1.12, 0.0008,    305.7],
+        ["Macrophage", "FABP4",  -2.30, 0.0000015, 1204.0]
+      ]
+    }
+  }
+}

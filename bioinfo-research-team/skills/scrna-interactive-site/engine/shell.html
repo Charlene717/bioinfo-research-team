@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>scRNA-seq interactive results</title>
+<style>
+:root{--bg:#f5f6f8;--card:#fff;--ink:#1b2230;--ink2:#48506180;--ink3:#4a5263;--mute:#8a92a3;--line:#e2e5eb;
+--acc:#12566b;--acc2:#1a7f8c;--ipf:#e07b1f;--ctl:#1f5f4a;--up:#c0392b;--dn:#2b6cb0;--hi:#fff6cf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC","Segoe UI",Arial,sans-serif;font-size:14px;line-height:1.55}
+header{background:#0f3d49;color:#fff;padding:9px 18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;position:sticky;top:0;z-index:30}
+header h1{font-size:16px;margin:0;font-weight:600;flex:1;min-width:230px}
+header .sub{font-size:12px;color:#a8c6cb;font-weight:400;display:block;margin-top:1px}
+nav{display:flex;gap:3px;flex-wrap:wrap}
+nav button{background:transparent;color:#cde0e3;border:1px solid transparent;border-radius:6px;padding:5px 11px;font-size:13.5px;cursor:pointer;font-family:inherit}
+nav button.on{background:#fff;color:#0f3d49;font-weight:600}
+nav button:hover:not(.on){border-color:#4d7d87}
+.lang{background:#fff;color:#0f3d49;border:0;border-radius:6px;padding:5px 10px;cursor:pointer;font-weight:600;font-size:13px;font-family:inherit}
+main{max-width:1380px;margin:0 auto;padding:16px 18px 70px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:15px 16px;margin-bottom:15px}
+.card h2{font-size:15.5px;margin:0 0 3px}
+.card h3{font-size:13.5px;margin:14px 0 6px;color:var(--ink3)}
+.sub2{color:var(--ink3);font-size:12.8px;margin:0 0 10px}
+.note{color:var(--mute);font-size:12px;margin:6px 0 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:9px}
+.tile{border:1px solid var(--line);border-radius:8px;padding:9px 11px;background:#fcfdfd}
+.tile b{display:block;font-size:21px;font-weight:600;line-height:1.25}
+.tile span{color:var(--ink3);font-size:12.3px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+@media(max-width:980px){.g2,.g3{grid-template-columns:1fr}}
+table{border-collapse:collapse;width:100%;font-size:12.8px}
+th,td{border-bottom:1px solid var(--line);padding:4px 7px;text-align:left;white-space:nowrap}
+th{position:sticky;top:0;background:#eef1f4;cursor:pointer;user-select:none;font-weight:600;font-size:12.2px;z-index:2}
+th:hover{background:#e3e8ed}
+th.num,td.num{text-align:right;font-variant-numeric:tabular-nums}
+tbody tr:hover{background:#f2f8f9}
+.tw{max-height:460px;overflow:auto;border:1px solid var(--line);border-radius:8px}
+.ctl{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:9px 0}
+.ctl label{font-size:12.8px;color:var(--ink3);display:flex;gap:5px;align-items:center}
+input,select{font:inherit;font-size:12.8px;border:1px solid #c7cdd6;border-radius:6px;padding:4px 7px;background:#fff;font-family:inherit}
+input[type=search]{min-width:190px}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:6px;padding:5px 11px;cursor:pointer;font-size:12.8px;font-family:inherit}
+.btn.g{background:#fff;color:var(--acc);border:1px solid var(--acc)}
+.btn:hover{filter:brightness(1.12)}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
+.chip{border:1px solid var(--line);background:#fafbfc;border-radius:12px;padding:2px 9px;font-size:12px;cursor:pointer}
+.chip.on,.chip:hover{border-color:var(--acc);color:var(--acc);background:#eaf3f4}
+.legend{display:flex;gap:13px;flex-wrap:wrap;font-size:12.2px;color:var(--ink3);margin:5px 0 2px;align-items:center}
+.sw{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+svg{display:block;max-width:100%}
+.up{color:var(--ipf)}.dn{color:var(--ctl)}
+.sig{font-weight:700}
+.pill{display:inline-block;padding:0 6px;border-radius:9px;font-size:11.5px;border:1px solid var(--line);background:#f7f8fa;color:var(--ink3)}
+.tipbox{position:fixed;pointer-events:none;background:#1b2230;color:#fff;padding:5px 8px;border-radius:6px;font-size:12px;z-index:60;opacity:0;transition:opacity .08s;max-width:300px;white-space:pre-line}
+.empty{color:var(--mute);font-size:12.5px;padding:14px;text-align:center}
+.scrollx{overflow-x:auto}
+code{background:#f0f2f5;border-radius:4px;padding:0 4px;font-size:12px}
+ul.tight{margin:6px 0;padding-left:18px}ul.tight li{margin:2px 0}
+</style>
+</head>
+<body>
+<header>
+  <h1 id="ttl"> <span class="sub" id="sttl"></span></h1>
+  <nav id="nav"></nav>
+  <button class="lang" id="langBtn">EN</button>
+</header>
+<main id="app"></main>
+<div class="tipbox" id="tip"></div>
+
+<script id="data" type="application/json">/*__DATA__*/</script>
+<script>
+"use strict";
+const RAW = JSON.parse(document.getElementById('data').textContent);
+const DB = RAW.tables;
+const UMAP = RAW.umap || null;
+function b64bytes(s){ const b = atob(s), a = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); return a; }
+function b64u16(s){ const b = b64bytes(s); return new Uint16Array(b.buffer, b.byteOffset, b.length >> 1); }
+/* 稀疏基因表現量：索引用 LEB128 存「相鄰間距」，值用 u8。
+   展開成長度 n 的 Uint8Array（沒出現的細胞就是 0）。 */
+function b64sparse(iS, vS, n){
+  const ib = b64bytes(iS), vb = b64bytes(vS), out = new Uint8Array(n);
+  let p = 0, acc = 0, sh = 0, pos = -1, k = 0;
+  while (p < ib.length){
+    const c = ib[p++];
+    acc |= (c & 127) << sh;
+    if (c & 128){ sh += 7; continue; }
+    pos += acc; acc = 0; sh = 0;
+    if (pos >= 0 && pos < n) out[pos] = vb[k];
+    k++;
+  }
+  return out;
+}
+let LANG = 'zh';
+
+
+/* ---------------- i18n ----------------
+   整份網頁的中英文字串都放這裡，畫圖的程式只寫 t('key')，不要寫死中文。
+   zh 與 en 的 key 必須一一對應；少掉的 key 會原樣印出 key 名稱。
+   分頁名稱放在 tabs.<分頁 key>，和 TABS 陣列的 key 一致。      */
+const L = {
+ zh:{
+  title:'單細胞轉錄體分析結果', sub:'（副標：資料集數、細胞數、捐贈者數）',
+  tabs:{ov:'總覽與品管', umap:'UMAP', de:'差異表現', enr:'富集分析', gene:'基因查詢'},
+
+  /* 通用 */
+  filter:'篩選', rows:'列', showing:'顯示', all:'全部', none:'沒有符合的資料',
+  download:'下載 CSV', dlCsv:'下載資料（CSV）', dlFail:'下載失敗，請改用瀏覽器的另存。',
+  dpTable:'實際數字', dpRows:'{n} 列',
+  gene:'基因', pop:'細胞群', cond:'條件', ipf:'疾病組', ctl:'對照',
+  dataset:'資料集', cells:'細胞數', donors:'捐贈者', types:'細胞型別',
+  padj:'校正後 p 值', lfc:'log2 倍數變化', nsig:'未達顯著', donor:'捐贈者',
+  up:'疾病組上升', down:'疾病組下降', dir:'方向', metric:'量測', level:'標註層級',
+
+  /* 範例分頁用到的字串；換成自己的內容 */
+  ovH:'研究概況', ovS:'統計單位是捐贈者，不是細胞。', ovDsH:'各資料集的細胞數',
+  deH:'差異表現（火山圖）', deS:'橫軸 log2 倍數變化、縱軸 −log10 校正後 p 值。',
+  deNote:'pseudobulk DESeq2，以捐贈者為單位。'
+ },
+ en:{
+  title:'Single-cell transcriptome results', sub:'(subtitle: datasets, cells, donors)',
+  tabs:{ov:'Overview & QC', umap:'UMAP', de:'Differential expression', enr:'Enrichment', gene:'Gene lookup'},
+
+  filter:'Filter', rows:'rows', showing:'showing', all:'All', none:'No matching rows',
+  download:'Download CSV', dlCsv:'Download data (CSV)', dlFail:'Download failed; use the browser Save as instead.',
+  dpTable:'The numbers', dpRows:'{n} rows',
+  gene:'Gene', pop:'Population', cond:'Condition', ipf:'Disease', ctl:'Control',
+  dataset:'Dataset', cells:'Cells', donors:'Donors', types:'Cell types',
+  padj:'adjusted p', lfc:'log2 fold change', nsig:'not significant', donor:'Donor',
+  up:'Up in disease', down:'Down in disease', dir:'Direction', metric:'Value', level:'Annotation level',
+
+  ovH:'Study overview', ovS:'The unit of analysis is the donor, not the cell.', ovDsH:'Cells per dataset',
+  deH:'Differential expression (volcano)', deS:'x is log2 fold change, y is -log10 adjusted p.',
+  deNote:'Pseudobulk DESeq2, the donor as the unit.'
+ }
+};
+
+const t = k => { const d = L[LANG]; return k.split('.').reduce((o, p) => (o || {})[p], d) ?? k; };
+
+/* ---------------- data helpers ---------------- */
+function T(k){ return DB[k] || {cols:[], rows:[]}; }
+function objs(k){
+  const d = T(k); if (d._o) return d._o;
+  d._o = d.rows.map(r => { const o = {}; d.cols.forEach((c, i) => o[c] = r[i]); return o; });
+  return d._o;
+}
+const uniq = (a) => [...new Set(a)].filter(v => v !== null && v !== undefined && v !== '');
+const by = (arr, f) => { const m = new Map(); arr.forEach(x => { const k = f(x); if (!m.has(k)) m.set(k, []); m.get(k).push(x); }); return m; };
+function fmt(v, d){
+  if (v === null || v === undefined || v === '') return '';
+  if (typeof v !== 'number') return String(v);
+  if (v === 0) return '0';
+  const a = Math.abs(v);
+  if (d === undefined && Number.isInteger(v) && a < 1e9) return v.toLocaleString();
+  if (a < 1e-3 || a >= 1e6) return v.toExponential(1);
+  return v.toFixed(d === undefined ? (a < 1 ? 3 : a < 100 ? 2 : 0) : d);
+}
+function niceStep(range){
+  if (!isFinite(range) || range <= 0) return 1;
+  const raw = range / 4, mag = Math.pow(10, Math.floor(Math.log10(raw))), n = raw / mag;
+  return (n <= 1 ? 1 : n <= 2 ? 2 : n <= 2.5 ? 2.5 : n <= 5 ? 5 : 10) * mag;
+}
+function quantile(s, q){ if (!s.length) return NaN; const a = [...s].sort((x, y) => x - y); const p = (a.length - 1) * q, lo = Math.floor(p), hi = Math.ceil(p); return lo === hi ? a[lo] : a[lo] + (a[hi] - a[lo]) * (p - lo); }
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* ---------------- tooltip ---------------- */
+const tipEl = document.getElementById('tip');
+function tipOn(e, html){ tipEl.textContent = html; tipEl.style.opacity = 1; tipMove(e); }
+function tipMove(e){ const p = 14; let x = e.clientX + p, y = e.clientY + p;
+  if (x + tipEl.offsetWidth > innerWidth) x = e.clientX - tipEl.offsetWidth - p;
+  if (y + tipEl.offsetHeight > innerHeight) y = e.clientY - tipEl.offsetHeight - p;
+  tipEl.style.left = x + 'px'; tipEl.style.top = y + 'px'; }
+function tipOff(){ tipEl.style.opacity = 0; }
+function hover(el, text){ el.addEventListener('mouseenter', e => tipOn(e, text)); el.addEventListener('mousemove', tipMove); el.addEventListener('mouseleave', tipOff); }
+
+/* ---------------- generic table ---------------- */
+function tableEl(data, opt){
+  opt = opt || {};
+  const cols = opt.cols || data.cols;
+  const ci = cols.map(c => data.cols.indexOf(c));
+  let rows = data.rows.slice();
+  if (opt.where) rows = rows.filter(opt.where);
+  const wrap = document.createElement('div');
+  const bar = document.createElement('div'); bar.className = 'ctl';
+  const q = document.createElement('input'); q.type = 'search'; q.placeholder = t('filter');
+  const cnt = document.createElement('span'); cnt.className = 'note'; cnt.style.margin = '0';
+  /* 列數少的時候不放篩選框：整張表一眼就看得完，搜尋框只是佔位子。
+     門檻可用 opt.filterMin 覆寫；設 opt.filter:false 可強制不放。 */
+  const FILTER_MIN = opt.filterMin === undefined ? 9 : opt.filterMin;
+  const showFilter = opt.filter !== false && rows.length >= FILTER_MIN;
+  if (showFilter) bar.appendChild(q);
+  bar.appendChild(cnt);
+  if (opt.extraControls) opt.extraControls.forEach(c => bar.appendChild(c));
+  const tw = document.createElement('div'); tw.className = 'tw';
+  const tb = document.createElement('table');
+  tw.appendChild(tb); wrap.appendChild(bar); wrap.appendChild(tw);
+  let sortCol = opt.sort ? cols.indexOf(opt.sort) : -1, sortDir = opt.desc === false ? 1 : -1;
+  const isNum = ci.map(i => data.rows.some(r => typeof r[i] === 'number'));
+  function draw(){
+    const term = q.value.trim().toLowerCase();
+    let rs = rows;
+    if (term) rs = rs.filter(r => ci.some(i => String(r[i] ?? '').toLowerCase().includes(term)));
+    if (sortCol >= 0){
+      const i = ci[sortCol];
+      rs = rs.slice().sort((a, b) => {
+        const x = a[i], y = b[i];
+        if (x === null || x === undefined || x === '') return 1;
+        if (y === null || y === undefined || y === '') return -1;
+        return (typeof x === 'number' && typeof y === 'number') ? (x - y) * sortDir : String(x).localeCompare(String(y)) * sortDir;
+      });
+    }
+    const cap = opt.limit || 600;
+    const shown = rs.slice(0, cap);
+    cnt.textContent = rs.length + ' ' + t('rows') + (rs.length > cap ? ' · ' + t('showing') + ' ' + cap : '');
+    let h = '<thead><tr>' + cols.map((c, k) => '<th class="' + (isNum[k] ? 'num' : '') + '">' + esc(opt.labels && opt.labels[c] || c) + (sortCol === k ? (sortDir < 0 ? ' ▾' : ' ▴') : '') + '</th>').join('') + '</tr></thead><tbody>';
+    h += shown.map(r => '<tr>' + ci.map((i, k) => {
+      let v = r[i];
+      if (opt.cell && opt.cell[cols[k]]) return opt.cell[cols[k]](v, r);
+      return '<td class="' + (isNum[k] ? 'num' : '') + '">' + esc(fmt(v)) + '</td>';
+    }).join('') + '</tr>').join('');
+    h += '</tbody>';
+    if (!shown.length) h = '<tbody><tr><td class="empty">' + t('none') + '</td></tr></tbody>';
+    tb.innerHTML = h;
+    tb.querySelectorAll('th').forEach((th, k) => th.onclick = () => { if (sortCol === k) sortDir = -sortDir; else { sortCol = k; sortDir = -1; } draw(); });
+  }
+  q.addEventListener('input', draw); draw();
+  return wrap;
+}
+
+/* ---------------- SVG primitives ---------------- */
+const NS = 'http://www.w3.org/2000/svg';
+function svg(w, h){ const s = document.createElementNS(NS, 'svg'); s.setAttribute('viewBox', '0 0 ' + w + ' ' + h); s.setAttribute('width', '100%'); s.style.maxWidth = w + 'px'; return s; }
+function el(tag, attrs, parent){ const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+function txt(p, x, y, s, o){ const e = el('text', Object.assign({x, y, 'font-size': 11, fill: '#4a5263'}, o || {}), p); e.textContent = s; return e; }
+function axisX(p, x0, x1, y, lo, hi, label, ticks){
+  el('line', {x1: x0, x2: x1, y1: y, y2: y, stroke: '#c7cdd6'}, p);
+  const n = ticks || 5;
+  for (let i = 0; i <= n; i++){
+    const v = lo + (hi - lo) * i / n, x = x0 + (x1 - x0) * i / n;
+    el('line', {x1: x, x2: x, y1: y, y2: y + 4, stroke: '#c7cdd6'}, p);
+    txt(p, x, y + 15, fmt(v, Math.abs(hi - lo) < 3 ? 1 : 0), {'text-anchor': 'middle', 'font-size': 10});
+  }
+  if (label) txt(p, (x0 + x1) / 2, y + 30, label, {'text-anchor': 'middle', 'font-size': 11});
+}
+function heatColor(v, max){ if (v === null || isNaN(v)) return '#eef0f3'; const f = Math.max(0, Math.min(1, v / max)); const c = [[247, 251, 249], [150, 198, 180], [31, 95, 74]];   /* 對照＝墨綠 */ const i = f < .5 ? 0 : 1, g = f < .5 ? f * 2 : (f - .5) * 2; const a = c[i], b = c[i + 1]; return 'rgb(' + a.map((x, k) => Math.round(x + (b[k] - x) * g)).join(',') + ')'; }
+function divColor(v, max){ const f = Math.max(-1, Math.min(1, v / max)); if (f >= 0) return 'rgb(' + [255 - 63 * f, 255 - 196 * f, 255 - 212 * f].map(Math.round).join(',') + ')'; const g = -f; return 'rgb(' + [255 - 212 * g, 255 - 147 * g, 255 - 79 * g].map(Math.round).join(',') + ')'; }
+
+/* forest plot: items [{label, est, lo, hi, sig, n}] */
+function forest(items, opt){
+  opt = opt || {};
+  const padL = opt.padL || 150, w = opt.w || 640, rowH = opt.rowH || 20, h = items.length * rowH + 64;
+  const rightW = opt.right ? 30 : 0;
+  const s = svg(w, h);
+  const vals = items.flatMap(d => [d.lo, d.hi, d.est]).filter(v => typeof v === 'number' && isFinite(v));
+  let lo = opt.lo !== undefined ? opt.lo : Math.min(...vals, 0);
+  let hi = opt.hi !== undefined ? opt.hi : Math.max(...vals, 0);
+  const pad = (hi - lo) * .08 || .5; lo -= pad; hi += pad;
+  const x0 = padL, x1 = w - 28 - rightW;
+  let X;
+  if (opt.symlog){
+    /* 和簡報一樣：±opt.symlog 以內是線性，之外用對數壓縮，大效應才不會把小效應壓扁 */
+    const c0 = opt.symlog, cap = Math.max(Math.abs(lo), Math.abs(hi), c0 * 2), lin = .42;
+    const f = v => { const a = Math.min(Math.abs(v), cap), s = v < 0 ? -1 : 1;
+      return a <= c0 ? s * (a / c0) * lin
+                     : s * (lin + (1 - lin) * Math.log10(a / c0) / Math.log10(cap / c0)); };
+    const mid = (x0 + x1) / 2, half = (x1 - x0) / 2;
+    X = v => mid + f(v) * half;
+    opt._ticks = [-cap, -c0, 0, c0, cap];
+  } else {
+    X = v => x0 + (v - lo) / (hi - lo) * (x1 - x0);
+  }
+  el('line', {x1: X(0), x2: X(0), y1: 14, y2: items.length * rowH + 18, stroke: '#aab2bd', 'stroke-dasharray': '3 3'}, s);
+  /* 0 的虛線（和簡報一樣） */
+  el('line', {x1: X(0), x2: X(0), y1: 16, y2: items.length * rowH + 22,
+              stroke: '#9fb0bd', 'stroke-dasharray': '3 3'}, s);
+  items.forEach((d, i) => {
+    const y = 26 + i * rowH;
+    txt(s, padL - 8, y + 4, d.label, {'text-anchor': 'end', 'font-size': 11.5, fill: '#1b2230'});
+    if (typeof d.est !== 'number' || !isFinite(d.est)) return;
+    /* 合併效應那張照簡報用深色；單純效應量的森林圖才用正紅負藍 */
+    const col = opt.diamond ? '#123a4a' : (d.est >= 0 ? 'var(--up)' : 'var(--dn)');
+    if (isFinite(d.lo) && isFinite(d.hi)) el('line', {x1: X(d.lo), x2: X(d.hi), y1: y, y2: y, stroke: col, 'stroke-width': 1.6}, s);
+    /* 逐資料集的點（簡報正文那張的彩色小點） */
+    if (d.dots && d.dots.length) d.dots.forEach(p2 => {
+      if (typeof p2.v !== 'number' || !isFinite(p2.v)) return;
+      const dc = el('circle', {cx: X(p2.v), cy: y, r: 2.6, fill: p2.c || '#8a92a3',
+                               'fill-opacity': .95, stroke: '#fff', 'stroke-width': .6}, s);
+      hover(dc, (d.label || '') + '\n' + (p2.tip || fmt(p2.v)));
+    });
+    let c;
+    if (opt.diamond){
+      /* 合併效應用菱形，和簡報一致：實心＝通過 BH，空心＝未達 */
+      const cx = X(d.est), r = 5;
+      c = el('polygon', {points: [cx, y - r, cx + r, y, cx, y + r, cx - r, y].join(' '),
+        fill: d.sig ? '#123a4a' : '#fff', stroke: '#123a4a', 'stroke-width': 1.5}, s);
+    } else {
+      c = el('circle', {cx: X(d.est), cy: y, r: 4.2, fill: d.sig ? col : '#fff', stroke: col, 'stroke-width': 1.6}, s);
+    }
+    hover(c, d.label + '\n' + t('lfc') + ' ' + fmt(d.est) + (isFinite(d.lo) ? '  [' + fmt(d.lo) + ', ' + fmt(d.hi) + ']' : '') + (d.extra ? '\n' + d.extra : ''));
+    if (opt.right && d.right !== undefined && d.right !== '')
+      txt(s, w - 6, y + 4, String(d.right), {'text-anchor': 'end', 'font-size': 10.5,
+        fill: d.rightHot ? '#b45309' : '#9aa3ad', 'font-weight': d.rightHot ? 700 : 400});
+  });
+  if (opt.right) txt(s, w - 6, 14, opt.right, {'text-anchor': 'end', 'font-size': 10, fill: 'var(--mute)'});
+  if (opt.symlog){
+    /* 自訂刻度：−cap、−c、0、c、cap */
+    const yA = items.length * rowH + 22;
+    el('line', {x1: x0, x2: x1, y1: yA, y2: yA, stroke: '#c7cdd6'}, s);
+    opt._ticks.forEach(v => {
+      const x = X(v);
+      el('line', {x1: x, x2: x, y1: yA, y2: yA + 4, stroke: '#c7cdd6'}, s);
+      txt(s, x, yA + 15, fmt(v), {'text-anchor': 'middle', 'font-size': 10});
+    });
+    txt(s, (x0 + x1) / 2, yA + 30, opt.xlabel || t('lfc'),
+        {'text-anchor': 'middle', 'font-size': 10.5, fill: '#6b7280'});
+  } else {
+    axisX(s, padL, w - 28 - rightW, items.length * rowH + 22, lo, hi, opt.xlabel || t('lfc'));
+  }
+  return s;
+}
+
+/* box + jitter: groups [{label, values, color}] */
+function boxes(groups, opt){
+  opt = opt || {};
+  const w = opt.w || 700, padL = 56, padB = opt.padB || 74, h = (opt.h || 260) + padB;
+  const s = svg(w, h);
+  const all = groups.flatMap(g => (g.values || []).concat(g.stats ? [g.stats.mn, g.stats.mx] : []))
+                    .filter(v => typeof v === 'number' && isFinite(v));
+  let hi = Math.max(...all, 0), lo = opt.lo !== undefined ? opt.lo : Math.min(...all, 0);
+  if (hi === lo) hi = lo + 1;
+  const step = niceStep(hi - lo);
+  hi = Math.ceil(hi / step) * step; lo = Math.floor(lo / step) * step;
+  const plotH = h - padB - 14;
+  const Y = v => 14 + plotH - (v - lo) / (hi - lo) * plotH;
+  for (let v = lo; v <= hi + 1e-9; v += step){
+    const y = Y(v);
+    el('line', {x1: padL, x2: w - 10, y1: y, y2: y, stroke: '#eef0f3'}, s);
+    txt(s, padL - 6, y + 3.5, fmt(Math.abs(v) < 1e-9 ? 0 : v), {'text-anchor': 'end', 'font-size': 10});
+  }
+  if (opt.ylabel) txt(s, 13, 14 + plotH / 2, opt.ylabel, {'text-anchor': 'middle', 'font-size': 10.5, fill: '#6b7280', transform: 'rotate(-90 13 ' + (14 + plotH / 2) + ')'});
+  /* opt.pair = 每一組裡有幾個盒（通常 2：對照、疾病組）。
+     同一組的盒靠在一起，不同組之間留一段距離。 */
+  const P = Math.max(1, opt.pair || 1);
+  const nSlot = Math.ceil(groups.length / P);
+  const slotW = (w - padL - 14) / nSlot;
+  const inner = P > 1 ? Math.min(slotW * .34, 30) : 0;
+  const bw = slotW;
+  groups.forEach((g, i) => {
+    const si = Math.floor(i / P), mi = i % P;
+    const cx = padL + slotW * (si + .5) + (mi - (P - 1) / 2) * inner;
+    const bwi = P > 1 ? Math.max(5, Math.min(13, inner * .42)) : Math.min(26, slotW * .42);
+    const vs = g.values.filter(v => typeof v === 'number' && isFinite(v));
+    const col = g.color || 'var(--acc2)';
+    if (!vs.length && g.stats){
+      /* 來源只給五數綜合（沒有逐一捐贈者的點）時就照畫，盒與鬚一樣是真的分布 */
+      const S = g.stats;
+      el('line', {x1: cx, x2: cx, y1: Y(S.mx), y2: Y(S.mn), stroke: '#aab2bd'}, s);
+      el('line', {x1: cx - bwi * .6, x2: cx + bwi * .6, y1: Y(S.mx), y2: Y(S.mx), stroke: '#aab2bd'}, s);
+      el('line', {x1: cx - bwi * .6, x2: cx + bwi * .6, y1: Y(S.mn), y2: Y(S.mn), stroke: '#aab2bd'}, s);
+      const rc = el('rect', {x: cx - bwi, y: Y(S.q3), width: bwi * 2, height: Math.max(1, Y(S.q1) - Y(S.q3)),
+                             fill: col, 'fill-opacity': .18, stroke: col}, s);
+      hover(rc, g.label + '\nn = ' + S.n + '\nmax ' + fmt(S.mx) + '\nQ3 ' + fmt(S.q3) +
+                '\nmedian ' + fmt(S.med) + '\nQ1 ' + fmt(S.q1) + '\nmin ' + fmt(S.mn));
+      el('line', {x1: cx - bwi, x2: cx + bwi, y1: Y(S.med), y2: Y(S.med), stroke: col, 'stroke-width': 2}, s);
+    }
+    if (vs.length){
+      const q1 = quantile(vs, .25), med = quantile(vs, .5), q3 = quantile(vs, .75);
+      el('line', {x1: cx, x2: cx, y1: Y(Math.min(...vs)), y2: Y(Math.max(...vs)), stroke: '#aab2bd'}, s);
+      el('rect', {x: cx - bwi, y: Y(q3), width: bwi * 2, height: Math.max(1, Y(q1) - Y(q3)), fill: col, 'fill-opacity': .18, stroke: col}, s);
+      el('line', {x1: cx - bwi, x2: cx + bwi, y1: Y(med), y2: Y(med), stroke: col, 'stroke-width': 2}, s);
+      vs.forEach((v, k) => {
+        const jx = cx + ((k * 2654435761 % 1000) / 1000 - .5) * bwi * 1.5;
+        const c = el('circle', {cx: jx, cy: Y(v), r: 2.2, fill: col, 'fill-opacity': .55}, s);
+        if (g.names) hover(c, g.label + '\n' + g.names[k] + ': ' + fmt(v));
+      });
+    }
+    if (P > 1){
+      /* 組內只標條件（小字、正立），組名標在整組的中間 */
+      txt(s, cx, h - padB + 12, g.short || g.label,
+          {'text-anchor': 'middle', 'font-size': 9.5, fill: col});
+      if (mi === P - 1){
+        const gx = padL + slotW * (si + .5);
+        const lab = txt(s, gx, h - padB + 28, g.group || '',
+          {'text-anchor': 'end', 'font-size': 10.5,
+           transform: 'rotate(-32 ' + gx + ' ' + (h - padB + 28) + ')'});
+        if (g.sub) hover(lab, g.sub);
+      }
+    } else {
+      const lab = txt(s, cx, h - padB + 14, g.label, {'text-anchor': 'end', 'font-size': 10.5, transform: 'rotate(-38 ' + cx + ' ' + (h - padB + 14) + ')'});
+      if (g.sub) hover(lab, g.sub);
+    }
+  });
+  el('line', {x1: padL, x2: w - 10, y1: 14 + plotH, y2: 14 + plotH, stroke: '#c7cdd6'}, s);
+  return s;
+}
+
+/* heatmap: rows[], cols[], get(r,c) -> number|null */
+/* 疾病組用暖色、對照用冷色，兩張並排時一眼分得開。
+   opt.pal: 'ipf' 暖色 | 'ctl' 冷色（預設） */
+function heatColorWarm(v, max){
+  if (v === null || isNaN(v)) return '#eef0f3';
+  const f = Math.max(0, Math.min(1, v / max));
+  const c = [[255, 250, 242], [244, 190, 126], [196, 106, 12]];   /* 疾病組＝橘 */
+  const i = f < .5 ? 0 : 1, g = f < .5 ? f * 2 : (f - .5) * 2;
+  const a = c[i], b = c[i + 1];
+  return 'rgb(' + a.map((x, k) => Math.round(x + (b[k] - x) * g)).join(',') + ')';
+}
+function heatScale(opt){
+  return opt && opt.pal === 'ipf' ? heatColorWarm : heatColor;
+}
+function heat(rowsL, colsL, get, opt){
+  opt = opt || {};
+  const cw = opt.cw || 34, ch = opt.ch || 20, padL = opt.padL || 150, padT = opt.padT || 76;
+  const w = padL + colsL.length * cw + 14, h = padT + rowsL.length * ch + 10 + (opt.xlab || opt.ylab ? 6 : 0);
+  const s = svg(w, h);
+  let max = opt.max;
+  if (max === undefined){ max = 0; rowsL.forEach(r => colsL.forEach(c => { const v = get(r, c); if (typeof v === 'number' && isFinite(v)) max = Math.max(max, Math.abs(v)); })); max = max || 1; }
+  colsL.forEach((c, j) => txt(s, padL + cw * (j + .5), padT - 6, c, {'text-anchor': 'start', 'font-size': 10.5, transform: 'rotate(-55 ' + (padL + cw * (j + .5)) + ' ' + (padT - 6) + ')'}));
+  rowsL.forEach((r, i) => {
+    txt(s, padL - 7, padT + ch * (i + .65), r, {'text-anchor': 'end', 'font-size': 11});
+    colsL.forEach((c, j) => {
+      const v = get(r, c);
+      const rect = el('rect', {x: padL + cw * j + .5, y: padT + ch * i + .5, width: cw - 1, height: ch - 1,
+        fill: v === null || v === undefined || isNaN(v) ? '#f4f6f8' : (opt.diverging ? divColor(v, max) : heatScale(opt)(v, max)), stroke: '#fff'}, s);
+      if (v !== null && v !== undefined && !isNaN(v)) hover(rect, r + ' → ' + c + '\n' + (opt.vlabel || t('tipVal')) + ': ' + fmt(v));
+    });
+  });
+  /* 軸標註：縱軸在左上、橫軸在右上，講清楚誰是 sender、誰是 receiver */
+  if (opt.ylab) txt(s, 4, padT - 10, opt.ylab, {'font-size': 11, 'font-weight': 600, fill: 'var(--ink3)'});
+  if (opt.xlab) txt(s, padL + colsL.length * cw + 10, padT + 4, opt.xlab,
+                    {'font-size': 11, 'font-weight': 600, fill: 'var(--ink3)', 'text-anchor': 'end'});
+  const by0 = padT + rowsL.length * ch + 14, bx = padL, bwid = Math.min(150, colsL.length * cw);
+  for (let i = 0; i < 40; i++){
+    const f = i / 39, v = opt.diverging ? (f * 2 - 1) * max : f * max;
+    el('rect', {x: bx + bwid * f, y: by0, width: bwid / 39 + .6, height: 8,
+      fill: opt.diverging ? divColor(v, max) : heatScale(opt)(v, max)}, s);
+  }
+  txt(s, bx, by0 + 19, opt.diverging ? fmt(-max) : '0', {'font-size': 9.5});
+  txt(s, bx + bwid, by0 + 19, fmt(max), {'text-anchor': 'end', 'font-size': 9.5});
+  txt(s, bx + bwid + 8, by0 + 7, opt.vlabel || '', {'font-size': 10});
+  s.setAttribute('viewBox', '0 0 ' + w + ' ' + (by0 + 26));
+  s.style.maxWidth = w + 'px';
+  return s;
+}
+
+/* ───── fcGrid：簡報正文 p26 那張「四個 TIMP × 各細胞型」的 log2FC 方格圖 ─────
+   每格寫出 log2FC；黑框＝該細胞型內 BH padj < 0.05；灰字＝未達顯著；斜線＝無法檢定。
+   rows: [{label, cells:[{v, sig, testable}]}]，cols: 欄名 */
+function fcGrid(rows, cols, opt){
+  opt = opt || {};
+  const cw = opt.cw || 62, ch = opt.ch || 19, padL = opt.padL || 132, padT = opt.padT || 20;
+  const w = padL + cols.length * cw + 6, h = padT + rows.length * ch + 4;
+  const s = svg(w, h);
+  const max = opt.max || 1;
+  /* 斜線底紋（無法檢定） */
+  const defs = el('defs', {}, s);
+  const pid = 'hatch' + Math.random().toString(36).slice(2, 7);
+  const pat = el('pattern', {id: pid, width: 5, height: 5, patternUnits: 'userSpaceOnUse',
+                             patternTransform: 'rotate(45)'}, defs);
+  el('rect', {width: 5, height: 5, fill: '#fff'}, pat);
+  el('line', {x1: 0, y1: 0, x2: 0, y2: 5, stroke: '#c8ced6', 'stroke-width': 1.4}, pat);
+  cols.forEach((c, j) => {
+    const x = padL + cw * (j + .5);
+    if (opt.rotate) txt(s, x, padT - 6, c, {'text-anchor': 'start', 'font-size': 10.5,
+      'font-weight': 600, fill: 'var(--ink)', transform: 'rotate(-55 ' + x + ' ' + (padT - 6) + ')'});
+    else txt(s, x, padT - 6, c, {'text-anchor': 'middle', 'font-size': 11, 'font-weight': 700, fill: 'var(--ink)'});
+  });
+  rows.forEach((r, i) => {
+    txt(s, padL - 7, padT + ch * (i + .72), r.label, {'text-anchor': 'end', 'font-size': 11});
+    r.cells.forEach((d, j) => {
+      const x = padL + cw * j + 1, y = padT + ch * i + 1, cww = cw - 2, chh = ch - 2;
+      if (!d || !d.testable){
+        el('rect', {x: x, y: y, width: cww, height: chh, fill: 'url(#' + pid + ')', stroke: '#e6e9ee'}, s);
+        return;
+      }
+      const rect = el('rect', {x: x, y: y, width: cww, height: chh, fill: divColor(d.v, max),
+        stroke: d.sig ? '#1b2430' : '#e6e9ee', 'stroke-width': d.sig ? 1.6 : 1}, s);
+      hover(rect, r.label + ' · ' + cols[j] + '\nlog2FC ' + fmt(d.v) +
+                  '\npadj ' + fmt(d.padj) + (d.sig ? '（顯著）' : '') +
+                  (d.n ? '\n捐贈者 對照 ' + d.n[0] + ' / 疾病 ' + d.n[1] : ''));
+      txt(s, x + cww / 2, y + chh * .76, (d.v >= 0 ? '+' : '') + d.v.toFixed(2),
+          {'text-anchor': 'middle', 'font-size': 10.5,
+           'font-weight': d.sig ? 700 : 400,
+           fill: d.sig ? '#111827' : '#9aa3ad'});
+    });
+  });
+  s.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
+  s.style.maxWidth = w + 'px';
+  return s;
+}
+
+/* 分組的標記基因氣泡圖，和主簡報的標記圖同一種畫法：
+   基因照 panel 分成一塊一塊，左邊是灰底的分組標籤；大小＝表現該基因的細胞比例，顏色＝跨細胞型的 z。
+   groups: [{panel, genes:[...]}]；cols: [{key, label, group}]，group 變了就畫一條分隔線。 */
+function panelBubble(groups, cols, get, opt){
+  opt = opt || {};
+  const cw = opt.cw || 46, ch = opt.ch || 20, padL = opt.padL || 250, padT = opt.padT || 14;
+  const gapY = 12, labW = opt.labW || 160;
+  const rows = [];
+  groups.forEach((g, gi) => {
+    if (gi) rows.push({sp: true});
+    g.genes.forEach((gn, i) => rows.push({gene: gn, panel: g.panel, first: i === 0, n: g.genes.length}));
+  });
+  const botH = opt.botH || 120;
+  const w = padL + cols.length * cw + 20, h = padT + rows.length * ch + botH;
+  const s = svg(w, h);
+  const yOf = i => padT + i * ch;
+  /* 分組的灰底區塊與標籤 */
+  rows.forEach((r, i) => {
+    if (r.sp || !r.first) return;
+    const y0 = yOf(i) + 1, hh = r.n * ch - 2;
+    el('rect', {x: padL - labW - 18, y: y0, width: labW, height: hh, fill: '#eceef1', rx: 2}, s);
+    const lines = [];
+    let cur = '';
+    const maxCh = Math.floor(labW / 7.2);
+    String(r.panel).split(' ').forEach(wd => {
+      if ((cur + ' ' + wd).trim().length > maxCh && cur){ lines.push(cur); cur = wd; }
+      else cur = (cur ? cur + ' ' : '') + wd;
+    });
+    if (cur) lines.push(cur);
+    const y1 = y0 + hh / 2 + 4 - (lines.length - 1) * 7;
+    lines.forEach((ln, k) => txt(s, padL - labW - 10, y1 + k * 14, ln,
+      {'font-size': 11, 'font-weight': 700, fill: '#2b3440'}));
+  });
+  /* 欄的分隔線（例如纖維母與周細胞之間） */
+  cols.forEach((c, j) => {
+    if (j && c.group !== cols[j - 1].group)
+      el('line', {x1: padL + cw * j - cw / 2 + 2, x2: padL + cw * j - cw / 2 + 2,
+                  y1: padT, y2: yOf(rows.length), stroke: '#6b7280', 'stroke-width': 1.6}, s);
+  });
+  /* 列的細線 */
+  rows.forEach((r, i) => {
+    if (r.sp) return;
+    el('line', {x1: padL - 14, x2: padL + cols.length * cw - cw / 2, y1: yOf(i) + ch / 2, y2: yOf(i) + ch / 2,
+                stroke: '#f1f3f6'}, s);
+    txt(s, padL - 22, yOf(i) + ch / 2 + 4, r.gene, {'text-anchor': 'end', 'font-size': 11});
+  });
+  /* 氣泡 */
+  const maxAbs = opt.max || 2;
+  rows.forEach((r, i) => {
+    if (r.sp) return;
+    cols.forEach((c, j) => {
+      const d = get(r.gene, c.key);
+      if (!d) return;
+      const cx = padL + cw * j, cy = yOf(i) + ch / 2;
+      const rad = 2 + Math.sqrt(Math.max(0, Math.min(1, d.size))) * (ch / 2 - 1.5);
+      const ci = el('circle', {cx: cx, cy: cy, r: rad, fill: divColor(d.val, maxAbs),
+                               stroke: 'rgba(0,0,0,.12)', 'stroke-width': .6}, s);
+      hover(ci, r.gene + ' · ' + c.label + '\n' + (opt.vlabel || 'z') + ' ' + fmt(d.val) +
+                '\n' + (opt.slabel || '%') + ' ' + fmt(d.size * 100, 1) + '%' + (d.extra ? '\n' + d.extra : ''));
+    });
+  });
+  /* 欄標籤（斜放，顏色依分組） */
+  const yB = yOf(rows.length) + 8;
+  cols.forEach((c, j) => {
+    const x = padL + cw * j;
+    txt(s, x, yB, c.label, {'text-anchor': 'end', 'font-size': 10.5,
+      fill: c.color || 'var(--ink)', transform: 'rotate(-55 ' + x + ' ' + yB + ')'});
+  });
+  s.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
+  s.style.maxWidth = w + 'px';
+  return s;
+}
+
+/* 主題 × 細胞類方格表（＝主簡報正文 p48）。
+   rows: [{theme, label, group, groupLabel, cells:[{n, padj, low}|null]}]
+   cols: [{label, dir}]；顏色＝該格最顯著詞條的 padj，疾病組紅、對照藍 */
+function themeGrid(rows, cols, opt){
+  opt = opt || {};
+  const cw = opt.cw || 58, ch = opt.ch || 21, padL = opt.padL || 300, padT = opt.padT || 56;
+  const gapAt = opt.gapAt || 4;            /* 第幾欄之後拉開（上升／下降之間） */
+  const gapW = 16;
+  const xOf = j => padL + cw * j + (j >= gapAt ? gapW : 0);
+  const w = xOf(cols.length) + 6, h = padT + rows.length * ch + 10;
+  const s = svg(w, h);
+  const PMIN = opt.pmin || 1e-10;
+  const shade = (padj, dir) => {
+    const p = Math.max(padj || 1, 1e-300);
+    const f = Math.min(1, Math.max(0, Math.log10(0.05 / p) / Math.log10(0.05 / PMIN)));
+    const a = .12 + .78 * f;
+    return dir === 'up' ? 'rgba(176,56,40,' + a + ')' : 'rgba(42,86,126,' + a + ')';
+  };
+  /* 兩個方向的標頭 */
+  if (opt.headUp){
+    const x0 = xOf(0), x1 = xOf(gapAt) - gapW;
+    txt(s, (x0 + x1) / 2, 14, opt.headUp, {'text-anchor': 'middle', 'font-size': 12.5, 'font-weight': 700, fill: '#b03828'});
+    el('line', {x1: x0, x2: x1, y1: 20, y2: 20, stroke: '#b03828', 'stroke-width': 1.6}, s);
+    const x2 = xOf(gapAt), x3 = xOf(cols.length);
+    txt(s, (x2 + x3) / 2, 14, opt.headDn, {'text-anchor': 'middle', 'font-size': 12.5, 'font-weight': 700, fill: '#2a567e'});
+    el('line', {x1: x2, x2: x3, y1: 20, y2: 20, stroke: '#2a567e', 'stroke-width': 1.6}, s);
+  }
+  cols.forEach((c, j) => String(c.label).split('\n').forEach((ln, k, arr) =>
+    txt(s, xOf(j) + cw / 2, padT - 26 - (arr.length - 1 - k) * 12, ln,
+        {'text-anchor': 'middle', 'font-size': 11.5, 'font-weight': 700, fill: 'var(--ink)'})));
+  if (opt.topRows) opt.topRows.forEach((tr, k) => {
+    txt(s, padL - 8, padT - 26 + 14 * (k + 1), tr.label,
+        {'text-anchor': 'end', 'font-size': 10.5, 'font-weight': tr.bold ? 700 : 400, fill: tr.bold ? 'var(--ink)' : 'var(--mute)'});
+    tr.values.forEach((v, j) => txt(s, xOf(j) + cw / 2, padT - 26 + 14 * (k + 1), String(v),
+      {'text-anchor': 'middle', 'font-size': 10.5, 'font-weight': tr.bold ? 700 : 400, fill: tr.bold ? 'var(--ink)' : 'var(--mute)'}));
+  });
+  /* 主題群的左側括號 */
+  let i0 = 0;
+  rows.forEach((r, i) => {
+    const last = (i === rows.length - 1) || rows[i + 1].group !== r.group;
+    if (last){
+      const yA = padT + ch * i0 + 2, yB = padT + ch * (i + 1) - 2;
+      if (r.group !== 'OTHER'){
+        const gx = opt.gx || 150;
+        el('line', {x1: gx, x2: gx, y1: yA, y2: yB, stroke: '#c7cdd6', 'stroke-width': 1.4}, s);
+        /* 長的主題群名稱折成兩行，免得被畫面左緣切掉 */
+        const maxCh = Math.max(3, Math.floor((gx - 10) / 11.5));
+        const lines = [];
+        let cur = '';
+        for (const ch of r.groupLabel){
+          if (cur.length >= maxCh){ lines.push(cur); cur = ''; }
+          cur += ch;
+        }
+        if (cur) lines.push(cur);
+        const y0 = (yA + yB) / 2 + 4 - (lines.length - 1) * 7;
+        lines.forEach((ln, k) => txt(s, gx - 8, y0 + k * 14, ln,
+          {'text-anchor': 'end', 'font-size': 11, 'font-weight': 700, fill: 'var(--mute)'}));
+      }
+      el('line', {x1: opt.gx || 150, x2: xOf(cols.length), y1: yB + 1, y2: yB + 1, stroke: '#edf0f4'}, s);
+      i0 = i + 1;
+    }
+    txt(s, padL - 8, padT + ch * i + ch * .7, r.label, {'text-anchor': 'end', 'font-size': 11.5});
+    r.cells.forEach((d, j) => {
+      const x = xOf(j), y = padT + ch * i;
+      if (!d || !d.n){
+        txt(s, x + cw / 2, y + ch * .72, '·', {'text-anchor': 'middle', 'font-size': 12, fill: '#aeb6c0'});
+        return;
+      }
+      const rect = el('rect', {x: x + 1, y: y + 1.5, width: cw - 2, height: ch - 4,
+        fill: shade(d.padj, cols[j].dir), stroke: 'none', rx: 2}, s);
+      const strong = d.padj <= 1e-6;
+      hover(rect, r.label + ' · ' + cols[j].label + '（' + (cols[j].dir === 'up' ? t('tgUp') : t('tgDn')) + '）' +
+        '\n' + t('tgNTerm') + ' ' + d.n + '\n' + t('tgBest') + ' ' + fmt(d.padj) +
+        (d.low ? '\n' + t('tgLow') : '') + '\n' + t('tgClick'));
+      rect.style.cursor = 'pointer';
+      if (opt.onPick) rect.onclick = () => opt.onPick(r.theme, cols[j]);
+      const tx = txt(s, x + cw / 2 - (d.low ? 5 : 0), y + ch * .72, String(d.n),
+        {'text-anchor': 'middle', 'font-size': 11, 'font-weight': strong ? 700 : 400,
+         fill: strong ? '#fff' : '#1b2230'});
+      tx.style.pointerEvents = 'none';
+      if (d.low) txt(s, x + cw - 7, y + ch * .62, '°',
+        {'text-anchor': 'middle', 'font-size': 12, fill: strong ? '#fff' : '#6b7280'}).style.pointerEvents = 'none';
+    });
+  });
+  s.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
+  s.style.maxWidth = w + 'px';
+  return s;
+}
+
+/* bar chart: items [{label, value, color}] */
+function bars(items, opt){
+  opt = opt || {};
+  const w = opt.w || 640, padL = opt.padL || 150, rowH = 19, h = items.length * rowH + 42;
+  const s = svg(w, h);
+  const max = Math.max(...items.map(d => Math.abs(d.value) || 0), 1e-9);
+  items.forEach((d, i) => {
+    const y = 12 + i * rowH;
+    txt(s, padL - 7, y + 12, d.label, {'text-anchor': 'end', 'font-size': 11});
+    const bw = Math.max(1, Math.abs(d.value) / max * (w - padL - 60));
+    const r = el('rect', {x: padL, y: y + 3, width: bw, height: rowH - 8, fill: d.color || 'var(--acc2)', 'fill-opacity': .85, rx: 2}, s);
+    hover(r, d.label + ': ' + fmt(d.value) + (d.extra ? '\n' + d.extra : ''));
+    txt(s, padL + bw + 5, y + 12, fmt(d.value), {'font-size': 10.5});
+  });
+  return s;
+}
+
+/* volcano on canvas (15k points) */
+function volcano(rows, opt){
+  opt = opt || {};
+  const W = opt.w || 700, H = opt.h || 380, dpr = Math.min(2, devicePixelRatio || 1);
+  const box = document.createElement('div'); box.style.position = 'relative';
+  const cv = document.createElement('canvas');
+  cv.width = W * dpr; cv.height = H * dpr; cv.style.width = '100%'; cv.style.maxWidth = W + 'px'; cv.style.height = 'auto';
+  box.appendChild(cv);
+  const g = cv.getContext('2d'); g.scale(dpr, dpr);
+  const padL = 48, padB = 36, padT = 10, padR = 10;
+  const xs = rows.map(r => r.x), ys = rows.map(r => r.y);
+  const xm = Math.max(...xs.map(Math.abs)) || 1, ymax = Math.max(...ys) || 1;
+  const X = v => padL + (v + xm) / (2 * xm) * (W - padL - padR);
+  const Y = v => H - padB - v / ymax * (H - padB - padT);
+  g.fillStyle = '#fff'; g.fillRect(0, 0, W, H);
+  g.strokeStyle = '#eef0f3';
+  for (let i = 0; i <= 4; i++){ const y = padT + (H - padB - padT) * i / 4; g.beginPath(); g.moveTo(padL, y); g.lineTo(W - padR, y); g.stroke(); }
+  g.strokeStyle = '#d6dbe2'; g.setLineDash([3, 3]);
+  [-1, 1].forEach(v => { g.beginPath(); g.moveTo(X(v), padT); g.lineTo(X(v), H - padB); g.stroke(); });
+  const yThr = Y(-Math.log10(0.05)); g.beginPath(); g.moveTo(padL, yThr); g.lineTo(W - padR, yThr); g.stroke();
+  g.setLineDash([]);
+  rows.forEach(r => {
+    const sig = r.y > -Math.log10(0.05) && Math.abs(r.x) > 1;
+    g.fillStyle = sig ? (r.x > 0 ? 'rgba(192,57,43,.65)' : 'rgba(43,108,176,.65)') : 'rgba(150,158,170,.28)';
+    g.beginPath(); g.arc(X(r.x), Y(r.y), sig ? 2.1 : 1.3, 0, 6.2832); g.fill();
+  });
+  g.fillStyle = '#4a5263'; g.font = '10px sans-serif'; g.textAlign = 'center';
+  for (let i = 0; i <= 4; i++){ const v = -xm + 2 * xm * i / 4; g.fillText(fmt(v, 1), X(v), H - padB + 14); }
+  g.fillText(t('lfc'), W / 2, H - 6);
+  g.textAlign = 'right';
+  for (let i = 0; i <= 4; i++){ const v = ymax * i / 4; g.fillText(fmt(v, 0), padL - 5, Y(v) + 3); }
+  g.save(); g.translate(11, H / 2); g.rotate(-Math.PI / 2); g.textAlign = 'center'; g.fillText('−log10 ' + t('padj'), 0, 0); g.restore();
+  // hover: nearest point
+  cv.addEventListener('mousemove', e => {
+    const b = cv.getBoundingClientRect(), sx = (e.clientX - b.left) / b.width * W, sy = (e.clientY - b.top) / b.height * H;
+    let best = null, bd = 64;
+    rows.forEach(r => { const d = (X(r.x) - sx) ** 2 + (Y(r.y) - sy) ** 2; if (d < bd){ bd = d; best = r; } });
+    if (best) tipOn(e, best.label + '\n' + t('lfc') + ' ' + fmt(best.x) + '\n' + t('padj') + ' ' + fmt(best.padj));
+    else tipOff();
+  });
+  cv.addEventListener('mouseleave', tipOff);
+  return box;
+}
+
+/* ---------------- layout helpers ---------------- */
+function card(title, subtitle){
+  const c = document.createElement('div'); c.className = 'card';
+  if (title){ const h = document.createElement('h2'); h.textContent = title; c.appendChild(h); }
+  if (subtitle){ const p = document.createElement('p'); p.className = 'sub2'; p.textContent = subtitle; c.appendChild(p); }
+  return c;
+}
+function h3(c, s){ const e = document.createElement('h3'); e.textContent = s; c.appendChild(e); return e; }
+function note(c, s){ const e = document.createElement('p'); e.className = 'note'; e.textContent = s; c.appendChild(e); return e; }
+function select(options, onchange, value){
+  const s = document.createElement('select');
+  options.forEach(o => { const op = document.createElement('option'); op.value = o.v !== undefined ? o.v : o; op.textContent = o.l !== undefined ? o.l : o; s.appendChild(op); });
+  if (value !== undefined) s.value = value;
+  s.onchange = () => onchange(s.value);
+  return s;
+}
+let DLAPI = null, DLTRIED = false;
+async function dlReady(){
+  if (DLTRIED) return DLAPI;
+  DLTRIED = true;
+  try { if (window.claude && claude.use) DLAPI = await claude.use('downloads'); } catch (e) { DLAPI = null; }
+  return DLAPI;
+}
+dlReady();                       /* 先暖機，按鈕按下時通常已經就緒 */
+/* 存成 CSV：線上版走 downloads 能力，本機開檔走 blob */
+async function saveCsv(filename, text){
+  const data = '\ufeff' + text;
+  const api = await dlReady();
+  if (api && api.save){
+    try { await api.save({filename, data}); return true; }
+    catch (e) { console.warn('downloads.save 失敗，改用瀏覽器下載', e); }
+  }
+  try {
+    const blob = new Blob([data], {type: 'text/csv;charset=utf-8'});
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+    a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+    return true;
+  } catch (e) { return false; }
+}
+function labeled(text, node){ const l = document.createElement('label'); l.appendChild(document.createTextNode(text)); l.appendChild(node); return l; }
+/* SVG 文字的概略寬度（9.8px 字）。中日韓字元約一個全形寬，其餘約 0.56 em。
+   只用來排版圖例，不需要精準。 */
+function textW(str, px){
+  const sz = px || 9.8;
+  let n = 0;
+  for (const ch of String(str)) n += /[\u2E80-\u9FFF\uF900-\uFAFF\uFF00-\uFF60]/.test(ch) ? 1 : 0.56;
+  return n * sz;
+}
+function legend(items){
+  const d = document.createElement('div'); d.className = 'legend';
+  items.forEach(i => { const s = document.createElement('span'); s.innerHTML = '<span class="sw" style="background:' + i.c + '"></span>' + esc(i.l); d.appendChild(s); });
+  return d;
+}
+function wrapScroll(node){ const d = document.createElement('div'); d.className = 'scrollx'; d.appendChild(node); return d; }
+
+/*__CHARTS__*/
+
+/*__VIEWS__*/
+
+/* ---------------- app ----------------
+   TABS 決定分頁順序；每個 key 都要在 views.js 裡有 VIEWS.<key>，
+   在 i18n 的 tabs.<key> 裡有名稱。後面的 .filter() 是「資料不在就不要出現這個分頁」，
+   比留一個空白分頁好。                                              */
+const TABS = ['ov', 'umap', 'de', 'enr', 'gene']
+  .filter(k => VIEWS[k])                       /* 沒寫 VIEWS 的 key 不要留空白分頁 */
+  .filter(k => k !== 'umap' || UMAP)
+  .filter(k => k !== 'de'   || DB.de_results)
+  .filter(k => k !== 'enr'  || DB.enrichment);
+let CUR = TABS[0];
+function render(){
+  document.documentElement.lang = LANG === 'zh' ? 'zh-Hant' : 'en';
+  document.getElementById('ttl').childNodes[0].nodeValue = t('title');
+  document.getElementById('sttl').textContent = t('sub');
+  document.getElementById('langBtn').textContent = LANG === 'zh' ? 'EN' : '\u4e2d\u6587';
+  const nav = document.getElementById('nav'); nav.innerHTML = '';
+  TABS.forEach(k => {
+    const b = document.createElement('button'); b.textContent = t('tabs.' + k);
+    if (k === CUR) b.className = 'on';
+    b.onclick = () => { CUR = k; render(); window.scrollTo(0, 0); };
+    nav.appendChild(b);
+  });
+  const app = document.getElementById('app'); app.innerHTML = '';
+  (VIEWS[CUR] || (() => {}))(app);
+}
+document.getElementById('langBtn').onclick = () => { LANG = LANG === 'zh' ? 'en' : 'zh'; render(); };
+render();
+</script>
+</body>
+</html>

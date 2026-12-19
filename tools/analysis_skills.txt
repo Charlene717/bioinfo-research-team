@@ -1,0 +1,12 @@
+# The analysis skills published from the Claude account (one name per line).
+# tools/sync_account_skills.py updates exactly these folders in bioinfo-research-team/skills/.
+seq-preprocessing-consulting
+cutandrun-preprocessing
+bulk-enrichment-workflow
+multiomics-integration
+method-agreement-analysis
+scrna-interactive-site
+scrna-results-delivery
+research-results-deck-workflow
+research-folder-layout
+bioinfo-tutor
