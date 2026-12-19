@@ -90,6 +90,20 @@ def check_skills():
             if not (re.search(r"^name:\s*\S", head, re.M) and re.search(r"^description:\s*\S", head, re.M)):
                 bad.append(str(md.relative_to(ROOT)))
     fail(f"skills missing name/description: {bad}") if bad else ok("every skill has name and description")
+    # Rules a Claude account applies when a plugin is saved (stricter than `claude plugin validate`)
+    acct = []
+    for base in (CLAUDE, CHATGPT):
+        for md in list((base / "skills").glob("*/SKILL.md")) + list((base / "agents").glob("*.md")):
+            m = re.match(r"^---\n(.*?)\n---", md.read_text(encoding="utf-8"), re.S)
+            if not m: continue
+            fm = m.group(1); rel = str(md.relative_to(ROOT))
+            nm = re.search(r"^name:\s*(.+)$", fm, re.M); name = nm.group(1).strip().strip("\"'") if nm else ""
+            dm = re.search(r"^description:\s*(.*(?:\n[ \t]+.*)*)", fm, re.M); desc = dm.group(1) if dm else ""
+            if re.search(r"<[^>\n]*>", desc): acct.append(f"{rel}: description contains an angle-bracket tag")
+            if len(desc) > 1024: acct.append(f"{rel}: description is {len(desc)} characters (limit 1024)")
+            if md.name == "SKILL.md" and not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", name): acct.append(f"{rel}: name '{name}' must be lowercase letters, digits and hyphens")
+            if len(name) > 64 or re.search(r"claude|anthropic", name): acct.append(f"{rel}: name '{name}' is too long or uses a reserved word")
+    fail("Claude account rules: " + "; ".join(acct)) if acct else ok("skill and agent names/descriptions meet the Claude account rules")
     if shutil.which("claude"):
         for d in (ROOT, CLAUDE):
             r = subprocess.run(["claude", "plugin", "validate", str(d), "--strict"], capture_output=True, text=True)

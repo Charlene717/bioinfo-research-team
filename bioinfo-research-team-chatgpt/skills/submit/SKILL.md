@@ -1,6 +1,6 @@
 ---
 name: submit
-description: 準備完整投稿包並做最終一致性檢查 (final submission package and consistency check). Use when the paper is reviewed and reproduced and the user says「準備投稿」「投稿」「要投 <journal>」「cover letter」. Runs submission-strategist and a final cross-check; ends at Gate G5. Never submits to a portal or posts a preprint — the PI does that.
+description: 準備完整投稿包並做最終一致性檢查 (final submission package and consistency check). Use when the paper is reviewed and reproduced and the user says「準備投稿」「投稿」「要投某期刊」「cover letter」. Runs submission-strategist and a final cross-check; ends at Gate G5. Never submits to a portal or posts a preprint — the PI does that.
 argument-hint: "[--journal <name>] [--preprint biorxiv|medrxiv|none]"
 ---
 

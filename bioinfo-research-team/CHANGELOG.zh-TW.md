@@ -2,6 +2,11 @@
 
 [English](CHANGELOG.md) | **繁體中文**
 
+## 0.7.2 — 2026-12-19
+
+### 修正
+- `submit` skill 的說明裡有 `<journal>`，把 plugin 存進 Claude 帳號時會被拒絕（「description cannot contain XML tags」）。Claude Code 自己的驗證不會擋這個，所以 `tools/build_release.py` 現在會檢查每個 skill 和成員的說明是否含有角括號標籤。
+
 ## 0.7.1 — 2026-12-19
 
 ### 新增（維護者工具；plugin 本身沒有變動）

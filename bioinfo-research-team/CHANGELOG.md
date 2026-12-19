@@ -2,6 +2,11 @@
 
 **English** | [繁體中文](CHANGELOG.zh-TW.md)
 
+## 0.7.2 — 2026-12-19
+
+### Fixed
+- The `submit` skill's description contained `<journal>`, which a Claude account rejects when the plugin is saved ("description cannot contain XML tags"). Claude Code's own validator accepts it, so `tools/build_release.py` now checks every skill and agent description for angle-bracket tags.
+
 ## 0.7.1 — 2026-12-19
 
 ### Added (maintainer tooling; the plugin itself is unchanged)
