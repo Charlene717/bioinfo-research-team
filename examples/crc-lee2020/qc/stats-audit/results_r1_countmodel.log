@@ -1,0 +1,33 @@
+cohort target         contrast  n   beta  se_code  scale_code  x2_over_df  df  se_correct  lo_correct  hi_correct  lo_code  hi_code
+   SMC     R1 tumour_vs_normal  9  5.675  0.02983    0.006705       1.217   8      0.4019       4.748       6.602    5.606    5.744
+   SMC     R4 tumour_vs_normal  8 0.4095  0.04503       0.144       5.347   7      0.2744     -0.2393       1.058    0.303    0.516
+   SMC     R7 tumour_vs_normal 10  3.076  0.01947     0.04067       25.02   9      0.4829       1.983       4.168    3.032     3.12
+  KUL3     R1 border_vs_normal  6  3.541  0.02983     0.02003       10.34   5      0.6776       1.799       5.282    3.464    3.617
+  KUL3     R1 tumour_vs_normal  5  3.832  0.01538    0.005599       4.314   4      0.4268       2.647       5.017    3.789    3.875
+  KUL3     R4 border_vs_normal  5  4.256   0.0909     0.06215       13.86   4       1.358      0.4864       8.025    4.003    4.508
+  KUL3     R4 tumour_vs_normal  4  4.175  0.07097     0.03773       8.902   3        1.09      0.7058       7.645     3.95    4.401
+  KUL3     R7 border_vs_normal  5   2.45  0.06111      0.1145        25.1   4      0.9049    -0.06213       4.963    2.281     2.62
+  KUL3     R7 tumour_vs_normal  4  3.172    0.084      0.1544       31.75   3       1.205     -0.6614       7.005    2.905    3.439
+
+scale_code should equal x2_over_df for a quasi-binomial fit; ratio x2_over_df/scale_code:
+0    181.6
+1     37.1
+2    615.2
+3    516.1
+4    770.5
+5    223.1
+6    236.0
+7    219.3
+8    205.6
+
+Usability (SE < 5, |beta| < 10) under the correct scale: True
+Sign of beta unchanged by the scale (verdict inputs use the sign only): True by construction
+SMC R1 tumour_vs_normal: scorecard count CI [5.606, 5.744] = code [5.606, 5.744]; correct quasi-binomial [4.748, 6.602]
+SMC R4 tumour_vs_normal: scorecard count CI [0.303, 0.516] = code [0.303, 0.516]; correct quasi-binomial [-0.239, 1.058]
+SMC R7 tumour_vs_normal: scorecard count CI [3.032, 3.120] = code [3.032, 3.120]; correct quasi-binomial [1.983, 4.168]
+KUL3 R1 border_vs_normal: scorecard count CI [3.464, 3.617] = code [3.464, 3.617]; correct quasi-binomial [1.799, 5.282]
+KUL3 R1 tumour_vs_normal: scorecard count CI [3.789, 3.875] = code [3.789, 3.875]; correct quasi-binomial [2.647, 5.017]
+KUL3 R4 border_vs_normal: scorecard count CI [4.003, 4.508] = code [4.003, 4.508]; correct quasi-binomial [0.486, 8.025]
+KUL3 R4 tumour_vs_normal: scorecard count CI [3.950, 4.401] = code [3.950, 4.401]; correct quasi-binomial [0.706, 7.645]
+KUL3 R7 border_vs_normal: scorecard count CI [2.281, 2.620] = code [2.281, 2.620]; correct quasi-binomial [-0.062, 4.963]
+KUL3 R7 tumour_vs_normal: scorecard count CI [2.905, 3.439] = code [2.905, 3.439]; correct quasi-binomial [-0.661, 7.005]

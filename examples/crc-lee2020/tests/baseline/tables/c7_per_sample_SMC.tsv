@@ -1,0 +1,24 @@
+cohort	sample	n_dev_epithelial	n_dev_Myeloids	n_dev_T_cells	n_dev_Stromal_cells	evaluable	pattern_as_expected	deviation
+SMC	SMC01-T	6	1	1	2	True	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC02-T	5	1	0	3	True	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC03-T	7	0	0	3	True	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC04-T	6	0	0	3	True	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC05-T	NA	1	0	NA	False	False	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC06-T	2	1	1	3	True	False	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC07-T	4	0	0	3	True	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC08-T	12	0	0	1	True	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC09-T	4	1	2	1	True	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC10-T	1	2	1	5	True	False	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC11-T	6	0	0	2	True	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC14-T	9	0	0	4	True	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC15-T	7	0	0	1	True	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC16-T	4	2	2	3	True	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC17-T	3	2	0	4	True	False	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC18-T	5	1	0	NA	True	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC19-T	3	0	0	1	True	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC20-T	13	0	0	2	True	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC21-T	3	0	2	NA	True	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC22-T	2	0	2	NA	True	False	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC23-T	8	1	0	2	True	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC24-T	1	1	1	4	True	False	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC25-T	5	0	0	3	True	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen

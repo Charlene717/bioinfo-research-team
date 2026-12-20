@@ -1,0 +1,57 @@
+2026-12-19 10:11:04 INFO === 21_aim2_composition started (UTC 2026-12-19T10:11:04Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:11:04 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 10:11:04 INFO === KUL3 primary contrast: tumour_vs_normal ===
+2026-12-19 10:11:04 INFO [R1|tumour_vs_normal] Myofibroblasts / Stromal cells; labels present: ['Myofibroblasts']
+2026-12-19 10:11:04 INFO [R1|tumour_vs_normal] primary: n_pairs=5 n_used=5 zero_both=0 HL=3.698 CI=(3.176, 6.784) p=0.0625 count_model=glm_fixed
+2026-12-19 10:11:05 INFO [R4|tumour_vs_normal] SPP1++SPP1+A+SPP1+B / Myeloids; labels present: ['SPP1+A', 'SPP1+B']
+2026-12-19 10:11:05 INFO [R4|tumour_vs_normal] primary: n_pairs=4 n_used=4 zero_both=0 HL=4.09 CI=(2.379, 5.532) p=0.125 count_model=glm_fixed
+2026-12-19 10:11:05 INFO [R7|tumour_vs_normal] Regulatory T cells / T cells; labels present: ['Regulatory T cells']
+2026-12-19 10:11:05 INFO [R7|tumour_vs_normal] primary: n_pairs=4 n_used=4 zero_both=0 HL=3.072 CI=(1.275, 4.998) p=0.125 count_model=glm_fixed
+2026-12-19 10:11:05 INFO === KUL3 secondary contrast: border_vs_normal ===
+2026-12-19 10:11:05 INFO [R1|border_vs_normal] Myofibroblasts / Stromal cells; labels present: ['Myofibroblasts']
+2026-12-19 10:11:05 INFO [R1|border_vs_normal] primary: n_pairs=6 n_used=6 zero_both=0 HL=4.199 CI=(2.061, 6.338) p=0.03125 count_model=glm_fixed
+2026-12-19 10:11:06 INFO [R4|border_vs_normal] SPP1++SPP1+A+SPP1+B / Myeloids; labels present: ['SPP1+A', 'SPP1+B']
+2026-12-19 10:11:06 INFO [R4|border_vs_normal] primary: n_pairs=5 n_used=5 zero_both=0 HL=4.274 CI=(1.659, 5.533) p=0.0625 count_model=glm_fixed
+2026-12-19 10:11:06 INFO [R7|border_vs_normal] Regulatory T cells / T cells; labels present: ['Regulatory T cells']
+2026-12-19 10:11:06 INFO [R7|border_vs_normal] primary: n_pairs=5 n_used=5 zero_both=0 HL=2.531 CI=(0.7484, 4.545) p=0.0625 count_model=glm_fixed
+2026-12-19 10:11:06 INFO wrote aim2_composition_estimates.tsv (40 rows)
+2026-12-19 10:11:06 INFO wrote aim2_spp1_label_annex.tsv (23 rows)
+2026-12-19 10:11:06 INFO 21_aim2_composition finished for KUL3
+2026-12-19 11:33:10 INFO === 21_aim2_composition started (UTC 2026-12-19T11:33:10Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:33:10 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:33:10 INFO === KUL3 primary contrast: tumour_vs_normal ===
+2026-12-19 11:33:10 INFO [R1|tumour_vs_normal] Myofibroblasts / Stromal cells; labels present: ['Myofibroblasts']
+2026-12-19 11:33:11 INFO [R1|tumour_vs_normal] primary: n_pairs=5 n_used=5 zero_both=0 HL=3.698 CI=(3.176, 6.784) p=0.0625 count_model=glm_fixed
+2026-12-19 11:33:11 INFO [R4|tumour_vs_normal] SPP1++SPP1+A+SPP1+B / Myeloids; labels present: ['SPP1+A', 'SPP1+B']
+2026-12-19 11:33:11 INFO [R4|tumour_vs_normal] primary: n_pairs=4 n_used=4 zero_both=0 HL=4.09 CI=(2.379, 5.532) p=0.125 count_model=glm_fixed
+2026-12-19 11:33:11 INFO [R7|tumour_vs_normal] Regulatory T cells / T cells; labels present: ['Regulatory T cells']
+2026-12-19 11:33:11 INFO [R7|tumour_vs_normal] primary: n_pairs=4 n_used=4 zero_both=0 HL=3.072 CI=(1.275, 4.998) p=0.125 count_model=glm_fixed
+2026-12-19 11:33:11 INFO === KUL3 secondary contrast: border_vs_normal ===
+2026-12-19 11:33:11 INFO [R1|border_vs_normal] Myofibroblasts / Stromal cells; labels present: ['Myofibroblasts']
+2026-12-19 11:33:11 INFO [R1|border_vs_normal] primary: n_pairs=6 n_used=6 zero_both=0 HL=4.199 CI=(2.061, 6.338) p=0.03125 count_model=glm_fixed
+2026-12-19 11:33:11 INFO [R4|border_vs_normal] SPP1++SPP1+A+SPP1+B / Myeloids; labels present: ['SPP1+A', 'SPP1+B']
+2026-12-19 11:33:11 INFO [R4|border_vs_normal] primary: n_pairs=5 n_used=5 zero_both=0 HL=4.274 CI=(1.659, 5.533) p=0.0625 count_model=glm_fixed
+2026-12-19 11:33:12 INFO [R7|border_vs_normal] Regulatory T cells / T cells; labels present: ['Regulatory T cells']
+2026-12-19 11:33:12 INFO [R7|border_vs_normal] primary: n_pairs=5 n_used=5 zero_both=0 HL=2.531 CI=(0.7484, 4.545) p=0.0625 count_model=glm_fixed
+2026-12-19 11:33:12 INFO wrote aim2_composition_estimates.tsv (40 rows)
+2026-12-19 11:33:12 INFO wrote aim2_spp1_label_annex.tsv (23 rows)
+2026-12-19 11:33:12 INFO 21_aim2_composition finished for KUL3
+2026-12-19 12:07:13 INFO === 21_aim2_composition started (UTC 2026-12-19T12:07:13Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:07:13 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:07:13 INFO === KUL3 primary contrast: tumour_vs_normal ===
+2026-12-19 12:07:13 INFO [R1|tumour_vs_normal] Myofibroblasts / Stromal cells; labels present: ['Myofibroblasts']
+2026-12-19 12:07:14 INFO [R1|tumour_vs_normal] primary: n_pairs=5 n_used=5 zero_both=0 HL=3.698 CI=(3.176, 6.784) p=0.0625 count_model=glm_fixed
+2026-12-19 12:07:14 INFO [R4|tumour_vs_normal] SPP1++SPP1+A+SPP1+B / Myeloids; labels present: ['SPP1+A', 'SPP1+B']
+2026-12-19 12:07:14 INFO [R4|tumour_vs_normal] primary: n_pairs=4 n_used=4 zero_both=0 HL=4.09 CI=(2.379, 5.532) p=0.125 count_model=glm_fixed
+2026-12-19 12:07:14 INFO [R7|tumour_vs_normal] Regulatory T cells / T cells; labels present: ['Regulatory T cells']
+2026-12-19 12:07:14 INFO [R7|tumour_vs_normal] primary: n_pairs=4 n_used=4 zero_both=0 HL=3.072 CI=(1.275, 4.998) p=0.125 count_model=glm_fixed
+2026-12-19 12:07:14 INFO === KUL3 secondary contrast: border_vs_normal ===
+2026-12-19 12:07:14 INFO [R1|border_vs_normal] Myofibroblasts / Stromal cells; labels present: ['Myofibroblasts']
+2026-12-19 12:07:14 INFO [R1|border_vs_normal] primary: n_pairs=6 n_used=6 zero_both=0 HL=4.199 CI=(2.061, 6.338) p=0.03125 count_model=glm_fixed
+2026-12-19 12:07:14 INFO [R4|border_vs_normal] SPP1++SPP1+A+SPP1+B / Myeloids; labels present: ['SPP1+A', 'SPP1+B']
+2026-12-19 12:07:15 INFO [R4|border_vs_normal] primary: n_pairs=5 n_used=5 zero_both=0 HL=4.274 CI=(1.659, 5.533) p=0.0625 count_model=glm_fixed
+2026-12-19 12:07:15 INFO [R7|border_vs_normal] Regulatory T cells / T cells; labels present: ['Regulatory T cells']
+2026-12-19 12:07:15 INFO [R7|border_vs_normal] primary: n_pairs=5 n_used=5 zero_both=0 HL=2.531 CI=(0.7484, 4.545) p=0.0625 count_model=glm_fixed
+2026-12-19 12:07:15 INFO wrote aim2_composition_estimates.tsv (40 rows)
+2026-12-19 12:07:15 INFO wrote aim2_spp1_label_annex.tsv (23 rows)
+2026-12-19 12:07:15 INFO 21_aim2_composition finished for KUL3

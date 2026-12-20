@@ -1,0 +1,4 @@
+cohort	population	parent_cell_type	n_evaluable_samples	n_failing_samples	aggregation	c3_pass	population_present
+SMC	Myofibroblasts	Stromal cells	8	1	any_evaluable_sample	False	True
+SMC	SPP1+	Myeloids	21	0	any_evaluable_sample	True	True
+SMC	Regulatory T cells	T cells	26	0	any_evaluable_sample	True	True

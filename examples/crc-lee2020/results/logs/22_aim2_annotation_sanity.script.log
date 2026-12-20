@@ -1,0 +1,24 @@
+2026-12-19 10:11:07 INFO === 22_aim2_annotation_sanity started (UTC 2026-12-19T10:11:07Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:11:07 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 10:11:07 INFO KUL3 annotation sanity on 10 samples (5 core pairs)
+2026-12-19 10:11:09 INFO wrote aim2_annotation_sanity_summary.tsv (3 rows)
+2026-12-19 10:11:09 INFO [R2] supporting core samples 3/5, set_rule_met=False
+2026-12-19 10:11:09 INFO [R5a] supporting core samples 3/5, set_rule_met=False
+2026-12-19 10:11:09 INFO [R8] supporting core samples 4/5, set_rule_met=True
+2026-12-19 10:11:09 INFO 22_aim2_annotation_sanity finished for KUL3
+2026-12-19 11:33:12 INFO === 22_aim2_annotation_sanity started (UTC 2026-12-19T11:33:12Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:33:12 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:33:12 INFO KUL3 annotation sanity on 10 samples (5 core pairs)
+2026-12-19 11:33:14 INFO wrote aim2_annotation_sanity_summary.tsv (3 rows)
+2026-12-19 11:33:14 INFO [R2] supporting core samples 3/5, set_rule_met=False
+2026-12-19 11:33:14 INFO [R5a] supporting core samples 3/5, set_rule_met=False
+2026-12-19 11:33:14 INFO [R8] supporting core samples 4/5, set_rule_met=True
+2026-12-19 11:33:14 INFO 22_aim2_annotation_sanity finished for KUL3
+2026-12-19 12:07:16 INFO === 22_aim2_annotation_sanity started (UTC 2026-12-19T12:07:16Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:07:16 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:07:16 INFO KUL3 annotation sanity on 10 samples (5 core pairs)
+2026-12-19 12:07:17 INFO wrote aim2_annotation_sanity_summary.tsv (3 rows)
+2026-12-19 12:07:17 INFO [R2] supporting core samples 3/5, set_rule_met=False
+2026-12-19 12:07:17 INFO [R5a] supporting core samples 3/5, set_rule_met=False
+2026-12-19 12:07:17 INFO [R8] supporting core samples 4/5, set_rule_met=True
+2026-12-19 12:07:17 INFO 22_aim2_annotation_sanity finished for KUL3

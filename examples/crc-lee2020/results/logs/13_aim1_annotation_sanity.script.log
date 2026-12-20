@@ -1,0 +1,24 @@
+2026-12-19 10:08:16 INFO === 13_aim1_annotation_sanity started (UTC 2026-12-19T10:08:16Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:08:16 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 10:08:16 INFO annotation sanity on 20 samples of 10 patients (SMC, tumour_vs_normal)
+2026-12-19 10:08:41 INFO wrote aim1_annotation_sanity_summary.tsv (3 targets)
+2026-12-19 10:08:41 INFO [R2] set_rule_met=False against=False supporting=4/10 complete_pairs=5
+2026-12-19 10:08:41 INFO [R5a] set_rule_met=False against=False supporting=7/10 complete_pairs=nan
+2026-12-19 10:08:41 INFO [R8] set_rule_met=True against=False supporting=nan/10 complete_pairs=13
+2026-12-19 10:08:41 INFO 13_aim1_annotation_sanity finished for SMC
+2026-12-19 11:30:22 INFO === 13_aim1_annotation_sanity started (UTC 2026-12-19T11:30:22Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:30:22 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:30:22 INFO annotation sanity on 20 samples of 10 patients (SMC, tumour_vs_normal)
+2026-12-19 11:30:46 INFO wrote aim1_annotation_sanity_summary.tsv (3 targets)
+2026-12-19 11:30:46 INFO [R2] set_rule_met=False against=False supporting=4/10 complete_pairs=5
+2026-12-19 11:30:46 INFO [R5a] set_rule_met=False against=False supporting=7/10 complete_pairs=nan
+2026-12-19 11:30:46 INFO [R8] set_rule_met=True against=False supporting=nan/10 complete_pairs=13
+2026-12-19 11:30:46 INFO 13_aim1_annotation_sanity finished for SMC
+2026-12-19 12:04:07 INFO === 13_aim1_annotation_sanity started (UTC 2026-12-19T12:04:07Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:04:07 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:04:07 INFO annotation sanity on 20 samples of 10 patients (SMC, tumour_vs_normal)
+2026-12-19 12:04:34 INFO wrote aim1_annotation_sanity_summary.tsv (3 targets)
+2026-12-19 12:04:34 INFO [R2] set_rule_met=False against=False supporting=4/10 complete_pairs=5
+2026-12-19 12:04:34 INFO [R5a] set_rule_met=False against=False supporting=7/10 complete_pairs=nan
+2026-12-19 12:04:34 INFO [R8] set_rule_met=True against=False supporting=nan/10 complete_pairs=13
+2026-12-19 12:04:34 INFO 13_aim1_annotation_sanity finished for SMC

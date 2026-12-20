@@ -1,0 +1,7 @@
+cohort	compartment	n_rules	n_failed	c2_pass	note	deviation
+KUL3	B cells	0	0	True	no C2 rule for this compartment (plan §7.0 C2)	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Epithelial cells	3	0	True	passed by the 10-fold clause only (reported in the results text)	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Mast cells	0	0	True	no C2 rule for this compartment (plan §7.0 C2)	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Myeloids	4	0	True	passed by the 10-fold clause only (reported in the results text); passed by the 10-fold clause only (reported in the results text)	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Stromal cells	3	0	True		post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	T cells	4	0	True	passed by the 10-fold clause only (reported in the results text)	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen

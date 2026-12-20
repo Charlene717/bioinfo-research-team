@@ -14,6 +14,7 @@ A Claude Code plugin that turns Claude into a bioinformatics research and public
 - **Quality gates G1–G5.** These cover plan approval, statistical audit, internal review, reproducibility and submission checklist. `make gates` checks them against the reports instead of ticked boxes.
 - **Tests for silent statistical errors.** Synthetic known-answer traps catch pseudoreplication, sample misalignment, wrong denominators and ID coercion; a numerical baseline catches refactors that change results. Figures need a rendered-image check and a human sign-off.
 - **Raw-data guard and checksum manifest.** Files can be added to `data/raw/` but never changed, and `make verify-raw` checks them before every analysis.
+- **A worked example, run end to end:** [`examples/crc-lee2020/`](examples/crc-lee2020/) re-analyses a public colorectal-cancer single-cell study at patient level. Its pre-registered result is "stopped at a positive control — no verdict issued"; the rest is a labelled post-data deviation analysis and a ledger of hypotheses to test. Start with its [report](examples/crc-lee2020/REPORT.md) ([繁體中文](examples/crc-lee2020/REPORT.zh-TW.md)); it shows what the gates, audits and amendments look like when something goes wrong.
 
 Full documentation: [`bioinfo-research-team/README.md`](bioinfo-research-team/README.md) · Changes: [`CHANGELOG.md`](bioinfo-research-team/CHANGELOG.md)
 
@@ -67,6 +68,7 @@ It checks the zip, replaces the tracked files, refuses to continue if a private 
 ├── .agents/plugins/marketplace.json  ChatGPT / Codex marketplace entry
 ├── bioinfo-research-team/            the Claude plugin (source of truth): agents/, skills/, hooks/, scripts/, tests/
 ├── bioinfo-research-team-chatgpt/    ChatGPT / Codex edition (generated; do not edit)
+├── examples/crc-lee2020/             worked example: code, small result tables, figures, interactive page, bilingual report, team records (no raw data)
 ├── tools/                            sync_account_skills.py, build_chatgpt_plugin.py, build_release.py, update_repo.sh, git-hooks/
 ├── README.md · README.zh-TW.md       this page
 └── .gitignore                        keeps private/ and local R files out of the repository

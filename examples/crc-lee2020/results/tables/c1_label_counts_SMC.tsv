@@ -1,0 +1,45 @@
+cohort	level	parent	label	n_cells
+SMC	Cell_type		B cells	9146
+SMC	Cell_type		Epithelial cells	18539
+SMC	Cell_type		Mast cells	187
+SMC	Cell_type		Myeloids	6769
+SMC	Cell_type		Stromal cells	5933
+SMC	Cell_type		T cells	23115
+SMC	Cell_subtype	B cells	CD19+CD20+ B	3733
+SMC	Cell_subtype	B cells	IgA+ Plasma	3546
+SMC	Cell_subtype	B cells	IgG+ Plasma	1755
+SMC	Cell_subtype	B cells	Unknown	112
+SMC	Cell_subtype	Epithelial cells	CMS1	1201
+SMC	Cell_subtype	Epithelial cells	CMS2	10771
+SMC	Cell_subtype	Epithelial cells	CMS3	5486
+SMC	Cell_subtype	Epithelial cells	CMS4	11
+SMC	Cell_subtype	Epithelial cells	Goblet cells	139
+SMC	Cell_subtype	Epithelial cells	Intermediate	181
+SMC	Cell_subtype	Epithelial cells	Mature Enterocytes type 1	213
+SMC	Cell_subtype	Epithelial cells	Mature Enterocytes type 2	131
+SMC	Cell_subtype	Epithelial cells	Stem-like/TA	406
+SMC	Cell_subtype	Mast cells	Mast cells	187
+SMC	Cell_subtype	Myeloids	Pro-inflammatory	2399
+SMC	Cell_subtype	Myeloids	Proliferating	171
+SMC	Cell_subtype	Myeloids	SPP1+	3252
+SMC	Cell_subtype	Myeloids	Unknown	465
+SMC	Cell_subtype	Myeloids	cDC	482
+SMC	Cell_subtype	Stromal cells	Enteric glial cells	305
+SMC	Cell_subtype	Stromal cells	Lymphatic ECs	108
+SMC	Cell_subtype	Stromal cells	Myofibroblasts	1155
+SMC	Cell_subtype	Stromal cells	Pericytes	445
+SMC	Cell_subtype	Stromal cells	Proliferative ECs	44
+SMC	Cell_subtype	Stromal cells	Smooth muscle cells	214
+SMC	Cell_subtype	Stromal cells	Stalk-like ECs	438
+SMC	Cell_subtype	Stromal cells	Stromal 1	1045
+SMC	Cell_subtype	Stromal cells	Stromal 2	394
+SMC	Cell_subtype	Stromal cells	Stromal 3	868
+SMC	Cell_subtype	Stromal cells	Tip-like ECs	917
+SMC	Cell_subtype	T cells	CD4+ T cells	7305
+SMC	Cell_subtype	T cells	CD8+ T cells	6404
+SMC	Cell_subtype	T cells	NK cells	1111
+SMC	Cell_subtype	T cells	Regulatory T cells	3097
+SMC	Cell_subtype	T cells	T follicular helper cells	620
+SMC	Cell_subtype	T cells	T helper 17 cells	1978
+SMC	Cell_subtype	T cells	Unknown	1604
+SMC	Cell_subtype	T cells	gamma delta T cells	996

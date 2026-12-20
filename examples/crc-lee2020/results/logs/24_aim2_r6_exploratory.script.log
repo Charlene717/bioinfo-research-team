@@ -1,0 +1,39 @@
+2026-12-19 10:13:28 INFO === 24_aim2_r6_exploratory started (UTC 2026-12-19T10:13:28Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:13:28 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 10:13:28 INFO R6 labels present in KUL3: ['Anti-inflammatory', 'Pro-inflammatory']
+2026-12-19 10:13:28 INFO [R6|tumour_vs_normal] Anti-inflammatory / Myeloids; labels present: ['Anti-inflammatory']
+2026-12-19 10:13:28 INFO [R6|tumour_vs_normal] primary: n_pairs=4 n_used=4 zero_both=0 HL=-1.971 CI=(-3.072, -1.522) p=0.125 count_model=glm_fixed
+2026-12-19 10:13:28 INFO [R6|tumour_vs_normal] Pro-inflammatory / Myeloids; labels present: ['Pro-inflammatory']
+2026-12-19 10:13:28 INFO [R6|tumour_vs_normal] primary: n_pairs=4 n_used=4 zero_both=0 HL=-0.3315 CI=(-0.7267, -0.01881) p=0.125 count_model=glm_fixed
+2026-12-19 10:13:28 INFO [R6|border_vs_normal] Anti-inflammatory / Myeloids; labels present: ['Anti-inflammatory']
+2026-12-19 10:13:28 INFO [R6|border_vs_normal] primary: n_pairs=5 n_used=5 zero_both=0 HL=-1.839 CI=(-2.561, -1.153) p=0.0625 count_model=glm_fixed
+2026-12-19 10:13:28 INFO [R6|border_vs_normal] Pro-inflammatory / Myeloids; labels present: ['Pro-inflammatory']
+2026-12-19 10:13:28 INFO [R6|border_vs_normal] primary: n_pairs=5 n_used=5 zero_both=0 HL=-0.7453 CI=(-1.796, -0.2534) p=0.0625 count_model=glm_fixed
+2026-12-19 10:13:29 INFO wrote aim2_exploratory_r6_estimates.tsv (24 rows) - parent compartment Myeloids, excluded labels ['Unknown', 'Epithelial cells', 'Unspecified Plasma']
+2026-12-19 10:13:29 INFO 24_aim2_r6_exploratory finished for KUL3
+2026-12-19 11:35:26 INFO === 24_aim2_r6_exploratory started (UTC 2026-12-19T11:35:26Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:35:26 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:35:26 INFO R6 labels present in KUL3: ['Anti-inflammatory', 'Pro-inflammatory']
+2026-12-19 11:35:26 INFO [R6|tumour_vs_normal] Anti-inflammatory / Myeloids; labels present: ['Anti-inflammatory']
+2026-12-19 11:35:26 INFO [R6|tumour_vs_normal] primary: n_pairs=4 n_used=4 zero_both=0 HL=-1.971 CI=(-3.072, -1.522) p=0.125 count_model=glm_fixed
+2026-12-19 11:35:26 INFO [R6|tumour_vs_normal] Pro-inflammatory / Myeloids; labels present: ['Pro-inflammatory']
+2026-12-19 11:35:26 INFO [R6|tumour_vs_normal] primary: n_pairs=4 n_used=4 zero_both=0 HL=-0.3315 CI=(-0.7267, -0.01881) p=0.125 count_model=glm_fixed
+2026-12-19 11:35:26 INFO [R6|border_vs_normal] Anti-inflammatory / Myeloids; labels present: ['Anti-inflammatory']
+2026-12-19 11:35:26 INFO [R6|border_vs_normal] primary: n_pairs=5 n_used=5 zero_both=0 HL=-1.839 CI=(-2.561, -1.153) p=0.0625 count_model=glm_fixed
+2026-12-19 11:35:26 INFO [R6|border_vs_normal] Pro-inflammatory / Myeloids; labels present: ['Pro-inflammatory']
+2026-12-19 11:35:26 INFO [R6|border_vs_normal] primary: n_pairs=5 n_used=5 zero_both=0 HL=-0.7453 CI=(-1.796, -0.2534) p=0.0625 count_model=glm_fixed
+2026-12-19 11:35:27 INFO wrote aim2_exploratory_r6_estimates.tsv (24 rows) - parent compartment Myeloids, excluded labels ['Unknown', 'Epithelial cells', 'Unspecified Plasma']
+2026-12-19 11:35:27 INFO 24_aim2_r6_exploratory finished for KUL3
+2026-12-19 12:09:41 INFO === 24_aim2_r6_exploratory started (UTC 2026-12-19T12:09:41Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:09:41 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:09:41 INFO R6 labels present in KUL3: ['Anti-inflammatory', 'Pro-inflammatory']
+2026-12-19 12:09:41 INFO [R6|tumour_vs_normal] Anti-inflammatory / Myeloids; labels present: ['Anti-inflammatory']
+2026-12-19 12:09:42 INFO [R6|tumour_vs_normal] primary: n_pairs=4 n_used=4 zero_both=0 HL=-1.971 CI=(-3.072, -1.522) p=0.125 count_model=glm_fixed
+2026-12-19 12:09:42 INFO [R6|tumour_vs_normal] Pro-inflammatory / Myeloids; labels present: ['Pro-inflammatory']
+2026-12-19 12:09:42 INFO [R6|tumour_vs_normal] primary: n_pairs=4 n_used=4 zero_both=0 HL=-0.3315 CI=(-0.7267, -0.01881) p=0.125 count_model=glm_fixed
+2026-12-19 12:09:42 INFO [R6|border_vs_normal] Anti-inflammatory / Myeloids; labels present: ['Anti-inflammatory']
+2026-12-19 12:09:42 INFO [R6|border_vs_normal] primary: n_pairs=5 n_used=5 zero_both=0 HL=-1.839 CI=(-2.561, -1.153) p=0.0625 count_model=glm_fixed
+2026-12-19 12:09:42 INFO [R6|border_vs_normal] Pro-inflammatory / Myeloids; labels present: ['Pro-inflammatory']
+2026-12-19 12:09:42 INFO [R6|border_vs_normal] primary: n_pairs=5 n_used=5 zero_both=0 HL=-0.7453 CI=(-1.796, -0.2534) p=0.0625 count_model=glm_fixed
+2026-12-19 12:09:42 INFO wrote aim2_exploratory_r6_estimates.tsv (24 rows) - parent compartment Myeloids, excluded labels ['Unknown', 'Epithelial cells', 'Unspecified Plasma']
+2026-12-19 12:09:42 INFO 24_aim2_r6_exploratory finished for KUL3

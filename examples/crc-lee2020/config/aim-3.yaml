@@ -1,0 +1,38 @@
+# Aim-3 (exploratory) implementation constants — owned by the Aim-3 analyst.
+# RULE (as for aim-1/aim-2): ONLY settings the frozen config/config.yaml does not define. Every Aim-3 RULE
+# - the four analyses, the LR list, the support criteria, the covariates, the trend test, the resolutions -
+# comes from the frozen config (`aim3`, `ligand_receptor`, `gene_sets`, `populations`, `stats`) and from
+# docs/study-plan.md §7.6. Aim 3 is hypothesis-generating: nominal p only, no verdict vocabulary.
+aim: 3
+discovery_cohort: SMC                 # 3a (23 tumours), 3c paired contrast, 3d re-clustering
+validation_cohort: KUL3               # 3b triples, 3c core pairs, 3a sign consistency (descriptive)
+contrast_primary: tumour_vs_normal
+contrast_secondary: border_vs_normal
+
+evidence_level: "exploratory (hypothesis only)"     # stamped on every Aim-3 output table
+mechanism_established: "NO"                         # printed in every hypothesis-ledger row (plan §7.6)
+# Verdict / discovery vocabulary that may never appear in an Aim-3 output (plan §7.6, §9 risk 13).
+# NOTE: the word "mechanism" is NOT banned - the plan REQUIRES the disclaimer "mechanism established: NO"
+# in every ledger row; what is banned is asserting one, which these words would do.
+# ("mechanism established: NO" and "not confirmatory" style disclaimers are handled by wording the Aim-3
+# outputs so that these words are never needed at all.)
+forbidden_vocabulary: [reproduced, reproduces, reproduction, confirmed, confirms, confirmatory,
+                       significant, significantly, validated, validates, proves, proven, demonstrates,
+                       demonstrated, causal]
+
+estimation:
+  n_cpus: 2                           # = config: threads
+  partial_method: rank_residuals      # partial Spearman = Pearson on the residual ranks (see docs/deviations-proposed-aim3.md A3-2)
+
+reclustering:                         # 3d: only switches and resource limits; rules are config: aim3.reclustering
+  enabled: true
+  max_cells: 20000                    # refuse (and record "dropped") above this many cells in the compartment
+  max_estimated_gb: 4.0               # pre-flight RAM estimate ceiling (docs/compute.md: ~8 GB machine)
+  n_hvg: 2000
+  n_pcs: 30
+  n_neighbors: 15
+
+reporting:
+  table_prefix: aim3_exploratory_     # see docs/deviations-proposed-aim3.md A3-1 (plan §11 task 9 vs the
+                                      # orchestrator's results/tables/aim3_*.tsv)
+  summary_file: results/summary/aim-3.md

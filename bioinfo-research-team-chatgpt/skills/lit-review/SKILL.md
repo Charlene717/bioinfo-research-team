@@ -14,7 +14,8 @@ Delegate to **`literature-scout`** (may appear as `bioinfo-research-team:literat
 2. Brief `literature-scout` with: the question; the mode (`background scan`, `related work for <section>`, `novelty check for "<claim>"`, or `verify refs/references.bib`); the time window if the user set one; output paths `refs/literature-review.md`, `refs/references.bib`, `refs/search-log.md`; the requirement that every reference is resolved via Crossref/PubMed/Europe PMC and preprints/retractions are flagged.
 3. For a broad topic, split into 2–3 sub-questions and run scouts in parallel in **parallel mode** (each writes only `refs/partial/<slug>-review.md` and `refs/partial/<slug>.bib`), then brief one scout to merge: deduplicate by DOI into `refs/references.bib` (existing keys unchanged), write the combined `refs/literature-review.md`, and append all queries to `refs/search-log.md`.
 4. Read the returned `refs/literature-review.md`. Check: PRISMA-style counts present, gap statement explicit, must-cite list ≤ 10, verification status stated. Send it back if any are missing.
-5. Update `PROJECT.md` (phase 1, key gap statement, open questions) and append the scouts' notebook entries.
+5. **Full-text check.** If the scout reports key papers whose full text it could not reach (see `refs/fulltext/NEEDED.md`), ask the user before going on: give the links, the file names to save under `refs/fulltext/`, and the command `python tools/fetch_fulltext.py --open`, which opens every missing paper in their browser so they can download it through their institution. When the files are in place, send the scout back to re-read them and correct anything that was written at abstract level. Proceed on abstracts only if the user says so; record that decision in `PROJECT.md` and carry the `abstract-level` label forward.
+6. Update `PROJECT.md` (phase 1, key gap statement, open questions) and append the scouts' notebook entries.
 
 ## Report to the user
 

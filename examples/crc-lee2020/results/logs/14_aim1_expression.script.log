@@ -1,0 +1,45 @@
+2026-12-19 10:08:42 INFO === 14_aim1_expression started (UTC 2026-12-19T10:08:42Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:08:42 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 10:08:43 INFO [R3/all_stromal|tumour_vs_normal] Cell_type Stromal cells: 9 of 10 declared pairs complete (>= 20 cells in both members)
+2026-12-19 10:09:18 INFO [R5b/all_myeloid|tumour_vs_normal] Cell_type Myeloids: 9 of 10 declared pairs complete (>= 20 cells in both members)
+2026-12-19 10:09:40 INFO [R9/cd8_t_cells|tumour_vs_normal] Cell_subtype CD8+ T cells: 10 of 10 declared pairs complete (>= 20 cells in both members)
+2026-12-19 10:09:57 INFO [R9/all_t_cells|tumour_vs_normal] Cell_type T cells: 10 of 10 declared pairs complete (>= 20 cells in both members)
+2026-12-19 10:10:24 INFO [R9/all_t_minus_treg|tumour_vs_normal] pooled T_cells_minus_Tregs: 10 of 10 declared pairs complete (>= 20 cells in both members)
+2026-12-19 10:10:49 INFO wrote aim1_expression_targets.tsv (5 target-version rows), per-gene (69 rows)
+2026-12-19 10:10:49 INFO R9 decomposition (median share over pairs):
+       share_composition  share_within
+gene                                  
+CTLA4           0.640110      0.359890
+PDCD1           0.349549      0.650451
+TIGIT           0.529450      0.470550
+2026-12-19 10:10:49 INFO 14_aim1_expression finished for SMC
+2026-12-19 11:30:48 INFO === 14_aim1_expression started (UTC 2026-12-19T11:30:48Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:30:48 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:30:48 INFO [R3/all_stromal|tumour_vs_normal] Cell_type Stromal cells: 9 of 10 declared pairs complete (>= 20 cells in both members)
+2026-12-19 11:31:23 INFO [R5b/all_myeloid|tumour_vs_normal] Cell_type Myeloids: 9 of 10 declared pairs complete (>= 20 cells in both members)
+2026-12-19 11:31:46 INFO [R9/cd8_t_cells|tumour_vs_normal] Cell_subtype CD8+ T cells: 10 of 10 declared pairs complete (>= 20 cells in both members)
+2026-12-19 11:32:03 INFO [R9/all_t_cells|tumour_vs_normal] Cell_type T cells: 10 of 10 declared pairs complete (>= 20 cells in both members)
+2026-12-19 11:32:25 INFO [R9/all_t_minus_treg|tumour_vs_normal] pooled T_cells_minus_Tregs: 10 of 10 declared pairs complete (>= 20 cells in both members)
+2026-12-19 11:32:45 INFO wrote aim1_expression_targets.tsv (5 target-version rows), per-gene (69 rows)
+2026-12-19 11:32:45 INFO R9 decomposition (median share over pairs):
+       share_composition  share_within
+gene                                  
+CTLA4           0.640110      0.359890
+PDCD1           0.349549      0.650451
+TIGIT           0.529450      0.470550
+2026-12-19 11:32:45 INFO 14_aim1_expression finished for SMC
+2026-12-19 12:04:36 INFO === 14_aim1_expression started (UTC 2026-12-19T12:04:36Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:04:36 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:04:36 INFO [R3/all_stromal|tumour_vs_normal] Cell_type Stromal cells: 9 of 10 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:05:11 INFO [R5b/all_myeloid|tumour_vs_normal] Cell_type Myeloids: 9 of 10 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:05:35 INFO [R9/cd8_t_cells|tumour_vs_normal] Cell_subtype CD8+ T cells: 10 of 10 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:05:53 INFO [R9/all_t_cells|tumour_vs_normal] Cell_type T cells: 10 of 10 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:06:20 INFO [R9/all_t_minus_treg|tumour_vs_normal] pooled T_cells_minus_Tregs: 10 of 10 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:06:44 INFO wrote aim1_expression_targets.tsv (5 target-version rows), per-gene (69 rows)
+2026-12-19 12:06:44 INFO R9 decomposition (median share over pairs):
+       share_composition  share_within
+gene                                  
+CTLA4           0.640110      0.359890
+PDCD1           0.349549      0.650451
+TIGIT           0.529450      0.470550
+2026-12-19 12:06:44 INFO 14_aim1_expression finished for SMC

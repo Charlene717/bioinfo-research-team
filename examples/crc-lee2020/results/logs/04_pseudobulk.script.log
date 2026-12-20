@@ -1,0 +1,16 @@
+2026-12-19 07:46:03 INFO === 04_pseudobulk started (UTC 2026-12-19T07:46:03Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 07:46:04 INFO [SMC] cell_counts_by_sample: 1254 rows, total 63689 cells, 339 zero cells in grid
+2026-12-19 07:46:04 INFO [KUL3] cell_counts_by_sample: 756 rows, total 27414 cells, 239 zero cells in grid
+2026-12-19 07:46:07 INFO [SMC] loaded 63689 cells x 33694 genes, nnz=119755418, dtype=int32; RSS 1.07 GB
+2026-12-19 07:46:07 INFO [SMC] pooled SPP1+ = ['SPP1+']
+2026-12-19 07:46:07 INFO [SMC] 1223 pseudobulk groups
+2026-12-19 07:46:08 INFO [SMC] UMI conservation check passed (622669375 UMI)
+2026-12-19 07:46:12 INFO [SMC] wrote pseudobulk_counts_SMC.tsv.gz (15.2 MB)
+2026-12-19 07:46:12 INFO [SMC] stromal markers: 60 rows; done in 8 s; peak RSS 1.38 GB
+2026-12-19 07:46:13 INFO [KUL3] loaded 27414 cells x 33694 genes, nnz=47813836, dtype=int32; RSS 1.38 GB
+2026-12-19 07:46:13 INFO [KUL3] pooled SPP1+ = ['SPP1+A', 'SPP1+B']
+2026-12-19 07:46:13 INFO [KUL3] 692 pseudobulk groups
+2026-12-19 07:46:13 INFO [KUL3] UMI conservation check passed (211036629 UMI)
+2026-12-19 07:46:15 INFO [KUL3] wrote pseudobulk_counts_KUL3.tsv.gz (8.7 MB)
+2026-12-19 07:46:16 INFO [KUL3] stromal markers: 60 rows; done in 4 s; peak RSS 1.38 GB
+2026-12-19 07:46:16 INFO 04_pseudobulk finished; peak RSS 1.38 GB. Next: python analysis/05_qc_report.py

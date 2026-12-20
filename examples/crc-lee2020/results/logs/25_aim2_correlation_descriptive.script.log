@@ -1,0 +1,21 @@
+2026-12-19 10:13:30 INFO === 25_aim2_correlation_descriptive started (UTC 2026-12-19T10:13:30Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:13:30 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 10:13:31 INFO R11 FAP gate: statistic=FAP log1p-CP10K n_pass=4 of n_both=4 -> 3*n_pass >= 2*n_both is True
+2026-12-19 10:13:33 INFO [R10|KUL3] rho=-0.4 p_perm=0.75252 n_used=4/5 (b=7525)
+2026-12-19 10:13:35 INFO [R11|KUL3] rho=0.2 p_perm=0.78622 n_used=5/5 (b=7862)
+2026-12-19 10:13:35 INFO wrote aim2_correlation_targets.tsv (2 rows) for 5 core samples
+2026-12-19 10:13:35 INFO 25_aim2_correlation_descriptive finished for KUL3
+2026-12-19 11:35:28 INFO === 25_aim2_correlation_descriptive started (UTC 2026-12-19T11:35:28Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:35:28 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:35:29 INFO R11 FAP gate: statistic=FAP log1p-CP10K n_pass=4 of n_both=4 -> 3*n_pass >= 2*n_both is True
+2026-12-19 11:35:30 INFO [R10|KUL3] rho=-0.4 p_perm=0.75252 n_used=4/5 (b=7525)
+2026-12-19 11:35:32 INFO [R11|KUL3] rho=0.2 p_perm=0.78622 n_used=5/5 (b=7862)
+2026-12-19 11:35:32 INFO wrote aim2_correlation_targets.tsv (2 rows) for 5 core samples
+2026-12-19 11:35:32 INFO 25_aim2_correlation_descriptive finished for KUL3
+2026-12-19 12:09:44 INFO === 25_aim2_correlation_descriptive started (UTC 2026-12-19T12:09:44Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:09:44 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:09:45 INFO R11 FAP gate: statistic=FAP log1p-CP10K n_pass=4 of n_both=4 -> 3*n_pass >= 2*n_both is True
+2026-12-19 12:09:46 INFO [R10|KUL3] rho=-0.4 p_perm=0.75252 n_used=4/5 (b=7525)
+2026-12-19 12:09:49 INFO [R11|KUL3] rho=0.2 p_perm=0.78622 n_used=5/5 (b=7862)
+2026-12-19 12:09:49 INFO wrote aim2_correlation_targets.tsv (2 rows) for 5 core samples
+2026-12-19 12:09:49 INFO 25_aim2_correlation_descriptive finished for KUL3

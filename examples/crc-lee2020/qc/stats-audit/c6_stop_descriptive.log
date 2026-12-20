@@ -1,0 +1,58 @@
+Epithelial pseudobulks found for 20 of 20 matched samples; missing: []
+
+A. log1p-CP10K of COLONOCYTE_TERMINAL genes (rows) per sample; n_cells and total UMI below
+         SMC01-T  SMC01-N  SMC02-T  SMC02-N  SMC03-T  SMC03-N  SMC04-T  SMC04-N  SMC05-T  SMC05-N  SMC06-T  SMC06-N  SMC07-T  SMC07-N  SMC08-T  SMC08-N  SMC09-T  SMC09-N  SMC10-T  SMC10-N
+gene                                                                                                                                                                                       
+CA1         0.00     0.75     0.00     0.91     0.00     0.64     0.00     0.93     0.00     0.28     0.00     0.55     0.00     0.55     0.00     0.19     0.00     0.60     0.04     0.26
+CA2         0.05     1.13     0.01     1.55     0.61     1.28     0.01     1.37     1.16     1.84     0.10     1.94     0.09     1.64     0.01     1.21     0.09     1.62     0.05     1.37
+MS4A12      0.05     0.12     0.00     0.43     0.00     0.28     0.00     0.10     0.00     0.65     0.00     0.24     0.00     0.47     0.00     0.31     0.02     0.52     0.00     0.59
+AQP8        0.00     0.40     0.01     0.53     0.00     0.21     0.00     0.75     0.00     2.40     0.00     1.23     0.01     1.37     0.01     0.00     0.00     0.71     0.00     1.92
+GUCA2A      0.04     1.30     0.12     2.43     0.00     2.52     0.04     4.06     0.10     2.92     0.00     1.59     0.67     2.02     0.01     2.91     0.16     4.28     0.14     2.42
+GUCA2B      0.00     0.93     0.02     2.37     0.01     2.72     0.01     4.04     0.00     2.67     0.00     1.03     0.02     2.19     0.00     3.36     0.01     4.09     0.07     2.81
+CEACAM7     0.12     0.05     0.02     0.25     0.07     0.58     0.05     1.08     0.00     1.00     0.01     0.73     0.02     0.42     0.03     0.66     0.33     1.03     0.10     0.99
+            SMC01-T  SMC01-N  SMC02-T  SMC02-N   SMC03-T  SMC03-N  SMC04-T  SMC04-N  SMC05-T  SMC05-N  SMC06-T  SMC06-N   SMC07-T  SMC07-N  SMC08-T  SMC08-N   SMC09-T  SMC09-N  SMC10-T  SMC10-N
+n_cells        1093      159      352      119       796       65      307      169       13       75      189       23       542      128      320       18      1887      189      511      125
+total_umi  22967787  2024254  8162628  1346121  16778683  1022785  6586600  1501935    91555   672457  4455341   148899  12634066  1267852  6089548   139386  36648007   986934  8044234  1319427
+
+B. frozen scale (z over the 8 eligible pairs, as the C6 code)
+  SMC01: tumour -0.803  normal +0.024  diff -0.827
+  SMC02: tumour -0.868  normal +0.730  diff -1.598
+  SMC03: tumour -0.749  normal +0.551  diff -1.301
+  SMC04: tumour -0.867  normal +1.147  diff -2.014
+  SMC05: tumour -0.658  normal +1.477  diff -2.135  <- sub-20-cell member, NOT eligible (descriptive only)
+  SMC06: tumour -0.870  normal +0.669  diff -1.539
+  SMC07: tumour -0.794  normal +0.835  diff -1.628
+  SMC08: tumour -0.876  normal +0.463  diff -1.339  <- sub-20-cell member, NOT eligible (descriptive only)
+  SMC09: tumour -0.724  normal +1.346  diff -2.070
+  SMC10: tumour -0.810  normal +1.183  diff -1.993
+  check vs results/tables/c6_colonocyte_SMC.tsv: min -2.070, max -0.827
+  pairs with tumour < normal: 10 of 10
+
+C. descriptive scale (z over all 10 pairs)
+  SMC01: tumour -0.807  normal +0.026  diff -0.833
+  SMC02: tumour -0.870  normal +0.719  diff -1.589
+  SMC03: tumour -0.750  normal +0.547  diff -1.298
+  SMC04: tumour -0.869  normal +1.135  diff -2.004
+  SMC05: tumour -0.658  normal +1.362  diff -2.020  <- sub-20-cell member, NOT eligible (descriptive only)
+  SMC06: tumour -0.872  normal +0.625  diff -1.497
+  SMC07: tumour -0.796  normal +0.778  diff -1.574
+  SMC08: tumour -0.878  normal +0.453  diff -1.331  <- sub-20-cell member, NOT eligible (descriptive only)
+  SMC09: tumour -0.729  normal +1.310  diff -2.039
+  SMC10: tumour -0.811  normal +1.087  diff -1.899
+  pairs with tumour < normal: 10 of 10
+
+D. exact tests
+  sign test 8/8 down: two-sided p = 0.00781; one-sided p = 0.00391
+  sign test 10/10 down: two-sided p = 0.00195; one-sided p = 0.00098
+  sign test 9/10 down: two-sided p = 0.02148; one-sided p = 0.01074
+  per pair, number of the 7 genes lower in tumour (log1p-CP10K):
+    SMC01: 6 of 7
+    SMC02: 7 of 7
+    SMC03: 7 of 7
+    SMC04: 7 of 7
+    SMC05: 7 of 7  (sub-20-cell member)
+    SMC06: 7 of 7
+    SMC07: 7 of 7
+    SMC08: 6 of 7  (sub-20-cell member)
+    SMC09: 7 of 7
+    SMC10: 7 of 7

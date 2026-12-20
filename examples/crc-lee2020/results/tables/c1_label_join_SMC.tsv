@@ -1,0 +1,2 @@
+n_cells_matrix	n_cells_annotation	n_duplicate_barcodes_matrix	n_duplicate_index_annotation	n_matrix_not_in_annotation	n_annotation_not_in_matrix	n_matched	n_join_mismatches	pct_matched_of_matrix	one_to_one	cohort	expected_cells_config	matrix_total_equals_expected	annotation_total_equals_expected	n_barcode_prefix_ne_sample	n_samples	n_samples_with_multiple_patient_or_class
+63689	63689	0	0	0	0	63689	0	100.0	True	SMC	63689	True	True	0	33	0

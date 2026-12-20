@@ -1,0 +1,18 @@
+cohort	check	expected	observed	status
+SMC	total cells = expected_cells	63689	63689	PASS
+SMC	n_patients	23	23	PASS
+SMC	samples with class not in {Tumor,Normal,Border}	0	0	PASS
+SMC	duplicated sample ids	0	0	PASS
+SMC	samples listed in config.excluded_samples that are in the sheet	0	0	PASS
+SMC	n_matched_pairs (Tumor+Normal)	10	10	PASS
+SMC	tumour_only_patients	13	13	PASS
+SMC	SMC samples below min200	informational	0	INFO
+KUL3	total cells = expected_cells	27414	27414	PASS
+KUL3	n_patients	6	6	PASS
+KUL3	samples with class not in {Tumor,Normal,Border}	0	0	PASS
+KUL3	duplicated sample ids	0	0	PASS
+KUL3	samples listed in config.excluded_samples that are in the sheet	1	1	PASS
+KUL3	below-min200 samples == config.excluded_samples	['KUL31-T']	['KUL31-T']	PASS
+KUL3	n_core_pairs (Tumor+Normal both >= min200)	5	5	PASS
+KUL3	n_border_pairs (Border+Normal both >= min200)	6	6	PASS
+KUL3	n_complete_triples	5	5	PASS

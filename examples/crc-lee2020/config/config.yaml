@@ -1,0 +1,392 @@
+# Single source of parameters for crc-lee2020. Analysis scripts READ every threshold, gene set,
+# ligand-receptor pair, seed and test option from this file; nothing below is hard-coded in a script.
+# Frozen at the `g1-plan-approved` tag. Later edits require a decision-log row in docs/study-plan.md §14,
+# a row in docs/study-plan-changelog.md, and the tag `g1-plan-amend-<n>`. Plan sections are given as `# plan §x`.
+# Round 3 (2026-12-19): keys added/changed for docs/stats-audit/plan-round-2.md Critical 1, Major 1-3, Minor 1-11.
+# Round 3 conditions (2026-12-19): keys added/changed for docs/stats-audit/plan-round-3.md C1-C14 (+ O2, O4).
+project: crc-lee2020
+seed: 20240101          # numpy, every bootstrap and every permutation
+threads: 2              # docs/compute.md: 2 cores, ~8 GB RAM
+language: python_only   # no R in this environment; edgeR/DESeq2 (R) are unavailable by design
+
+reference:
+  genome: GRCh38
+  annotation: ""        # not needed: analysis starts from author count matrices (gene symbols)
+  gene_to_arm:          # plan §7.0 C7 (non-gating descriptive control)
+    source: "NCBI FTP ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz"
+    field: map_location # e.g. "7p22.1" -> arm 7p; ambiguous/empty/multi-arm entries dropped
+    required: false     # if the file cannot be retrieved, C7 is dropped and listed as a limitation
+
+cohorts:
+  SMC:
+    accession: GSE132465
+    n_patients: 23
+    n_matched_pairs: 10          # SMC01-10
+    tumour_only_patients: 13     # SMC11, SMC14-25  (plan §7.2 secondary unpaired arm)
+    expected_cells: 63689
+  KUL3:
+    accession: GSE144735
+    n_patients: 6
+    expected_cells: 27414
+    excluded_samples: [KUL31-T]  # < 200 cells (75); plan §6
+    n_core_pairs: 5
+    n_border_pairs: 6
+    n_complete_triples: 5        # plan §7.6 3b
+
+inclusion:                       # plan §6
+  min_parent_cells: 20           # primary
+  min_parent_cells_sensitivity: 50
+  min_parent_cells_counts: usable_parent_cells   # compartment cells minus excluded labels (primary); the
+                                                 # retain-excluded sensitivity applies the minimum to all compartment cells (amendment 1)
+  min_cells_per_sample: 200
+  min_cells_per_pseudobulk: 20
+  min_cells_per_pseudobulk_sensitivity: 50
+  usable_pairs_for_verdict_smc: 9        # n_used (after zero-in-both drop) of 10 -> verdict allowed
+  usable_pairs_reported_min_smc: 7       # 7-8 -> run and reported, pre-declared inconclusive-by-design
+  pairs_required_consistency_kul3: 5     # all 5 eligible core pairs (plan §7.5); renamed from
+                                         # usable_pairs_for_verdict_kul3 - KUL3 issues no verdict
+  pairs_required_consistency_kul3_border: 6   # all 6 border pairs
+  usable_pairs_expression_smc: 7         # complete pairs needed for an expression verdict (else inconclusive)
+  min_n_used_for_interval: 5             # KUL3 only: n_used <= 4 -> no useful exact interval -> consistency
+                                         # label not testable (plan §3, §7.5); SMC n_used < 9 -> §7.4.1 row 2
+  min_n_used_for_interval_scope: KUL3_consistency_label   # plan-round-3 C2
+  excluded_subtypes_from_numerator_and_denominator:   # plan §7.2, domain review C2
+    - Unknown
+    - "Epithelial cells"        # KUL3 generic label
+    - "Unspecified Plasma"      # KUL3
+  unknown_gap_flag_pp: 5.0      # tumour-minus-normal Unknown percentage-point gap -> completeness flag
+
+stats:                           # plan §3, §7.2, §7.4
+  zero_tolerance_abs: 1.0e-8                 # |estimate| <= this has no sign (all four lists; amendment 2)
+  n_used_definition: nonzero_paired_differences   # realised signed-rank n; count model and weighted estimate drop zero-in-both only
+  unpaired_interval_level_rule: "exact Moses interval at the smallest attainable level >= 0.95; maximum attainable where none reaches it"
+  primary_transform: "logit((k + 0.5) / (N + 1))"
+  zero_in_both_difference: 0.0   # pairs with k = 0 in both members contribute exactly 0
+  primary_test: wilcoxon_exact
+  wilcoxon:
+    method: exact
+    zero_method: wilcox          # exact zeros dropped; realised n recorded and used for p_min_attainable
+    tie_fallback: sign_flip_permutation   # ties in |delta| -> exact sign-flip permutation on observed ranks
+    alternative: two-sided
+  estimand: hodges_lehmann_pseudomedian
+  interval: walsh_average_exact  # attained level printed per row
+  interval_level_rule: "smallest attainable level >= 0.95; max attainable where none reaches 0.95 (n = 5)"
+  attained_ci_level:             # keyed by n_used (plan §3, round-2 Minor 1)
+    n10: 0.9512
+    n9: 0.9609
+    n8: 0.9609
+    n7: 0.9531
+    n6: 0.9688
+    n5: 0.9375                   # maximum attainable; below 0.95
+  bootstrap:
+    n_resamples: 10000
+    method: BCa                  # sensitivity row only, never a decision statistic
+  p_min_attainable_formula: "2 / 2**n_used"
+  usable_pairs_counted_after_zero_drop: true   # plan §6, §7.4.1 (round-2 Major 1)
+  p_min_screen: "0.05 / m"       # = 0.00625 at m = 8; coincides with n_used <= 8
+  fdr: 0.05
+  fdr_method: BH
+  minimal_interesting_effect_logit: 0.5
+  not_reproduced_rule: "interval entirely inside (-0.5, +0.5) OR interval excludes 0 in the opposite direction"
+  verdict_precedence:            # plan §7.4.1 - composition targets, first match wins
+    - not_testable
+    - inconclusive_underpowered_by_design
+    - inconclusive_control_failed
+    - reproduced
+    - inconclusive_transform_sensitive      # count model fails to agree in sign (takes precedence)
+    - inconclusive_estimator_sensitive      # only the precision-weighted estimate fails to agree
+    - not_reproduced
+    - inconclusive_nominal_only             # interval excludes 0 in the predicted direction but q >= 0.05
+    - inconclusive_underpowered             # catch-all ("everything else"; plan-round-3 C1)
+  sign_agreement_rule: "fails to agree = disagreeing in sign with HL, or exactly 0 (incl. MH with numerator = denominator)"   # plan-round-3 C1
+  reproduced_below_mie_note: "effect below the minimal interesting effect"   # notes text when row 4 fires with the interval inside (0, 0.5); plan-round-3 O2
+  verdict_rule_id_format: "<section>-<row>"  # e.g. 7.4.2-2 vs 7.4.2-7 (plan-round-3 C14)
+  verdict_precedence_expression:  # plan §7.4.2
+    - not_testable                          # verdict_rule_id 7.4.2-1
+    - inconclusive_underpowered             # verdict_rule_id 7.4.2-2: < 7 complete pairs
+    - inconclusive_control_failed           # verdict_rule_id 7.4.2-3: C2 failed for the compartment, or C8 failed,
+                                            #   or C3 failed for SPP1+ (R5b only)  (plan-round-3 C4)
+    - reproduced                            # verdict_rule_id 7.4.2-4
+    - inconclusive_stress_sensitive         # verdict_rule_id 7.4.2-5
+    - not_reproduced                        # verdict_rule_id 7.4.2-6
+    - inconclusive_underpowered             # verdict_rule_id 7.4.2-7: anything else
+  verdict_precedence_correlation: # plan §7.4.3
+    - not_testable_as_test_of_qi2022fap     # R11 only, gate failed
+    - inconclusive_underpowered_by_design   # n_used < 20
+    - inconclusive_control_failed
+    - reproduced
+    - not_reproduced
+    - inconclusive_underpowered
+  verdict_precedence_annotation_sanity:     # plan §7.4.4
+    - not_testable
+    - label_consistent
+    - label_inconsistent
+    - label_unclear
+  zero_estimate_has_no_sign: true           # fails any sign-agreement requirement; applies to all four lists (plan §7.4; plan-round-3 C1)
+  families:                      # plan §7.3
+    confirmatory: [R1, R3, R4, R5b, R7, R9, R10, R11]          # m = 8, SMC only (no BH in KUL3)
+    annotation_sanity: [R2, R5a, R8]                            # no family-level BH; R8 BH within its gene set
+    exploratory: [R6, aim3a, aim3b, aim3c, aim3d]               # BH within Aim 3's four analyses only;
+                                                                # R6, sensitivity rows and annexes: nominal p only
+    m_fixed: 8                   # untested targets do not shrink the family
+    untested_p: 1.0              # not testable / < 7 pairs / R11 gate failed -> enters BH with p = 1
+    computed_for_cohorts: [SMC]  # plan §7.5: KUL3 rows carry no q column
+  count_model:                   # plan §3, §7.2 - co-primary, fitted for EVERY composition target
+    implementation: binomial_glm_patient_fixed
+    scale: X2                    # quasi-binomial dispersion: GLM(...).fit(scale="X2")
+    reference: t_df_resid
+    drop_zero_both: true
+    usable_if: {converged: true, max_abs_beta: 10, max_se: 5}
+    fallback: mantel_haenszel_stratified    # statsmodels.stats.contingency_tables.StratifiedTable
+    fit_for_all_composition_targets: true
+    sign_agreement_required: true
+    report_column: count_model_used         # glm_fixed | mh_fallback
+  gee:                           # secondary count-based sensitivity only
+    family: binomial
+    link: logit
+    cov_struct: exchangeable
+    cov_type: bias_reduced       # Mancl-DeRouen style small-sample correction
+    reference_distribution: "t(n_clusters - p)"
+  precision_weights: "w = 1/(v_T + v_N); v = 1/(k+0.5) + 1/(N-k+0.5) per member"   # round-2 Minor 2
+  precision_weights_drop_zero_both: true
+  estimator_sensitivity_rule: "sign must agree across rank, precision-weighted and count estimates"
+  spearman:                      # plan §7.2, §7.4.3 - R10, R11
+    min_n_used: 20               # of 23 SMC tumours, else inconclusive (underpowered by design)
+    p_method: monte_carlo_permutation
+    n_permutations: 10000        # p = (b + 1) / (B + 1); seed = project seed 20240101
+    permutation_seed: 20240101
+    ci: bootstrap
+    n_resamples: 10000
+    ci_used_for_verdict: false   # scope: R10/R11 verdicts only; Aim 3a may use its bootstrap CI (plan §7.3 item 3)
+    two_sided: abs_rho           # b = #{permutations with |rho*| >= |rho_obs|}; p = (b + 1)/(B + 1) (plan-round-3 C7)
+    permute: tumour_labels_of_one_fraction
+    ties: average_ranks
+    below_min_n: tested_enters_bh_with_computed_p   # n_used < 20: inconclusive by design, computed p enters BH (plan-round-3 C6)
+    kul3: descriptive_rho_only_no_consistency_label  # R10/R11 have no exact interval (plan §7.5; plan-round-3 C12)
+    report_mc_ci: clopper_pearson_95                 # 95 % CI for b/B beside each permutation p; never a verdict input (plan-round-3 O4)
+  R11_gate:                      # plan §7.2 - numeric
+    both_pseudobulks_min_cells: 20           # "tumours having both pseudobulks" (amendment 2)
+    tumour_min_cells: 200
+    rule: "FAP myofibroblast pseudobulk > pooled Stromal 1/2/3 in >= 2/3 of tumours with both pseudobulks"
+    rule_integer: "3*n_pass >= 2*n_both"   # exact integer form of >= 2/3 (plan-round-3 C8; float key 0.6667 deleted)
+    fap_detected: ">= 1 FAP UMI in the myofibroblast pseudobulk"   # plan-round-3 C8
+    fallback_detection_lt: 0.5   # FAP detected in < 50 % of myofibroblast pseudobulks -> use CAF_ACTIVATION score
+    on_failure: "verdict = not testable as a test of qi2022fap; stays in the family with p = 1"
+  leave_one_out: true            # reported range over refits for R1, R4, R7 and Aim 3a
+
+controls:                        # plan §7.0 — every rule is a numeric inequality on a named column
+  C1_join_mismatches_max: 0
+  C2_marker_rank_max_strict: 1   # T cells (CD3D), Myeloids (LYZ)
+  C2_marker_rank_max_lenient: 2  # Stromal / Epithelial may swap with each other only
+  C2_markers:                                  # plan §7.0 C2, amendment 2; docs/domain-brief.md compartment table
+    decisive:
+      "T cells": CD3D
+      "Myeloids": LYZ
+      "Stromal cells": COL1A1
+      "Epithelial cells": EPCAM
+    should_be_absent:
+      "T cells": [LYZ, EPCAM, MS4A1]
+      "Myeloids": [CD3D, EPCAM, MS4A1]
+      "Stromal cells": [EPCAM, PTPRC]
+      "Epithelial cells": [PTPRC, COL1A1]
+  C2_rank_strict_compartments: ["T cells", "Myeloids"]          # marker_rank == 1
+  C2_lenient_swap_partner: {"Stromal cells": "Epithelial cells", "Epithelial cells": "Stromal cells"}   # rank 2 only behind the partner
+  C2_aggregation: cohort_pooled_cell_type_pseudobulk            # all cells of the compartment, all samples of the cohort
+  C2_rank_definition: "1 + number of compartments with strictly higher pooled CP10K"
+  C2_should_be_absent_rank_min: 3
+  C2_should_be_absent_max_fraction_of_top: 0.1                  # OR cp10k <= 0.1 * top compartment (>= 10-fold below)
+  C2_absent_decisive_marker: fail
+  C2_should_be_absent_all_zero: pass
+  C2_per_sample_ranks: descriptive_only
+  C3_ambient_epi_rule: exceeds_max_of_sibling_subtypes   # round-2 Minor 5 (was "90th percentile")
+  C3_ambient_epi_inequality: "ambient_epi > max(sibling ambient_epi)"   # plan-round-3 C5 (replaces ambient_epi_pctile > 90)
+  C3_aggregation: any_evaluable_sample   # population fails C3 in a cohort if it fails in any evaluable sample (plan-round-3 C5; PI item P11)
+  C3_min_cells_evaluable: 20             # sample evaluable if the population pseudobulk has >= 20 cells; per-sample results are a column
+  C3_support_gene_percentile_min: 50     # support-set mean below the sibling-subtype median -> fail half 2
+  C3_support_sets:                       # round-2 Minor 5 - named per population
+    "SPP1+": [TREM2, APOE, APOC1]
+    Myofibroblasts: CONTRACTILE_PRIMARY
+    "Regulatory T cells": TREG_CANONICAL
+  C4_compartments: ["Epithelial cells", "Stromal cells", "Myeloids", "T cells"]
+  C4_gating: false               # round-2 Major 3: C4 is a FLAG and changes no verdict
+  C4_flag_hl_abs: 0.5            # c4_flag = abs(hl_estimate) >= 0.5 OR ...
+  C4_flag_majority_fraction: 0.8 # ... n_majority_sign >= ceil(0.8 * n_used); n_majority_sign = max(#pos, #neg)
+  C4_flag_cohorts: [SMC, KUL3]   # 8/10 SMC; 4/5 core, 5/6 border in KUL3
+  C5_min_patients_per_class: 2
+  C6_min_pairs_down: 8           # of 10; <= 7 -> STOP all biology
+  C6_fraction_rule: 0.8          # < 10 usable epithelial pairs: n_pairs_down >= ceil(0.8 * n_used)
+  C6_min_n_used: 9               # at n_used <= 8 C6 cannot pass and the STOP fires (round-2 Minor 6)
+  C6_amendment3:                 # POST-DATA (plan §7.0 C6, §14 amend-3). The frozen keys above still define the pre-registered outcome.
+    enabled: true
+    min_n_used: 8
+    max_sign_test_p_one_sided: 0.0547      # = P(X >= 8 | n = 10, p = 0.5)
+    deviation_label: "post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen"
+    verdict_rule_id_suffix: "-A3"
+    preregistered_verdict: "not issued (C6 STOP)"
+    scorecard_file: results/tables/deviation_A3_scorecard.tsv
+  C7_gating: false               # descriptive only
+  C7_reference: same_compartment_pooled_normal     # epithelium: = pooled normal-mucosa epithelial reference; epithelial-reference rows for other compartments = descriptive annex
+  C7_compartments: ["Epithelial cells", "Myeloids", "T cells", "Stromal cells"]
+  C7_min_cells_per_pseudobulk: 20
+  C7_chromosomes: autosomes_only
+  C7_exclude_gene_families: [IG, TR]
+  C7_min_reference_cp10k: 1.0
+  C7_log_ratio: "log2((cp10k + 1) / (ref + 1)), centred by the pseudobulk median over retained genes"
+  C7_min_genes_per_arm: 20
+  C7_arm_deviation_abs_log2: 0.2
+  C7_sample_pattern_rule: "n_dev(Epithelial) > max n_dev over evaluable Myeloids, T cells, Stromal cells of the same tumour sample"
+  C7_cohort_rule: "2 * n_samples_pattern > n_evaluable_tumour_samples"
+  C8_signal_x: XIST_cp10k                       # all-cell raw-UMI pseudobulk; CP10K = UMI / total_umi * 1e4
+  C8_signal_y: [RPS4Y1_cp10k, DDX3Y_cp10k]      # summed
+  C8_x_min_cp10k: 0.3                           # F requires X >= 0.3
+  C8_y_min_cp10k: 0.03                          # M requires Y >= 0.03
+  C8_dominance_fold: 10                         # F requires X >= 10*Y; M requires Y >= 10*X
+  C8_call_rule: "F iff X >= 0.3 and X >= 10*Y; M iff Y >= 0.03 and Y >= 10*X; else NC"   # amendment 1
+  C8_discordant_rule: "one member F and the other M"
+  C8_nc_member: unverifiable_not_discordant     # no STOP, no verdict change; listed in the Fig. 1 column
+  C8_scope: all_declared_pairs                  # tumour-normal + border-normal, incl. pairs failing min200
+  C8_unpaired_samples: descriptive_call_only
+  C8_discordant_pairs_max: 0                    # pass iff n_discordant_pairs == 0
+  C8_on_unresolved: "pair not dropped; every paired target inconclusive_control_failed (plan §7.4.1 / §7.4.2 row 3); sensitivity without the pair nominal p only"   # plan-round-3 C3
+  descriptive_non_gating: [tip_like_ec_fraction, igg_iga_plasma_ratio, arm_deviation]
+
+scoring:                         # plan §7.1 — one method, fixed here
+  z_scope: eligible_pseudobulks_entering_the_comparison   # >= 20 cells, sample >= 200 cells (amendment 2; plan §7.1)
+  sibling_set: "other Cell_subtype labels of the parent, minus excluded labels and the population's own labels, pseudobulk >= 20 cells in that sample"
+  pseudobulk: sum_raw_umi
+  normalisation: log1p_CP10K
+  gene_set_score: mean_of_per_gene_z_scores   # z within compartment across the samples being compared
+  report_per_gene_values: true
+  exclude_gene_families: [IG, TR]             # V(D)J families excluded from every score
+
+de:                              # plan §7.2 expression targets
+  paired_population_block: sample            # R8 and the R2 annex: ~ sample + population (amendment 2)
+  stress_reverses_sign_R3_R9: "mean of adjusted unshrunken log2FC over non-NA set genes <= 0"
+  R5b_set: [SPP1]                            # within-set BH of one gene = raw Wald p (§7.4.2 row 6)
+  method: pydeseq2               # replaces the template's pseudobulk-edgeR (no R on this machine)
+  gene_filter: "counts >= 10 in >= 5 samples"
+  dispersion_on: full_filtered_matrix         # BH applied within the frozen gene set afterwards
+  cooks_filter: false            # DeseqStats
+  refit_cooks: false             # DeseqDataSet - separate switch (round-2 Minor 8)
+  independent_filter: false
+  lfc_shrinkage_for_inference: false   # unshrunken log2FC is the inference statistic; shrinkage display only
+  report_na_genes: true
+  fdr: 0.05
+  min_abs_log2fc: 0.0
+  designs:
+    paired_class: "~ patient + class"
+    paired_population: "~ sample + population"   # amendment 2: the pairing unit of R8 / R2 annex is the sample
+    stress_adjusted: "~ patient + stress + class"
+  gene_set_rule_default: ">= 3 of 5 up at BH q < 0.05 with no gene significantly down"
+  gene_set_rule_R8: ">= 4 of 6 up at BH q < 0.05, of which at least one of FOXP3 or IKZF2"
+  gene_set_rule_R9: ">= 2 of 3 up at BH q < 0.05 with no gene significantly down"   # 3-gene set
+  family_p:                      # plan §7.3 - the p each expression target contributes to the m = 8 BH
+    R5b: wald_p_SPP1
+    R3: simes
+    R9: simes                    # from the CD8+ T cells version, which carries the verdict
+  not_reproduced_log2fc_margin: 0.585   # +/- log2(1.5): every set gene's 95 % Wald interval inside -> not reproduced
+  na_gene_p: 1.0                 # NA set gene enters within-set BH and Simes with p = 1; neither up nor down; no interval;
+                                 # SPP1 NA -> R5b enters the family with p = 1 (plan-round-3 C9)
+  set_size_k: full               # k = full set size (R3: 5, R9: 3) (plan-round-3 C9)
+  stress_sensitivity:            # plan §7.2, §7.4.2 (round-2 Major 3)
+    covariate: DISSOC_STRESS_score        # compartment-level, per sample, centred
+    design: "~ patient + stress + class"
+    reported: unconditionally
+    verdict_of_record: main
+    downgrade_label: "inconclusive (stress-sensitive)"
+    on_fit_failure_or_na: set_rule_not_met          # -> inconclusive (stress-sensitive) (plan-round-3 C10)
+    R5b_set_rule_not_met: "adjusted SPP1 log2FC <= 0"   # asymmetric rule kept; O1 declined (plan-round-3 C13; PI item P12)
+
+gene_sets:                       # plan §7.1 — HGNC symbols, frozen
+  # DISSOC_STRESS and the AMBIENT_* sets are accepted as domain knowledge pending a verified citation
+  # (plan §7.1, §10 limitation 10, §14): no matching key exists in refs/references.bib. Lists frozen regardless.
+  CONTRACTILE_PRIMARY: [ACTA2, TAGLN, MYL9, TPM2]
+  CONTRACTILE_ANNEX: [ACTG2, MYH11, DES, RGS5, NOTCH3]        # pericyte/SMC contamination check, not scored
+  ECM_CORE: [COL1A1, COL1A2, COL3A1]
+  CAF_ACTIVATION: [FAP, POSTN, CTHRC1, INHBA, MMP11]
+  CAF_ACTIVATION_ANNEX: [COL10A1, THBS2, COMP, TGFB1, COL1A1, COL1A2]
+  NORMAL_FIBRO: [ADAMDEC1, CXCL14, CCL8, CCL11, PI16]
+  NORMAL_FIBRO_ANNEX: [APOE]                                  # shared with myeloid compartment
+  SPP1_TAM_CORE: [SPP1, TREM2, APOE, APOC1]
+  SPP1_TAM_ANNEX: [C1QA, C1QB, C1QC, CD68, FN1, MMP9]         # pan-macrophage / ambient-prone, not scored
+  TREG_CANONICAL: [FOXP3, IL2RA, CTLA4, TIGIT, TNFRSF18, IKZF2]
+  TREG_ANNEX: [TNFRSF4, LAYN, TNFRSF9, BATF]
+  TCELL_CHECKPOINT: [CTLA4, TIGIT, PDCD1]
+  TCELL_CHECKPOINT_ANNEX: [HAVCR2, LAG3, LAYN, ENTPD1, CXCL13]
+  COLONOCYTE_TERMINAL: [CA1, CA2, MS4A12, AQP8, GUCA2A, GUCA2B, CEACAM7]
+  DISSOC_STRESS: [FOS, FOSB, JUN, JUNB, JUND, EGR1, EGR2, EGR3, ATF3, IER2, NR4A1, DUSP1,
+                  ZFP36, SOCS3, PPP1R15A, RHOB, HSPA1A, HSPA1B, HSPA6, HSPH1, HSPB1, HSP90AA1, DNAJB1]
+  AMBIENT_EPI: [EPCAM, KRT8, KRT18, KRT19, PIGR, LGALS4, PHGR1, FABP1, REG4, MUC2]
+  AMBIENT_IG: [IGKC, IGHA1, IGHG1, JCHAIN, MZB1]
+  AMBIENT_HB: [HBB, HBA1, HBA2]                               # annex, descriptive
+  TGFB_RESPONSE: [SERPINE1, TGFBI, COMP, THBS1, SMAD7, SKIL]  # annex, receiver-side readout (Aim 3c)
+  PAIR_IDENTITY: [XIST, RPS4Y1, DDX3Y]                        # control C8
+
+populations:                     # author labels used as numerator / denominator (plan §6, §7.2)
+  R1: {numerator: [Myofibroblasts], denominator_cell_type: "Stromal cells"}
+  R4: {numerator: ["SPP1+", "SPP1+A", "SPP1+B"], denominator_cell_type: Myeloids,
+       kul3_definition: pool_A_and_B_at_cell_level, sensitivity_rows: ["SPP1+A", "SPP1+B"]}
+  R6: {numerator: [Anti-inflammatory, Pro-inflammatory], denominator_cell_type: Myeloids, cohorts: [KUL3]}
+  R7: {numerator: ["Regulatory T cells"], denominator_cell_type: "T cells"}
+  annotation_sanity_bars:        # plan §7.2, §7.4.4 (round-2 Minor 3)
+    R2_R5a_smc_min_supporting_pairs: 8     # of the 10 matched pairs; tumour sample must support
+    R2_R5a_kul3_min_supporting_core: 4     # of 5 core samples (the KUL3 core set runs at n = 5)
+    # plan-round-3 C11 (plan §7.4.4 counting rules)
+    R2_R5a_patient_supports: tumour_sample_supports        # normal-sample support count reported beside it
+    R2_R5a_unevaluable_tumour: not_supporting              # < 20 cells in either population
+    R2_R5a_contributing_samples_row3: evaluable_tumour_samples
+    R5a_support_genes_elevated: "mean z of TREM2, APOE, APOC1 in SPP1+ >= median of sibling myeloid subtypes in the same sample, in the same supporting pairs"
+    R5a_on_C3_failure: not_testable                        # annotation vocabulary has no control-failed label
+    R8_sample_set: same_as_R2                              # 10 matched patients' tumour and normal samples
+    R8_complete_pair: "sample with Treg and comparator pseudobulks both >= 20 cells"
+    R8_min_complete_pairs: 7
+    R8_kul3_sample_supports: ">= 4 of 6 TREG_CANONICAL genes higher (log1p-CP10K) in Tregs than comparator, including FOXP3 or IKZF2"
+    R8_kul3_min_supporting_core: 4                         # of 5; no significance criterion
+  R2_comparator: ["Stromal 1", "Stromal 2", "Stromal 3"]
+  R9_populations: {verdict: ["CD8+ T cells"], reported: [all_T, all_T_minus_Treg]}
+  tip_like_ec: {numerator: ["Tip-like ECs"],
+                denominator: ["Tip-like ECs", "Stalk-like ECs", "Lymphatic ECs", "Proliferative ECs"]}
+  igg_iga_plasma: {numerator: ["IgG+ Plasma"], denominator: ["IgG+ Plasma", "IgA+ Plasma"]}
+  aim3c_senders: [Myofibroblasts, "SPP1+", "Regulatory T cells"]
+  aim3c_extra_sender_cxcl12: ["Stromal 1", "Stromal 2", "Stromal 3"]
+
+ligand_receptor:                 # plan §7.1 LR_FROZEN / §7.6 3c — 8 pairs after the domain review
+  score: min_of_chains           # obligate complexes: receiver score = min over chains
+  require_all_chains_detected: true
+  regress_out: [log_cells_sender, log_cells_receiver]
+  permutation_null: shuffle_population_labels_within_sample
+  n_permutations: 10000
+  pairs:
+    - {ligand: SPP1, receptor: [CD44]}
+    - {ligand: SPP1, receptor: [ITGAV, ITGB5]}
+    - {ligand: SPP1, receptor: [ITGAV, ITGB3]}
+    - {ligand: SPP1, receptor: [ITGA5, ITGB1], flag: ITGB1_near_ubiquitous}
+    - {ligand: CXCL12, receptor: [CXCR4]}
+    - {ligand: TGFB1, receptor: [TGFBR1, TGFBR2], flag: activation_gated}
+    - {ligand: IL1B, receptor: [IL1R1], flag: dissociation_inducible_ligand}
+    - {ligand: RARRES2, receptor: [CMKLR1], flag: proteolytic_activation_required}
+  removed:
+    - {pair: CCL17-CCR4, reason: "no plausible sender among the three populations; merged cDC label cannot resolve mature DC"}
+    - {pair: CCL22-CCR4, reason: same}
+
+aim3:
+  reclustering:                  # 3d, stromal compartment only, optional
+    compartment: "Stromal cells"
+    resolutions: [0.4, 0.8]
+    hvg_exclude: [DISSOC_STRESS, cell_cycle, IG, TR]
+  trend_test: {method: page_L, n_triples: 5, support_min_monotone: 4}   # round-2 Minor 7: one named test
+  aim3c_support_rule: {smc_min_pairs_up: 8, kul3_core_min_pairs_up: 4}  # round-2 Minor 10
+  aim3a_covariates: [log_parent_cells, log_total_cells, unknown_pct_in_parent, frac_epithelial]
+
+tests:                           # plan §11; `make test` must pass before any verdict is written
+  required_connected_traps: [proportions, de, de_from_cells, count_model]   # count_model = the two test_stats.py count-model tests (amendment 2)
+  trap_status_file: results/logs/trap_status.tsv   # untracked; written by tests/conftest.py
+  trap_gate_requires: [all_required_PASSED, pytest_exitstatus_0, code_sha256_matches]
+  trap_gate_hashed_files: ["analysis/lib/*.py", "tests/*.py", "tests/trap_targets.toml", "tools/make_trap_data.py", "config/config.yaml"]
+  baseline_before_rerun: true
+
+reporting:                                   # plan §10 scorecard column; labels from docs/reproduction-targets.md
+  confidence_from_targets_doc: {R1: medium, R2: medium, R3: low-medium, R4: medium, R5a: medium-high, R5b: medium,
+                                R6: low, R7: medium, R8: medium-high, R9: low, R10: low, R11: low-medium, R12: low}
+  kul3_consistency_requires_all_pairs: {core: 5, border: 6}   # composition and expression targets (§6, §7.5)
+  R12_summary: "k of 3 of R1/R4/R7 directionally consistent (primary contrast); no own label"

@@ -1,0 +1,324 @@
+2026-12-19 10:29:05 INFO === 32_aim3c_lr_cooccurrence started (UTC 2026-12-19T10:29:05Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:29:05 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 10:29:07 INFO 3c SMC Myofibroblasts->SPP1+ SPP1-CD44: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:07 INFO 3c SMC Myofibroblasts->Regulatory T cells SPP1-CD44: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:07 INFO 3c SMC SPP1+->Myofibroblasts SPP1-CD44: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:07 INFO 3c SMC SPP1+->Regulatory T cells SPP1-CD44: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:07 INFO 3c SMC Regulatory T cells->Myofibroblasts SPP1-CD44: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:07 INFO 3c SMC Regulatory T cells->SPP1+ SPP1-CD44: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:07 INFO 3c SMC Myofibroblasts->SPP1+ SPP1-ITGAV+ITGB5: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:07 INFO 3c SMC Myofibroblasts->Regulatory T cells SPP1-ITGAV+ITGB5: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:07 INFO 3c SMC SPP1+->Myofibroblasts SPP1-ITGAV+ITGB5: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:07 INFO 3c SMC SPP1+->Regulatory T cells SPP1-ITGAV+ITGB5: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:07 INFO 3c SMC Regulatory T cells->Myofibroblasts SPP1-ITGAV+ITGB5: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:07 INFO 3c SMC Regulatory T cells->SPP1+ SPP1-ITGAV+ITGB5: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:07 INFO 3c SMC Myofibroblasts->SPP1+ SPP1-ITGAV+ITGB3: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:07 INFO 3c SMC Myofibroblasts->Regulatory T cells SPP1-ITGAV+ITGB3: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:07 INFO 3c SMC SPP1+->Myofibroblasts SPP1-ITGAV+ITGB3: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:07 INFO 3c SMC SPP1+->Regulatory T cells SPP1-ITGAV+ITGB3: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:07 INFO 3c SMC Regulatory T cells->Myofibroblasts SPP1-ITGAV+ITGB3: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:07 INFO 3c SMC Regulatory T cells->SPP1+ SPP1-ITGAV+ITGB3: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:07 INFO 3c SMC Myofibroblasts->SPP1+ SPP1-ITGA5+ITGB1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:07 INFO 3c SMC Myofibroblasts->Regulatory T cells SPP1-ITGA5+ITGB1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:07 INFO 3c SMC SPP1+->Myofibroblasts SPP1-ITGA5+ITGB1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:07 INFO 3c SMC SPP1+->Regulatory T cells SPP1-ITGA5+ITGB1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:07 INFO 3c SMC Regulatory T cells->Myofibroblasts SPP1-ITGA5+ITGB1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:07 INFO 3c SMC Regulatory T cells->SPP1+ SPP1-ITGA5+ITGB1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:07 INFO 3c SMC Myofibroblasts->SPP1+ CXCL12-CXCR4: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:07 INFO 3c SMC Myofibroblasts->Regulatory T cells CXCL12-CXCR4: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:07 INFO 3c SMC SPP1+->Myofibroblasts CXCL12-CXCR4: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:08 INFO 3c SMC SPP1+->Regulatory T cells CXCL12-CXCR4: 1/10 pairs contribute, up in 1, nominal p 1, permutation p 0.9997
+2026-12-19 10:29:08 INFO 3c SMC Regulatory T cells->Myofibroblasts CXCL12-CXCR4: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:08 INFO 3c SMC Regulatory T cells->SPP1+ CXCL12-CXCR4: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:08 INFO 3c SMC Stromal_1_2_3->Myofibroblasts CXCL12-CXCR4: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:08 INFO 3c SMC Stromal_1_2_3->SPP1+ CXCL12-CXCR4: 2/10 pairs contribute, up in 0, nominal p 0.5, permutation p 9.999e-05
+2026-12-19 10:29:08 INFO 3c SMC Stromal_1_2_3->Regulatory T cells CXCL12-CXCR4: 2/10 pairs contribute, up in 0, nominal p 0.5, permutation p 0.2544
+2026-12-19 10:29:08 INFO 3c SMC Myofibroblasts->SPP1+ TGFB1-TGFBR1+TGFBR2: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:08 INFO 3c SMC Myofibroblasts->Regulatory T cells TGFB1-TGFBR1+TGFBR2: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:08 INFO 3c SMC SPP1+->Myofibroblasts TGFB1-TGFBR1+TGFBR2: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:08 INFO 3c SMC SPP1+->Regulatory T cells TGFB1-TGFBR1+TGFBR2: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:08 INFO 3c SMC Regulatory T cells->Myofibroblasts TGFB1-TGFBR1+TGFBR2: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:09 INFO 3c SMC Regulatory T cells->SPP1+ TGFB1-TGFBR1+TGFBR2: 1/10 pairs contribute, up in 0, nominal p 1, permutation p 0.9825
+2026-12-19 10:29:09 INFO 3c SMC Myofibroblasts->SPP1+ IL1B-IL1R1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:09 INFO 3c SMC Myofibroblasts->Regulatory T cells IL1B-IL1R1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:09 INFO 3c SMC SPP1+->Myofibroblasts IL1B-IL1R1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:09 INFO 3c SMC SPP1+->Regulatory T cells IL1B-IL1R1: 1/10 pairs contribute, up in 1, nominal p 1, permutation p 0.1595
+2026-12-19 10:29:09 INFO 3c SMC Regulatory T cells->Myofibroblasts IL1B-IL1R1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:09 INFO 3c SMC Regulatory T cells->SPP1+ IL1B-IL1R1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:10 INFO 3c SMC Myofibroblasts->SPP1+ RARRES2-CMKLR1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:10 INFO 3c SMC Myofibroblasts->Regulatory T cells RARRES2-CMKLR1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:10 INFO 3c SMC SPP1+->Myofibroblasts RARRES2-CMKLR1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:10 INFO 3c SMC SPP1+->Regulatory T cells RARRES2-CMKLR1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:10 INFO 3c SMC Regulatory T cells->Myofibroblasts RARRES2-CMKLR1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 10:29:10 INFO 3c SMC Regulatory T cells->SPP1+ RARRES2-CMKLR1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Myofibroblasts->SPP1+ SPP1-CD44: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Myofibroblasts->Regulatory T cells SPP1-CD44: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 SPP1+->Myofibroblasts SPP1-CD44: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 SPP1+->Regulatory T cells SPP1-CD44: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Regulatory T cells->Myofibroblasts SPP1-CD44: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Regulatory T cells->SPP1+ SPP1-CD44: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Myofibroblasts->SPP1+ SPP1-ITGAV+ITGB5: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Myofibroblasts->Regulatory T cells SPP1-ITGAV+ITGB5: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 SPP1+->Myofibroblasts SPP1-ITGAV+ITGB5: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 SPP1+->Regulatory T cells SPP1-ITGAV+ITGB5: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Regulatory T cells->Myofibroblasts SPP1-ITGAV+ITGB5: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Regulatory T cells->SPP1+ SPP1-ITGAV+ITGB5: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Myofibroblasts->SPP1+ SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Myofibroblasts->Regulatory T cells SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 SPP1+->Myofibroblasts SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 SPP1+->Regulatory T cells SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Regulatory T cells->Myofibroblasts SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Regulatory T cells->SPP1+ SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Myofibroblasts->SPP1+ SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Myofibroblasts->Regulatory T cells SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 SPP1+->Myofibroblasts SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 SPP1+->Regulatory T cells SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Regulatory T cells->Myofibroblasts SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Regulatory T cells->SPP1+ SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Myofibroblasts->SPP1+ CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Myofibroblasts->Regulatory T cells CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 SPP1+->Myofibroblasts CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 SPP1+->Regulatory T cells CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Regulatory T cells->Myofibroblasts CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Regulatory T cells->SPP1+ CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Stromal_1_2_3->Myofibroblasts CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Stromal_1_2_3->SPP1+ CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Stromal_1_2_3->Regulatory T cells CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Myofibroblasts->SPP1+ TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Myofibroblasts->Regulatory T cells TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 SPP1+->Myofibroblasts TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 SPP1+->Regulatory T cells TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Regulatory T cells->Myofibroblasts TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Regulatory T cells->SPP1+ TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 Myofibroblasts->SPP1+ IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 Myofibroblasts->Regulatory T cells IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 SPP1+->Myofibroblasts IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 SPP1+->Regulatory T cells IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 Regulatory T cells->Myofibroblasts IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 Regulatory T cells->SPP1+ IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 Myofibroblasts->SPP1+ RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 Myofibroblasts->Regulatory T cells RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 SPP1+->Myofibroblasts RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 SPP1+->Regulatory T cells RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 Regulatory T cells->Myofibroblasts RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 Regulatory T cells->SPP1+ RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO wrote aim3_exploratory_3c_per_pair_sample.tsv (765 rows)
+2026-12-19 10:29:12 INFO wrote aim3_exploratory_3c_pairs.tsv (102 rows)
+2026-12-19 10:29:12 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (3 rows)
+2026-12-19 10:29:12 INFO 32_aim3c_lr_cooccurrence finished (deviation_A3 mode)
+2026-12-19 11:38:15 INFO === 32_aim3c_lr_cooccurrence started (UTC 2026-12-19T11:38:15Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:38:15 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:38:17 INFO 3c SMC Myofibroblasts->SPP1+ SPP1-CD44: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:17 INFO 3c SMC Myofibroblasts->Regulatory T cells SPP1-CD44: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:17 INFO 3c SMC SPP1+->Myofibroblasts SPP1-CD44: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:17 INFO 3c SMC SPP1+->Regulatory T cells SPP1-CD44: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:17 INFO 3c SMC Regulatory T cells->Myofibroblasts SPP1-CD44: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:17 INFO 3c SMC Regulatory T cells->SPP1+ SPP1-CD44: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:17 INFO 3c SMC Myofibroblasts->SPP1+ SPP1-ITGAV+ITGB5: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:17 INFO 3c SMC Myofibroblasts->Regulatory T cells SPP1-ITGAV+ITGB5: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:17 INFO 3c SMC SPP1+->Myofibroblasts SPP1-ITGAV+ITGB5: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:17 INFO 3c SMC SPP1+->Regulatory T cells SPP1-ITGAV+ITGB5: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:17 INFO 3c SMC Regulatory T cells->Myofibroblasts SPP1-ITGAV+ITGB5: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:17 INFO 3c SMC Regulatory T cells->SPP1+ SPP1-ITGAV+ITGB5: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:17 INFO 3c SMC Myofibroblasts->SPP1+ SPP1-ITGAV+ITGB3: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:17 INFO 3c SMC Myofibroblasts->Regulatory T cells SPP1-ITGAV+ITGB3: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:17 INFO 3c SMC SPP1+->Myofibroblasts SPP1-ITGAV+ITGB3: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:17 INFO 3c SMC SPP1+->Regulatory T cells SPP1-ITGAV+ITGB3: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:17 INFO 3c SMC Regulatory T cells->Myofibroblasts SPP1-ITGAV+ITGB3: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:17 INFO 3c SMC Regulatory T cells->SPP1+ SPP1-ITGAV+ITGB3: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:18 INFO 3c SMC Myofibroblasts->SPP1+ SPP1-ITGA5+ITGB1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:18 INFO 3c SMC Myofibroblasts->Regulatory T cells SPP1-ITGA5+ITGB1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:18 INFO 3c SMC SPP1+->Myofibroblasts SPP1-ITGA5+ITGB1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:18 INFO 3c SMC SPP1+->Regulatory T cells SPP1-ITGA5+ITGB1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:18 INFO 3c SMC Regulatory T cells->Myofibroblasts SPP1-ITGA5+ITGB1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:18 INFO 3c SMC Regulatory T cells->SPP1+ SPP1-ITGA5+ITGB1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:18 INFO 3c SMC Myofibroblasts->SPP1+ CXCL12-CXCR4: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:18 INFO 3c SMC Myofibroblasts->Regulatory T cells CXCL12-CXCR4: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:18 INFO 3c SMC SPP1+->Myofibroblasts CXCL12-CXCR4: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:18 INFO 3c SMC SPP1+->Regulatory T cells CXCL12-CXCR4: 1/10 pairs contribute, up in 1, nominal p 1, permutation p 0.9997
+2026-12-19 11:38:18 INFO 3c SMC Regulatory T cells->Myofibroblasts CXCL12-CXCR4: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:18 INFO 3c SMC Regulatory T cells->SPP1+ CXCL12-CXCR4: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:18 INFO 3c SMC Stromal_1_2_3->Myofibroblasts CXCL12-CXCR4: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:19 INFO 3c SMC Stromal_1_2_3->SPP1+ CXCL12-CXCR4: 2/10 pairs contribute, up in 0, nominal p 0.5, permutation p 9.999e-05
+2026-12-19 11:38:19 INFO 3c SMC Stromal_1_2_3->Regulatory T cells CXCL12-CXCR4: 2/10 pairs contribute, up in 0, nominal p 0.5, permutation p 0.2544
+2026-12-19 11:38:19 INFO 3c SMC Myofibroblasts->SPP1+ TGFB1-TGFBR1+TGFBR2: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:19 INFO 3c SMC Myofibroblasts->Regulatory T cells TGFB1-TGFBR1+TGFBR2: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:19 INFO 3c SMC SPP1+->Myofibroblasts TGFB1-TGFBR1+TGFBR2: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:19 INFO 3c SMC SPP1+->Regulatory T cells TGFB1-TGFBR1+TGFBR2: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:19 INFO 3c SMC Regulatory T cells->Myofibroblasts TGFB1-TGFBR1+TGFBR2: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:20 INFO 3c SMC Regulatory T cells->SPP1+ TGFB1-TGFBR1+TGFBR2: 1/10 pairs contribute, up in 0, nominal p 1, permutation p 0.9825
+2026-12-19 11:38:20 INFO 3c SMC Myofibroblasts->SPP1+ IL1B-IL1R1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:20 INFO 3c SMC Myofibroblasts->Regulatory T cells IL1B-IL1R1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:20 INFO 3c SMC SPP1+->Myofibroblasts IL1B-IL1R1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:20 INFO 3c SMC SPP1+->Regulatory T cells IL1B-IL1R1: 1/10 pairs contribute, up in 1, nominal p 1, permutation p 0.1595
+2026-12-19 11:38:20 INFO 3c SMC Regulatory T cells->Myofibroblasts IL1B-IL1R1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:20 INFO 3c SMC Regulatory T cells->SPP1+ IL1B-IL1R1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:20 INFO 3c SMC Myofibroblasts->SPP1+ RARRES2-CMKLR1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:20 INFO 3c SMC Myofibroblasts->Regulatory T cells RARRES2-CMKLR1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:20 INFO 3c SMC SPP1+->Myofibroblasts RARRES2-CMKLR1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:20 INFO 3c SMC SPP1+->Regulatory T cells RARRES2-CMKLR1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:20 INFO 3c SMC Regulatory T cells->Myofibroblasts RARRES2-CMKLR1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan [descriptive: C3]
+2026-12-19 11:38:20 INFO 3c SMC Regulatory T cells->SPP1+ RARRES2-CMKLR1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Myofibroblasts->SPP1+ SPP1-CD44: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Myofibroblasts->Regulatory T cells SPP1-CD44: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 SPP1+->Myofibroblasts SPP1-CD44: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 SPP1+->Regulatory T cells SPP1-CD44: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Regulatory T cells->Myofibroblasts SPP1-CD44: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Regulatory T cells->SPP1+ SPP1-CD44: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Myofibroblasts->SPP1+ SPP1-ITGAV+ITGB5: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Myofibroblasts->Regulatory T cells SPP1-ITGAV+ITGB5: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 SPP1+->Myofibroblasts SPP1-ITGAV+ITGB5: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 SPP1+->Regulatory T cells SPP1-ITGAV+ITGB5: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Regulatory T cells->Myofibroblasts SPP1-ITGAV+ITGB5: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Regulatory T cells->SPP1+ SPP1-ITGAV+ITGB5: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Myofibroblasts->SPP1+ SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Myofibroblasts->Regulatory T cells SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 SPP1+->Myofibroblasts SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 SPP1+->Regulatory T cells SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Regulatory T cells->Myofibroblasts SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Regulatory T cells->SPP1+ SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Myofibroblasts->SPP1+ SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Myofibroblasts->Regulatory T cells SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 SPP1+->Myofibroblasts SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 SPP1+->Regulatory T cells SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Regulatory T cells->Myofibroblasts SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Regulatory T cells->SPP1+ SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Myofibroblasts->SPP1+ CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Myofibroblasts->Regulatory T cells CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 SPP1+->Myofibroblasts CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 SPP1+->Regulatory T cells CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Regulatory T cells->Myofibroblasts CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Regulatory T cells->SPP1+ CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Stromal_1_2_3->Myofibroblasts CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Stromal_1_2_3->SPP1+ CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Stromal_1_2_3->Regulatory T cells CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Myofibroblasts->SPP1+ TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Myofibroblasts->Regulatory T cells TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 SPP1+->Myofibroblasts TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 SPP1+->Regulatory T cells TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Regulatory T cells->Myofibroblasts TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Regulatory T cells->SPP1+ TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Myofibroblasts->SPP1+ IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Myofibroblasts->Regulatory T cells IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 SPP1+->Myofibroblasts IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 SPP1+->Regulatory T cells IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Regulatory T cells->Myofibroblasts IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Regulatory T cells->SPP1+ IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Myofibroblasts->SPP1+ RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Myofibroblasts->Regulatory T cells RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 SPP1+->Myofibroblasts RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 SPP1+->Regulatory T cells RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Regulatory T cells->Myofibroblasts RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:22 INFO 3c KUL3 Regulatory T cells->SPP1+ RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 11:38:23 INFO wrote aim3_exploratory_3c_per_pair_sample.tsv (765 rows)
+2026-12-19 11:38:23 INFO wrote aim3_exploratory_3c_pairs.tsv (102 rows)
+2026-12-19 11:38:23 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (4 rows)
+2026-12-19 11:38:23 INFO 32_aim3c_lr_cooccurrence finished (deviation_A3 mode)
+2026-12-19 12:10:33 INFO === 32_aim3c_lr_cooccurrence started (UTC 2026-12-19T12:10:33Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:10:33 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:10:34 INFO 3c SMC Myofibroblasts->SPP1+ SPP1-CD44: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:34 INFO 3c SMC Myofibroblasts->Regulatory T cells SPP1-CD44: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:34 INFO 3c SMC SPP1+->Myofibroblasts SPP1-CD44: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:34 INFO 3c SMC SPP1+->Regulatory T cells SPP1-CD44: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:34 INFO 3c SMC Regulatory T cells->Myofibroblasts SPP1-CD44: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:34 INFO 3c SMC Regulatory T cells->SPP1+ SPP1-CD44: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:35 INFO 3c SMC Myofibroblasts->SPP1+ SPP1-ITGAV+ITGB5: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:35 INFO 3c SMC Myofibroblasts->Regulatory T cells SPP1-ITGAV+ITGB5: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:35 INFO 3c SMC SPP1+->Myofibroblasts SPP1-ITGAV+ITGB5: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:35 INFO 3c SMC SPP1+->Regulatory T cells SPP1-ITGAV+ITGB5: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:35 INFO 3c SMC Regulatory T cells->Myofibroblasts SPP1-ITGAV+ITGB5: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:35 INFO 3c SMC Regulatory T cells->SPP1+ SPP1-ITGAV+ITGB5: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:35 INFO 3c SMC Myofibroblasts->SPP1+ SPP1-ITGAV+ITGB3: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:35 INFO 3c SMC Myofibroblasts->Regulatory T cells SPP1-ITGAV+ITGB3: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:35 INFO 3c SMC SPP1+->Myofibroblasts SPP1-ITGAV+ITGB3: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:35 INFO 3c SMC SPP1+->Regulatory T cells SPP1-ITGAV+ITGB3: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:35 INFO 3c SMC Regulatory T cells->Myofibroblasts SPP1-ITGAV+ITGB3: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:35 INFO 3c SMC Regulatory T cells->SPP1+ SPP1-ITGAV+ITGB3: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:35 INFO 3c SMC Myofibroblasts->SPP1+ SPP1-ITGA5+ITGB1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:35 INFO 3c SMC Myofibroblasts->Regulatory T cells SPP1-ITGA5+ITGB1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:35 INFO 3c SMC SPP1+->Myofibroblasts SPP1-ITGA5+ITGB1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:35 INFO 3c SMC SPP1+->Regulatory T cells SPP1-ITGA5+ITGB1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:35 INFO 3c SMC Regulatory T cells->Myofibroblasts SPP1-ITGA5+ITGB1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:35 INFO 3c SMC Regulatory T cells->SPP1+ SPP1-ITGA5+ITGB1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:35 INFO 3c SMC Myofibroblasts->SPP1+ CXCL12-CXCR4: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:35 INFO 3c SMC Myofibroblasts->Regulatory T cells CXCL12-CXCR4: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:35 INFO 3c SMC SPP1+->Myofibroblasts CXCL12-CXCR4: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:35 INFO 3c SMC SPP1+->Regulatory T cells CXCL12-CXCR4: 1/10 pairs contribute, up in 1, nominal p 1, permutation p not reported (A3-13)
+2026-12-19 12:10:35 INFO 3c SMC Regulatory T cells->Myofibroblasts CXCL12-CXCR4: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:35 INFO 3c SMC Regulatory T cells->SPP1+ CXCL12-CXCR4: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:35 INFO 3c SMC Stromal_1_2_3->Myofibroblasts CXCL12-CXCR4: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:36 INFO 3c SMC Stromal_1_2_3->SPP1+ CXCL12-CXCR4: 2/10 pairs contribute, up in 0, nominal p 0.5, permutation p not reported (A3-13)
+2026-12-19 12:10:36 INFO 3c SMC Stromal_1_2_3->Regulatory T cells CXCL12-CXCR4: 2/10 pairs contribute, up in 0, nominal p 0.5, permutation p not reported (A3-13)
+2026-12-19 12:10:37 INFO 3c SMC Myofibroblasts->SPP1+ TGFB1-TGFBR1+TGFBR2: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:37 INFO 3c SMC Myofibroblasts->Regulatory T cells TGFB1-TGFBR1+TGFBR2: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:37 INFO 3c SMC SPP1+->Myofibroblasts TGFB1-TGFBR1+TGFBR2: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:37 INFO 3c SMC SPP1+->Regulatory T cells TGFB1-TGFBR1+TGFBR2: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:37 INFO 3c SMC Regulatory T cells->Myofibroblasts TGFB1-TGFBR1+TGFBR2: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:37 INFO 3c SMC Regulatory T cells->SPP1+ TGFB1-TGFBR1+TGFBR2: 1/10 pairs contribute, up in 0, nominal p 1, permutation p not reported (A3-13)
+2026-12-19 12:10:37 INFO 3c SMC Myofibroblasts->SPP1+ IL1B-IL1R1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:37 INFO 3c SMC Myofibroblasts->Regulatory T cells IL1B-IL1R1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:37 INFO 3c SMC SPP1+->Myofibroblasts IL1B-IL1R1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:38 INFO 3c SMC SPP1+->Regulatory T cells IL1B-IL1R1: 1/10 pairs contribute, up in 1, nominal p 1, permutation p not reported (A3-13)
+2026-12-19 12:10:38 INFO 3c SMC Regulatory T cells->Myofibroblasts IL1B-IL1R1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:38 INFO 3c SMC Regulatory T cells->SPP1+ IL1B-IL1R1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:38 INFO 3c SMC Myofibroblasts->SPP1+ RARRES2-CMKLR1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:38 INFO 3c SMC Myofibroblasts->Regulatory T cells RARRES2-CMKLR1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:38 INFO 3c SMC SPP1+->Myofibroblasts RARRES2-CMKLR1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:38 INFO 3c SMC SPP1+->Regulatory T cells RARRES2-CMKLR1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:38 INFO 3c SMC Regulatory T cells->Myofibroblasts RARRES2-CMKLR1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13) [descriptive: C3]
+2026-12-19 12:10:38 INFO 3c SMC Regulatory T cells->SPP1+ RARRES2-CMKLR1: 0/10 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->SPP1+ SPP1-CD44: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->Regulatory T cells SPP1-CD44: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Myofibroblasts SPP1-CD44: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Regulatory T cells SPP1-CD44: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->Myofibroblasts SPP1-CD44: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->SPP1+ SPP1-CD44: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->SPP1+ SPP1-ITGAV+ITGB5: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->Regulatory T cells SPP1-ITGAV+ITGB5: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Myofibroblasts SPP1-ITGAV+ITGB5: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Regulatory T cells SPP1-ITGAV+ITGB5: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->Myofibroblasts SPP1-ITGAV+ITGB5: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->SPP1+ SPP1-ITGAV+ITGB5: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->SPP1+ SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->Regulatory T cells SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Myofibroblasts SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Regulatory T cells SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->Myofibroblasts SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->SPP1+ SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->SPP1+ SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->Regulatory T cells SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Myofibroblasts SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Regulatory T cells SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->Myofibroblasts SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->SPP1+ SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->SPP1+ CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->Regulatory T cells CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Myofibroblasts CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Regulatory T cells CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->Myofibroblasts CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->SPP1+ CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Stromal_1_2_3->Myofibroblasts CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Stromal_1_2_3->SPP1+ CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Stromal_1_2_3->Regulatory T cells CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->SPP1+ TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->Regulatory T cells TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Myofibroblasts TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Regulatory T cells TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->Myofibroblasts TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->SPP1+ TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->SPP1+ IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->Regulatory T cells IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Myofibroblasts IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Regulatory T cells IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->Myofibroblasts IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->SPP1+ IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->SPP1+ RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->Regulatory T cells RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Myofibroblasts RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Regulatory T cells RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->Myofibroblasts RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->SPP1+ RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:41 INFO wrote aim3_exploratory_3c_per_pair_sample.tsv (765 rows)
+2026-12-19 12:10:41 INFO wrote aim3_exploratory_3c_pairs.tsv (102 rows)
+2026-12-19 12:10:41 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (9 rows)
+2026-12-19 12:10:41 INFO 32_aim3c_lr_cooccurrence finished (deviation_A3 mode)

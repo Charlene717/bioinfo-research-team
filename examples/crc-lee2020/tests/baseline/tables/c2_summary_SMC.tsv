@@ -1,0 +1,7 @@
+cohort	compartment	n_rules	n_failed	c2_pass	note
+SMC	B cells	0	0	True	no C2 rule for this compartment (plan §7.0 C2)
+SMC	Epithelial cells	3	0	True	
+SMC	Mast cells	0	0	True	no C2 rule for this compartment (plan §7.0 C2)
+SMC	Myeloids	4	0	True	passed by the 10-fold clause only (reported in the results text); passed by the 10-fold clause only (reported in the results text)
+SMC	Stromal cells	3	0	True	
+SMC	T cells	4	0	True	passed by the 10-fold clause only (reported in the results text)

@@ -1,0 +1,2 @@
+cohort	reference	n_evaluable_tumour_samples	n_samples_pattern	rule	c7_pattern_as_expected	c7_available	gating	note	deviation
+SMC	same_compartment_pooled_normal	22	17	2 * n_samples_pattern > n_evaluable_tumour_samples	True	True	False		post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen

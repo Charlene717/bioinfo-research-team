@@ -1,0 +1,119 @@
+== 30_aim3a_association.py -> exit 0 in 28s
+2026-12-19 10:28:34 INFO === 30_aim3a_association started (UTC 2026-12-19T10:28:34Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:28:34 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 10:28:34 INFO wrote aim3_exploratory_3a_per_tumour.tsv (23 rows)
+2026-12-19 10:28:34 INFO 3a: 19 of 23 SMC tumours usable for all three fractions (covariates: log_parent_cells, log_total_cells, unknown_pct_in_parent, frac_epithelial)
+2026-12-19 10:28:34 INFO wrote aim3_exploratory_3a_kul3_sign_consistency.tsv (3 rows)
+2026-12-19 10:28:43 INFO 3a myofibroblast_of_stromal__spp1_of_myeloid: rho 0.311 (CI -0.169, 0.688) -> partial 0.309 (CI -0.687, 0.898), LOO [-0.081, 0.574], KUL3 sign +0, nominal p 0.1981
+2026-12-19 10:28:52 INFO 3a myofibroblast_of_stromal__treg_of_t: rho 0.553 (CI 0.030, 0.875) -> partial 0.467 (CI -0.430, 0.932), LOO [0.340, 0.673], KUL3 sign -1, nominal p 0.017
+2026-12-19 10:29:01 INFO 3a spp1_of_myeloid__treg_of_t: rho 0.105 (CI -0.452, 0.545) -> partial -0.173 (CI -0.970, 0.898), LOO [-0.600, 0.074], KUL3 sign +1, nominal p 0.673
+2026-12-19 10:29:01 INFO wrote aim3_exploratory_3a_associations.tsv (3 rows)
+2026-12-19 10:29:01 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (1 rows)
+2026-12-19 10:29:01 INFO 3a ledger row: contradict - myofibroblast_of_stromal__spp1_of_myeloid: the sign is not stable when one patient is dropped; myofibroblast_of_stromal__treg_of_t: the association does not survive adjustment
+2026-12-19 10:29:01 INFO 30_aim3a_association finished (deviation_A3 mode)
+
+STDERR:
+
+== 31_aim3b_trend.py -> exit 0 in 2s
+2026-12-19 10:29:02 INFO === 31_aim3b_trend started (UTC 2026-12-19T10:29:02Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:29:02 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 10:29:02 INFO wrote aim3_exploratory_3b_per_patient.tsv (54 rows)
+2026-12-19 10:29:04 INFO wrote aim3_exploratory_3b_border_tumour_content.tsv (18 rows)
+2026-12-19 10:29:04 INFO 3b myofibroblast_of_stromal: myofibroblast_of_stromal: 4 of 5 patients monotone normal < border < core, Page's L = 69.0, nominal one-sided p = 0.001415 (minimum attainable 0.0001286)
+2026-12-19 10:29:04 INFO 3b spp1_of_myeloid: spp1_of_myeloid: 1 of 4 patients monotone normal < border < core, Page's L = 53.0, nominal one-sided p = 0.05633 (minimum attainable 0.0007716)
+2026-12-19 10:29:04 INFO 3b treg_of_t: treg_of_t: 3 of 3 patients monotone normal < border < core, Page's L = 42.0, nominal one-sided p = 0.00463 (minimum attainable 0.00463)
+2026-12-19 10:29:04 INFO wrote aim3_exploratory_3b_trend.tsv (3 rows)
+2026-12-19 10:29:04 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (2 rows)
+2026-12-19 10:29:04 INFO 31_aim3b_trend finished (deviation_A3 mode)
+
+STDERR:
+
+== 32_aim3c_lr_cooccurrence.py -> exit 0 in 8s
+e, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Regulatory T cells->SPP1+ SPP1-ITGAV+ITGB5: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Myofibroblasts->SPP1+ SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Myofibroblasts->Regulatory T cells SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 SPP1+->Myofibroblasts SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 SPP1+->Regulatory T cells SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Regulatory T cells->Myofibroblasts SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Regulatory T cells->SPP1+ SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Myofibroblasts->SPP1+ SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Myofibroblasts->Regulatory T cells SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 SPP1+->Myofibroblasts SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 SPP1+->Regulatory T cells SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Regulatory T cells->Myofibroblasts SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Regulatory T cells->SPP1+ SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Myofibroblasts->SPP1+ CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Myofibroblasts->Regulatory T cells CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 SPP1+->Myofibroblasts CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 SPP1+->Regulatory T cells CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Regulatory T cells->Myofibroblasts CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Regulatory T cells->SPP1+ CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Stromal_1_2_3->Myofibroblasts CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Stromal_1_2_3->SPP1+ CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Stromal_1_2_3->Regulatory T cells CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Myofibroblasts->SPP1+ TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Myofibroblasts->Regulatory T cells TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 SPP1+->Myofibroblasts TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 SPP1+->Regulatory T cells TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Regulatory T cells->Myofibroblasts TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:11 INFO 3c KUL3 Regulatory T cells->SPP1+ TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 Myofibroblasts->SPP1+ IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 Myofibroblasts->Regulatory T cells IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 SPP1+->Myofibroblasts IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 SPP1+->Regulatory T cells IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 Regulatory T cells->Myofibroblasts IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 Regulatory T cells->SPP1+ IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 Myofibroblasts->SPP1+ RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 Myofibroblasts->Regulatory T cells RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 SPP1+->Myofibroblasts RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 SPP1+->Regulatory T cells RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 Regulatory T cells->Myofibroblasts RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO 3c KUL3 Regulatory T cells->SPP1+ RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p nan
+2026-12-19 10:29:12 INFO wrote aim3_exploratory_3c_per_pair_sample.tsv (765 rows)
+2026-12-19 10:29:12 INFO wrote aim3_exploratory_3c_pairs.tsv (102 rows)
+2026-12-19 10:29:12 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (3 rows)
+2026-12-19 10:29:12 INFO 32_aim3c_lr_cooccurrence finished (deviation_A3 mode)
+
+STDERR:
+/home/claude/projects/crc-lee2020/analysis/32_aim3c_lr_cooccurrence.py:221: RuntimeWarning: Mean of empty slice
+  "mean_residual_after_depth_adjustment": float(np.nanmean(resid)) if len(d) else np.nan,
+/home/claude/projects/crc-lee2020/analysis/32_aim3c_lr_cooccurrence.py:221: RuntimeWarning: Mean of empty slice
+  "mean_residual_after_depth_adjustment": float(np.nanmean(resid)) if len(d) else np.nan,
+/home/claude/projects/crc-lee2020/analysis/32_aim3c_lr_cooccurrence.py:221: RuntimeWarning: Mean of empty slice
+  "mean_residual_after_depth_adjustment": float(np.nanmean(resid)) if len(d) else np.nan,
+/home/claude/projects/crc-lee2020/analysis/32_aim3c_lr_cooccurrence.py:221: RuntimeWarning: Mean of empty slice
+  "mean_residual_after_depth_adjustment": float(np.nanmean(resid)) if len(d) else np.nan,
+/home/claude/projects/crc-lee2020/analysis/32_aim3c_lr_cooccurrence.py:221: RuntimeWarning: Mean of empty slice
+  "mean_residual_after_depth_adjustment": float(np.nanmean(resid)) if len(d) else np.nan,
+
+== 33_aim3d_reclustering.py -> exit 0 in 66s
+2026-12-19 10:29:13 INFO === 33_aim3d_reclustering started (UTC 2026-12-19T10:29:13Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:29:13 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 10:29:13 INFO 3d pre-flight: {'feasible': True, 'n_cells': 5933, 'n_genes': 33694, 'estimated_gb': 0.21, 'max_cells': 20000, 'max_estimated_gb': 4.0, 'reason': ''}
+2026-12-19 10:29:13 INFO wrote aim3_exploratory_3d_preflight.tsv (1 rows)
+2026-12-19 10:29:23 INFO 3d: 5933 Stromal cells cells x 33694 genes loaded
+2026-12-19 10:29:28 INFO 3d: 1961 HVGs after excluding 585 stress / cell-cycle / IG-TR genes
+2026-12-19 10:30:15 INFO 3d: resolution 0.4 -> 11 clusters
+2026-12-19 10:30:15 INFO 3d: resolution 0.8 -> 19 clusters
+2026-12-19 10:30:15 INFO wrote aim3_exploratory_3d_label_match.tsv (30 rows)
+2026-12-19 10:30:15 INFO wrote aim3_exploratory_3d_r1_recomputed.tsv (66 rows)
+2026-12-19 10:30:15 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (4 rows)
+2026-12-19 10:30:15 INFO 33_aim3d_reclustering finished (deviation_A3 mode)
+
+STDERR:
+/usr/local/lib/python3.13/functools.py:934: UserWarning: zero-centering a sparse array/matrix densifies it.
+  return dispatch(args[0].__class__)(*args, **kw)
+/home/claude/projects/crc-lee2020/analysis/33_aim3d_reclustering.py:102: FutureWarning: The argument key_added is deprecated and will be removed in the future. Use `out` instead.
+  sc.tl.leiden(a, resolution=res, key_added=key, random_state=int(cfg["seed"]),
+/home/claude/projects/crc-lee2020/analysis/33_aim3d_reclustering.py:102: FutureWarning: The argument key_added is deprecated and will be removed in the future. Use `out` instead.
+  sc.tl.leiden(a, resolution=res, key_added=key, random_state=int(cfg["seed"]),
+
+== 39_aim3_summary.py -> exit 0 in 0s
+2026-12-19 10:30:18 INFO === 39_aim3_summary started (UTC 2026-12-19T10:30:18Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:30:18 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 10:30:18 INFO wrote results/summary/aim-3.md (133 lines)
+2026-12-19 10:30:18 INFO 39_aim3_summary finished (deviation_A3 mode); 4 ledger rows
+
+STDERR:
+

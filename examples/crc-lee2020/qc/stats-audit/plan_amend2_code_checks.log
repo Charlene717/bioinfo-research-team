@@ -1,0 +1,77 @@
+
+====================================================================================================
+(1) §7.4.1 row 5 'fails to agree' - exact zeros, NaN, MH ties, double disagreement
+====================================================================================================
+  count = 0.0 exactly                                  -> ('inconclusive (transform-sensitive)', '7.4.1-5a')
+  count = NaN (no usable model)                        -> ('inconclusive (transform-sensitive)', '7.4.1-5a')
+  count = -inf (MH infinite, opposite)                 -> ('inconclusive (transform-sensitive)', '7.4.1-5a')
+  count = +inf (MH infinite, same)                     -> ('reproduced', '7.4.1-4')
+  weighted = 0.0 exactly                               -> ('inconclusive (estimator-sensitive)', '7.4.1-5b')
+  both disagree                                        -> ('inconclusive (transform-sensitive)', '7.4.1-5a')
+  opposite-direction interval, count agrees with HL    -> ('not reproduced', '7.4.1-6b')
+  opposite-direction interval, count disagrees         -> ('inconclusive (transform-sensitive)', '7.4.1-5a')
+  opposite interval inside floor, count disagrees      -> ('inconclusive (transform-sensitive)', '7.4.1-5a')
+  HL exactly 0, interval (-0.3, 0.3)                   -> ('not reproduced', '7.4.1-6a')
+  symmetric 2-pair data -> count model glm_fixed, estimate -2.220446049250313e-16, sign_of = -1
+
+====================================================================================================
+(2) n_used bookkeeping: zero-in-both vs an exact zero difference with non-zero counts
+====================================================================================================
+  pairs passing inclusion = 10; zero-in-both = 1; code n_used = 8 (plan literal: 9)
+  p_min_attainable(code n_used) = 0.00781; walsh level = 0.9609; wilcoxon realised n = 8
+  count model beta: code (eq pair dropped) 0.7723 vs zero-in-both-only drop 0.7147
+  weighted estimate: code 0.7033 vs zero-in-both-only drop 0.6473
+  -> only the non-zero-count exact tie differs; sign unaffected here (Minor).
+  10 pairs, 2 zero-in-both: n_used = 8 -> ('inconclusive (underpowered by design)', '7.4.1-2')
+
+====================================================================================================
+(3) family-p assembly: a composition target at n_used < 7 enters BH with its computed p
+====================================================================================================
+  R4 untested (p = 1, plan §6/§7.3)                 : q(R1) = 0.0533  -> R1 fails q < 0.05
+  R4 tested at n_used = 6 (code: p_exact = 0.03125) : q(R1) = 0.0457  -> R1 passes q < 0.05
+
+====================================================================================================
+(4) duplicate group ids: mangle_duplicates vs pandas' own mangling, incl. adversarial labels
+====================================================================================================
+  raw ['S1::Cell_subtype::Unknown', 'S1::Cell_subtype::Unknown', 'S1::Cell_subtype::Unknown', 'S1::Cell_type::T cells']
+    pandas ['S1::Cell_subtype::Unknown', 'S1::Cell_subtype::Unknown.1', 'S1::Cell_subtype::Unknown.2', 'S1::Cell_type::T cells']
+    ours   ['S1::Cell_subtype::Unknown', 'S1::Cell_subtype::Unknown.1', 'S1::Cell_subtype::Unknown.2', 'S1::Cell_type::T cells']
+    identical: True; unique: True
+  raw ['S1::x::A', 'S1::x::A', 'S1::x::A.1']
+    pandas ['S1::x::A', 'S1::x::A.2', 'S1::x::A.1']
+    ours   ['S1::x::A', 'S1::x::A.1', 'S1::x::A.1']
+    identical: False; unique: False
+
+====================================================================================================
+(5) trap gate: a PASSED file with pytest_exitstatus = 1 and a fresh mtime
+====================================================================================================
+  gate ACCEPTED a status file whose pytest run failed (exitstatus 1) and whose timestamp is 2020: proportions=PASSED;de=PASSED;de_from_cells=PASSED
+  note: results/logs/trap_status.tsv is tracked in git; after a clone/checkout its mtime is the checkout time, so the mtime staleness test cannot tell a committed PASSED from a fresh run.
+
+====================================================================================================
+(6) C2 implementation: lenient 'swap with each other only' and the should-be-absent rank rule
+====================================================================================================
+     compartment   gene             role  marker_rank  passes
+Epithelial cells  EPCAM         positive          1.0    True
+Epithelial cells  PTPRC should_be_absent          5.0    True
+Epithelial cells COL1A1 should_be_absent          3.0    True
+        Myeloids    LYZ         positive          1.0    True
+        Myeloids   CD3D should_be_absent          2.0   False
+        Myeloids  EPCAM should_be_absent          4.0    True
+        Myeloids  MS4A1 should_be_absent          3.0    True
+   Stromal cells COL1A1         positive          2.0    True
+   Stromal cells  EPCAM should_be_absent          3.0    True
+   Stromal cells  PTPRC should_be_absent          5.0    True
+         T cells   CD3D         positive          1.0    True
+         T cells    LYZ should_be_absent          3.0    True
+         T cells  EPCAM should_be_absent          2.0   False
+         T cells  MS4A1 should_be_absent          2.0   False
+  -> Stromal COL1A1 rank 2 behind MYELOIDS passes = True (frozen wording: may swap with Epithelial ONLY -> should fail)
+  -> T cells fail C2 because MS4A1 ranks 2nd at 33-fold below B cells: pass_by_compartment = {'B cells': True, 'Epithelial cells': True, 'Mast cells': True, 'Myeloids': False, 'Stromal cells': True, 'T cells': False}
+
+====================================================================================================
+(7) C7 arm median over ALL mapped genes vs over expressed genes (synthetic arm, 1.5x gain)
+====================================================================================================
+  arm median log2 ratio, all 800 genes: 0.021 (code; 'deviating' needs >= 0.2)
+  arm median log2 ratio, 176 genes with reference CP10K >= 1: 0.461
+  -> without an expression filter the arm median is pinned near 0 by non-expressed genes, so the plan's 'no transcriptomic evidence of aneuploidy' sentence would be produced by construction.

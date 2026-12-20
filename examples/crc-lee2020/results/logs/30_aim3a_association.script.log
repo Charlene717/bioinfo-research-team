@@ -1,0 +1,36 @@
+2026-12-19 10:28:34 INFO === 30_aim3a_association started (UTC 2026-12-19T10:28:34Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:28:34 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 10:28:34 INFO wrote aim3_exploratory_3a_per_tumour.tsv (23 rows)
+2026-12-19 10:28:34 INFO 3a: 19 of 23 SMC tumours usable for all three fractions (covariates: log_parent_cells, log_total_cells, unknown_pct_in_parent, frac_epithelial)
+2026-12-19 10:28:34 INFO wrote aim3_exploratory_3a_kul3_sign_consistency.tsv (3 rows)
+2026-12-19 10:28:43 INFO 3a myofibroblast_of_stromal__spp1_of_myeloid: rho 0.311 (CI -0.169, 0.688) -> partial 0.309 (CI -0.687, 0.898), LOO [-0.081, 0.574], KUL3 sign +0, nominal p 0.1981
+2026-12-19 10:28:52 INFO 3a myofibroblast_of_stromal__treg_of_t: rho 0.553 (CI 0.030, 0.875) -> partial 0.467 (CI -0.430, 0.932), LOO [0.340, 0.673], KUL3 sign -1, nominal p 0.017
+2026-12-19 10:29:01 INFO 3a spp1_of_myeloid__treg_of_t: rho 0.105 (CI -0.452, 0.545) -> partial -0.173 (CI -0.970, 0.898), LOO [-0.600, 0.074], KUL3 sign +1, nominal p 0.673
+2026-12-19 10:29:01 INFO wrote aim3_exploratory_3a_associations.tsv (3 rows)
+2026-12-19 10:29:01 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (1 rows)
+2026-12-19 10:29:01 INFO 3a ledger row: contradict - myofibroblast_of_stromal__spp1_of_myeloid: the sign is not stable when one patient is dropped; myofibroblast_of_stromal__treg_of_t: the association does not survive adjustment
+2026-12-19 10:29:01 INFO 30_aim3a_association finished (deviation_A3 mode)
+2026-12-19 11:37:45 INFO === 30_aim3a_association started (UTC 2026-12-19T11:37:45Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:37:45 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:37:45 INFO wrote aim3_exploratory_3a_per_tumour.tsv (23 rows)
+2026-12-19 11:37:45 INFO 3a: 19 of 23 SMC tumours usable for all three fractions (covariates: log_parent_cells, log_total_cells, unknown_pct_in_parent, frac_epithelial)
+2026-12-19 11:37:45 INFO wrote aim3_exploratory_3a_kul3_sign_consistency.tsv (3 rows)
+2026-12-19 11:37:54 INFO 3a myofibroblast_of_stromal__spp1_of_myeloid: rho 0.311 (CI -0.169, 0.688) -> partial 0.309 (CI -0.687, 0.898), LOO [-0.081, 0.574], KUL3 sign +0, nominal p 0.1981
+2026-12-19 11:38:03 INFO 3a myofibroblast_of_stromal__treg_of_t: rho 0.553 (CI 0.030, 0.875) -> partial 0.467 (CI -0.430, 0.932), LOO [0.340, 0.673], KUL3 sign -1, nominal p 0.017
+2026-12-19 11:38:12 INFO 3a spp1_of_myeloid__treg_of_t: rho 0.105 (CI -0.452, 0.545) -> partial -0.173 (CI -0.970, 0.898), LOO [-0.600, 0.074], KUL3 sign +1, nominal p 0.673
+2026-12-19 11:38:12 INFO wrote aim3_exploratory_3a_associations.tsv (3 rows)
+2026-12-19 11:38:12 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (4 rows)
+2026-12-19 11:38:12 INFO 3a ledger row: contradict - myofibroblast_of_stromal__spp1_of_myeloid: the sign is not stable when one patient is dropped; myofibroblast_of_stromal__treg_of_t: the association does not survive adjustment
+2026-12-19 11:38:12 INFO 30_aim3a_association finished (deviation_A3 mode)
+2026-12-19 12:10:00 INFO === 30_aim3a_association started (UTC 2026-12-19T12:10:00Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:10:00 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:10:00 INFO wrote aim3_exploratory_3a_per_tumour.tsv (23 rows)
+2026-12-19 12:10:00 INFO 3a: 19 of 23 SMC tumours usable for all three fractions (covariates: log_parent_cells, log_total_cells, unknown_pct_in_parent, frac_epithelial)
+2026-12-19 12:10:00 INFO wrote aim3_exploratory_3a_kul3_sign_consistency.tsv (3 rows)
+2026-12-19 12:10:09 INFO 3a myofibroblast_of_stromal__spp1_of_myeloid: rho 0.311 (CI -0.169, 0.688) -> partial 0.309 (CI -0.687, 0.898), LOO [-0.081, 0.574], KUL3 sign +0, nominal p 0.1981
+2026-12-19 12:10:19 INFO 3a myofibroblast_of_stromal__treg_of_t: rho 0.553 (CI 0.030, 0.875) -> partial 0.467 (CI -0.430, 0.932), LOO [0.340, 0.673], KUL3 sign -1, nominal p 0.017
+2026-12-19 12:10:30 INFO 3a spp1_of_myeloid__treg_of_t: rho 0.105 (CI -0.452, 0.545) -> partial -0.173 (CI -0.970, 0.898), LOO [-0.600, 0.074], KUL3 sign +1, nominal p 0.673
+2026-12-19 12:10:30 INFO wrote aim3_exploratory_3a_associations.tsv (3 rows)
+2026-12-19 12:10:30 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (9 rows)
+2026-12-19 12:10:30 INFO 3a ledger row: contradict - myofibroblast_of_stromal__spp1_of_myeloid: the sign is not stable when one patient is dropped (partial rho 0.31, leave-one-out -0.08 to 0.57) - the plan's leave-one-out instability clause; myofibroblast_of_stromal__treg_of_t: partial rho 0.47 (unadjusted 0.55, leave-one-out 0.34 to 0.67); its bootstrap interval includes 0 after adjustment for 6 rank covariates at 12 residual df - attenuated, not vanished (implemented 'vanishes' rule, deviation A3-13b)
+2026-12-19 12:10:30 INFO 30_aim3a_association finished (deviation_A3 mode)

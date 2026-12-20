@@ -1,0 +1,51 @@
+cohort	compartment	contrast	patient	score_case	score_control	diff	n_cells_case	n_cells_control	deviation
+KUL3	Epithelial cells	tumour_vs_normal	KUL01	-0.2501994563	-0.8625994656	0.6124000093	730	172	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Epithelial cells	tumour_vs_normal	KUL19	-0.7133486425	-0.1300676045	-0.5832810379	574	287	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Epithelial cells	tumour_vs_normal	KUL21	-0.1652683589	-0.5671965938	0.4019282349	759	249	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Epithelial cells	tumour_vs_normal	KUL28	0.2744337896	0.4645513193	-0.1901175297	40	20	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Epithelial cells	tumour_vs_normal	KUL30	1.090435244	0.859259769	0.2311754747	68	150	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Stromal cells	tumour_vs_normal	KUL01	-0.1658273531	-0.3422480719	0.1764207188	517	886	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Stromal cells	tumour_vs_normal	KUL19	-0.4353179965	-0.5100787214	0.07476072491	469	651	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Stromal cells	tumour_vs_normal	KUL21	-0.2398408625	-0.75361401	0.5137731476	789	160	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Stromal cells	tumour_vs_normal	KUL28	0.496814452	0.4324912326	0.06432321945	248	458	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Stromal cells	tumour_vs_normal	KUL30	0.9426641738	0.5749571568	0.367707017	297	1134	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Myeloids	tumour_vs_normal	KUL01	-0.3553430817	-0.3583386431	0.002995561375	346	347	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Myeloids	tumour_vs_normal	KUL19	-0.261454583	-0.4278085558	0.1663539728	208	261	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Myeloids	tumour_vs_normal	KUL21	-0.320850076	-0.1224676972	-0.1983823788	244	93	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Myeloids	tumour_vs_normal	KUL30	0.8576095649	0.9886530719	-0.131043507	67	70	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	T cells	tumour_vs_normal	KUL01	-0.1559345568	-0.1740372949	0.0181027381	306	231	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	T cells	tumour_vs_normal	KUL19	-0.05119615473	-0.1042235041	0.05302734941	1309	202	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	T cells	tumour_vs_normal	KUL21	0.4474447426	-0.2834168175	0.7308615601	226	507	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	T cells	tumour_vs_normal	KUL28	0.4790275547	-0.1576639692	0.6366915239	67	124	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	ALL	tumour_vs_normal	KUL01	-0.1526638294	-0.362558541	0.2098947117	1922	2012	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	ALL	tumour_vs_normal	KUL19	-0.2052404717	-0.6450087571	0.4397682854	3128	1875	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	ALL	tumour_vs_normal	KUL21	-0.09607690259	-0.9397275424	0.8436506398	2149	1340	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	ALL	tumour_vs_normal	KUL28	1.092533613	-0.01893008686	1.1114637	428	908	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	ALL	tumour_vs_normal	KUL30	0.9549452485	0.3727272695	0.582217979	552	2092	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Epithelial cells	border_vs_normal	KUL01	-0.3687874097	-0.9364621233	0.5676747135	1102	172	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Epithelial cells	border_vs_normal	KUL19	-0.2748082888	-0.2309606006	-0.04384768819	218	287	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Epithelial cells	border_vs_normal	KUL21	-0.08818954285	-0.6127351317	0.5245455889	740	249	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Epithelial cells	border_vs_normal	KUL30	0.8373916951	0.7385841326	0.09880756242	190	150	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Epithelial cells	border_vs_normal	KUL31	-0.03921031868	0.9751775878	-1.014387907	545	266	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Stromal cells	border_vs_normal	KUL01	-0.6723817165	-0.319769869	-0.3526118475	268	886	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Stromal cells	border_vs_normal	KUL19	-0.3041234844	-0.4777387551	0.1736152707	497	651	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Stromal cells	border_vs_normal	KUL21	0.1524572749	-0.6556171036	0.8080743785	475	160	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Stromal cells	border_vs_normal	KUL28	1.01046439	0.4953845487	0.5150798414	203	458	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Stromal cells	border_vs_normal	KUL30	0.1875083884	0.6184246921	-0.4309163037	202	1134	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Stromal cells	border_vs_normal	KUL31	-0.5782332372	0.5436248715	-1.121858109	120	275	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Myeloids	border_vs_normal	KUL01	-0.5570480236	-0.266455476	-0.2905925475	349	347	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Myeloids	border_vs_normal	KUL19	-0.1206184563	-0.3225785664	0.2019601101	146	261	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Myeloids	border_vs_normal	KUL21	-0.1148200536	-0.0002777564038	-0.1145422972	246	93	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Myeloids	border_vs_normal	KUL30	0.5868440447	1.176962783	-0.5901187379	76	70	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Myeloids	border_vs_normal	KUL31	-0.5369485477	0.1549400527	-0.6918886005	73	36	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	T cells	border_vs_normal	KUL01	-0.5276117702	-0.3803983212	-0.147213449	393	231	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	T cells	border_vs_normal	KUL19	-0.2717930611	-0.2750899379	0.003296876821	1362	202	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	T cells	border_vs_normal	KUL21	0.685150727	-0.4635486196	1.148699347	221	507	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	T cells	border_vs_normal	KUL30	-0.2014270897	0.5927217763	-0.7941488659	33	28	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	T cells	border_vs_normal	KUL31	0.3067216568	0.5352746395	-0.2285529827	266	447	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	ALL	border_vs_normal	KUL01	-0.6221244023	-0.2446065377	-0.3775178646	2129	2012	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	ALL	border_vs_normal	KUL19	-0.1551482673	-0.511240073	0.3560918057	3263	1875	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	ALL	border_vs_normal	KUL21	0.2516741756	-0.8456662734	1.097340449	1741	1340	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	ALL	border_vs_normal	KUL28	0.9396916032	0.1741316782	0.7655599249	406	908	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	ALL	border_vs_normal	KUL30	0.3178092201	0.6190227268	-0.3012135067	766	2092	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	ALL	border_vs_normal	KUL31	-0.4355694345	0.5120255842	-0.9475950187	1119	1509	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen

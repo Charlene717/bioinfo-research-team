@@ -1,0 +1,2 @@
+cohort	n_cells	n_genes	nnz	max_count	counts_all_integer	x_dtype	n_duplicate_symbol_rows	n_mito_genes	median_total_umi	median_genes_detected	h5ad_bytes	peak_rss_gb	seconds	built_utc
+KUL3	27414	33694	47813836	28905	True	int32	0	13	4276.0	1306.0	235494771	2.65	74.4	2026-12-19T07:45:50Z

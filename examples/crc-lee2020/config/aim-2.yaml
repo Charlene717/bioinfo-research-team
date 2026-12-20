@@ -1,0 +1,24 @@
+# Aim-2 (KUL3, GSE144735) implementation constants — owned by the Aim-2 analyst.
+# Same rule as config/aim-1.yaml: only settings the frozen config does not define. KUL3 issues no
+# verdict and carries no q column (plan §7.5).
+aim: 2
+cohort: KUL3
+contrast_primary: tumour_vs_normal    # tumour CORE vs matched normal, n = 5 pairs after KUL31-T
+contrast_secondary: border_vs_normal  # n = 6 pairs; core and border are NEVER pooled
+
+controls:
+  C6:
+    compartment: "Epithelial cells"
+    run_in_kul3: false                # D6 accepted (amendment 2): C6 is not a gate in KUL3
+  C7:
+    enabled: false                    # D6 accepted (amendment 2): C7 not run in KUL3
+
+estimation:
+  gee_max_expanded_rows: 2000000
+  de_n_cpus: 2
+
+reporting:
+  scorecard_cohort_file: results/tables/scorecard_KUL3.tsv
+  scorecard_file: results/tables/reproduction_scorecard.tsv
+  smc_scorecard_file: results/tables/scorecard_SMC.tsv
+  summary_file: results/summary/aim-2.md

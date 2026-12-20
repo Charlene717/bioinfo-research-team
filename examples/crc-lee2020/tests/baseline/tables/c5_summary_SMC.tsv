@@ -1,0 +1,7 @@
+cohort	population	n_classes	n_failing_classes	c5_pass
+SMC	Anti-inflammatory	2	2	False
+SMC	CD8+ T cells	2	0	True
+SMC	Myofibroblasts	2	0	True
+SMC	Pro-inflammatory	2	0	True
+SMC	Regulatory T cells	2	0	True
+SMC	SPP1+	2	0	True

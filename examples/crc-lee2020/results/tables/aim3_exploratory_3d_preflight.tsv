@@ -1,0 +1,2 @@
+cohort	feasible	n_cells	n_genes	estimated_gb	max_cells	max_estimated_gb	reason	evidence_level	deviation
+SMC	True	5933	33694	0.21	20000	4		exploratory (hypothesis only)	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen

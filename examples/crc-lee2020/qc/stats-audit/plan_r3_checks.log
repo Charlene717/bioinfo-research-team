@@ -1,0 +1,32 @@
+1. Exact Walsh-interval levels (smallest attainable >= 0.95; max if none)
+   n =  5: T <= 0  level = 0.9375   p_min_attainable = 0.06250   below 0.05/8? False
+   n =  6: T <= 0  level = 0.9688   p_min_attainable = 0.03125   below 0.05/8? False
+   n =  7: T <= 2  level = 0.9531   p_min_attainable = 0.01562   below 0.05/8? False
+   n =  8: T <= 3  level = 0.9609   p_min_attainable = 0.00781   below 0.05/8? False
+   n =  9: T <= 5  level = 0.9609   p_min_attainable = 0.00391   below 0.05/8? True
+   n = 10: T <= 8  level = 0.9512   p_min_attainable = 0.00195   below 0.05/8? True
+
+2. Simes p vs min BH-adjusted q, k in (3, 5), 200,000 random vectors: max |difference| = 0.00e+00
+   NA handling example, 4 tested genes of a 5-gene set: Simes(k = 4) = 0.0040; Simes(k = 5, NA -> p = 1) = 0.0050
+
+3. Monte-Carlo permutation p, B = 10000: floor = 9.999e-05; rank-1 BH threshold = 0.00625; ratio = 62.5
+   p <= 0.00625 iff b <= 61
+   true p = 0.00200: MC SE = 0.00045; P(estimated p <= 0.00625) = 1.000
+   true p = 0.00400: MC SE = 0.00063; P(estimated p <= 0.00625) = 0.999
+   true p = 0.00500: MC SE = 0.00071; P(estimated p <= 0.00625) = 0.945
+   true p = 0.00625: MC SE = 0.00079; P(estimated p <= 0.00625) = 0.458
+   true p = 0.00800: MC SE = 0.00089; P(estimated p <= 0.00625) = 0.016
+
+4. R11 gate boundary: plan '>= 2/3' vs config 'fraction >= 0.6667'
+   n = 18: 12/18 = 0.66667  plan passes: True  config passes: False  <-- DISAGREE
+   n = 19: 13/19 = 0.68421  plan passes: True  config passes: True
+   n = 20: 14/20 = 0.70000  plan passes: True  config passes: True
+   n = 21: 14/21 = 0.66667  plan passes: True  config passes: False  <-- DISAGREE
+   n = 22: 15/22 = 0.68182  plan passes: True  config passes: True
+   n = 23: 16/23 = 0.69565  plan passes: True  config passes: True
+
+5. C4 majority-sign flag, null firing probability (sign rule only; |HL| >= 0.5 adds to this)
+   n =  5: flag iff majority >= 4:  P = 0.375
+   n =  6: flag iff majority >= 5:  P = 0.219
+   n =  9: flag iff majority >= 8:  P = 0.039
+   n = 10: flag iff majority >= 8:  P = 0.109

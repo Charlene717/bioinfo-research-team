@@ -2,18 +2,20 @@
    shell.html 已經有 heat / bubble 以外的基本元件（forest、boxes、bars、volcano、
    heat、fcGrid、panelBubble、themeGrid、tableEl、card、select…）。
    這個檔補上其餘常用的圖，照原樣貼進 shell.html 的 /*__CHARTS__*\/ 位置。
-   顏色一律用 CSS 變數（var(--ipf)、var(--ctl)…），不要寫死色碼，換主題才會整份跟著變。 */
-const COND = v => /ipf/i.test(String(v)) ? 'var(--ipf)' : 'var(--ctl)';
-const CONDHEX = v => /ipf/i.test(String(v)) ? '#e07b1f' : '#1f5f4a';   /* 疾病組橘、對照墨綠 */
+   顏色一律用 CSS 變數（var(--case)、var(--ctl)…），不要寫死色碼，換主題才會整份跟著變。 */
+/* CASE_RE 決定哪些組別標籤算「病例組」（暖色）；換成自己資料的組別名稱即可。 */
+const CASE_RE = /case|disease|tumou?r|treated|patient/i;
+const COND = v => CASE_RE.test(String(v)) ? 'var(--case)' : 'var(--ctl)';
+const CONDHEX = v => CASE_RE.test(String(v)) ? '#e07b1f' : '#1f5f4a';   /* 疾病組橘、對照墨綠 */
 const condLabel = v => {
   const x = String(v);
-  if (/^ipf$/i.test(x)) return t('ipf');
+  if (/^(case|disease)$/i.test(x)) return t('case');
   if (/^control$/i.test(x)) return t('ctl');
   return x;                       /* COPD、SSc_ILD… 照原名，不要誤標成對照 */
 };
 /* 匯出的細胞常含同一批資料集裡的其他疾病組；它們不在疾病-vs-對照的比較裡，
    畫圖時要能分辨出來，不要混進對照組。 */
-const OTHER_COND = v => !/^(ipf|control)$/i.test(String(v));
+const OTHER_COND = v => !/^(case|disease|control)$/i.test(String(v));
 const PAL = ['#12566b','#1a7f8c','#4ea8a8','#86c2b8','#c0392b','#e07a5f','#f2cc8f','#8a92a3','#6b4e71','#b5838d','#4f6d7a','#9bb1a3'];
 
 function axisBox(s, x0, y0, x1, y1){
@@ -153,7 +155,7 @@ function scatter(pts, opt){
   return s;
 }
 
-/* dumbbell: items [{label, a, b}] a=control b=ipf */
+/* dumbbell: items [{label, a, b}] a=control b=case */
 function dumbbell(items, opt){
   opt = opt || {};
   const w = opt.w || 700, padL = opt.padL || 180, rowH = 18, h = items.length * rowH + 48;
@@ -171,7 +173,7 @@ function dumbbell(items, opt){
     txt(s, padL - 8, y + 4, d.label, {'text-anchor': 'end', 'font-size': 10.8});
     if (isFinite(d.a) && isFinite(d.b)) el('line', {x1: X(d.a), x2: X(d.b), y1: y, y2: y, stroke: '#c7cdd6', 'stroke-width': 1.6}, s);
     if (isFinite(d.a)){ const c = el('circle', {cx: X(d.a), cy: y, r: 3.6, fill: 'var(--ctl)'}, s); hover(c, d.label + '\n' + t('ctl') + ': ' + fmt(d.a)); }
-    if (isFinite(d.b)){ const c = el('circle', {cx: X(d.b), cy: y, r: 3.6, fill: 'var(--ipf)'}, s); hover(c, d.label + '\n' + t('ipf') + ': ' + fmt(d.b)); }
+    if (isFinite(d.b)){ const c = el('circle', {cx: X(d.b), cy: y, r: 3.6, fill: 'var(--case)'}, s); hover(c, d.label + '\n' + t('case') + ': ' + fmt(d.b)); }
   });
   if (opt.xlabel) txt(s, (padL + w) / 2, h - 4, opt.xlabel, {'text-anchor': 'middle', 'font-size': 11});
   return s;

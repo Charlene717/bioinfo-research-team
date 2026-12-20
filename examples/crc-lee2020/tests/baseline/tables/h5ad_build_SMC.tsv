@@ -1,0 +1,2 @@
+cohort	n_cells	n_genes	nnz	max_count	counts_all_integer	x_dtype	n_duplicate_symbol_rows	n_mito_genes	median_total_umi	median_genes_detected	h5ad_bytes	peak_rss_gb	seconds	built_utc
+SMC	63689	33694	119755418	26489	True	int32	0	13	4259.0	1265.0	592225570	2.65	180.1	2026-12-19T07:44:35Z

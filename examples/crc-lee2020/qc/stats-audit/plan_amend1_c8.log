@@ -1,0 +1,201 @@
+=== Per-sample values and calls (X = XIST CP10K, Y = RPS4Y1 + DDX3Y CP10K) ===
+cohort  sample  total_umi  XIST_umi  XIST_cp10k  Y_umi  Y_cp10k  ratio_X_over_Y  in_declared_pair sex_call
+   SMC SMC01-N   18435782      2869    1.556210      0 0.000000             NaN              True        F
+   SMC SMC01-T   29470304      4866    1.651150      0 0.000000             NaN              True        F
+   SMC SMC02-N   10826310         0    0.000000   3972 3.668836        0.000000              True        M
+   SMC SMC02-T   14080135         0    0.000000   3428 2.434636        0.000000              True        M
+   SMC SMC03-N    9819692      1763    1.795370      1 0.001018     1763.001296              True        F
+   SMC SMC03-T   25399559      1901    0.748438      3 0.001181      633.666434              True        F
+   SMC SMC04-N   13485629         1    0.000742   4972 3.686889        0.000201              True        M
+   SMC SMC04-T   14159133         1    0.000706   3154 2.227537        0.000317              True        M
+   SMC SMC05-N    7905371      1718    2.173210      0 0.000000             NaN              True        F
+   SMC SMC05-T    3804164       654    1.719170      0 0.000000             NaN              True        F
+   SMC SMC06-N   11855777         3    0.002530   4214 3.554382        0.000712              True        M
+   SMC SMC06-T   12691327         2    0.001576   7702 6.068708        0.000260              True        M
+   SMC SMC07-N   13211561      3078    2.329780      0 0.000000             NaN              True        F
+   SMC SMC07-T   28739337      5567    1.937070      0 0.000000             NaN              True        F
+   SMC SMC08-N    8861175         4    0.004514   4015 4.530997        0.000996              True        M
+   SMC SMC08-T   16321482         0    0.000000   4714 2.888216        0.000000              True        M
+   SMC SMC09-N    8334819         0    0.000000   2270 2.723513        0.000000              True        M
+   SMC SMC09-T   41438343         0    0.000000  19804 4.779144        0.000000              True        M
+   SMC SMC10-N   13514216      2671    1.976440      0 0.000000             NaN              True        F
+   SMC SMC10-T   16875100      3659    2.168280      1 0.000593     3658.994683              True        F
+   SMC SMC11-T   16652140      3723    2.235750      1 0.000601     3723.004781             False        F
+   SMC SMC14-T   11915092      2825    2.370940      1 0.000839     2824.995949             False        F
+   SMC SMC15-T   14049475         5    0.003559   5486 3.904769        0.000911             False        M
+   SMC SMC16-T   50961171         0    0.000000    461 0.090461        0.000000             False        M
+   SMC SMC17-T   14732142         3    0.002036   3620 2.457210        0.000829             False        M
+   SMC SMC18-T   42471959      8184    1.926920      1 0.000235     8184.022867             False        F
+   SMC SMC19-T   10898544      1764    1.618560      0 0.000000             NaN             False        F
+   SMC SMC20-T   18561530      5677    3.058480      2 0.001077     2838.496520             False        F
+   SMC SMC21-T   37089075         4    0.001078   1313 0.354012        0.003046             False        M
+   SMC SMC22-T   46774573         2    0.000428  22448 4.799193        0.000089             False        M
+   SMC SMC23-T   12367797      2901    2.345610      0 0.000000             NaN             False        F
+   SMC SMC24-T   12489662      2682    2.147380      0 0.000000             NaN             False        F
+   SMC SMC25-T   14476999      1041    0.719072      0 0.000000             NaN             False        F
+  KUL3 KUL01-B   23587064      1427    0.604993      0 0.000000             NaN              True        F
+  KUL3 KUL01-N   19535855      2706    1.385150      0 0.000000             NaN              True        F
+  KUL3 KUL01-T   20137122      2168    1.076620      0 0.000000             NaN              True        F
+  KUL3 KUL19-B   17132087      2990    1.745260      0 0.000000             NaN              True        F
+  KUL3 KUL19-N   18370078      2580    1.404460      0 0.000000             NaN              True        F
+  KUL3 KUL19-T   17792408      2762    1.552350      0 0.000000             NaN              True        F
+  KUL3 KUL21-B   13870502      5045    3.637220      1 0.000721     5045.009806              True        F
+  KUL3 KUL21-N    7727077      1282    1.659100      0 0.000000             NaN              True        F
+  KUL3 KUL21-T   19585546      6742    3.442330      1 0.000511     6741.986090              True        F
+  KUL3 KUL28-B    2296398         0    0.000000    659 2.869710        0.000000              True        M
+  KUL3 KUL28-N    3890311        39    0.100249   1550 3.984257        0.025161              True        M
+  KUL3 KUL28-T    2045750         4    0.019553    825 4.032753        0.004848              True        M
+  KUL3 KUL30-B    6953957         2    0.002876   2963 4.260885        0.000675              True        M
+  KUL3 KUL30-N   12029137        38    0.031590   3887 3.231325        0.009776              True        M
+  KUL3 KUL30-T    4037333         1    0.002477   1666 4.126489        0.000600              True        M
+  KUL3 KUL31-B   12595022         0    0.000000   3850 3.056759        0.000000              True        M
+  KUL3 KUL31-N    8707272         6    0.006891   3379 3.880666        0.001776              True        M
+  KUL3 KUL31-T     743710         0    0.000000    259 3.482543        0.000000              True        M
+
+=== Patient consistency: one call per patient across all of its samples? ===
+patient
+KUL01    F
+KUL19    F
+KUL21    F
+KUL28    M
+KUL30    M
+KUL31    M
+SMC01    F
+SMC02    M
+SMC03    F
+SMC04    M
+SMC05    F
+SMC06    M
+SMC07    F
+SMC08    M
+SMC09    M
+SMC10    F
+SMC11    F
+SMC14    F
+SMC15    M
+SMC16    M
+SMC17    M
+SMC18    F
+SMC19    F
+SMC20    F
+SMC21    M
+SMC22    M
+SMC23    F
+SMC24    F
+SMC25    F
+
+=== Modes (declared-pair samples split by 1-UMI-independent dominant gene) ===
+XIST-dominant samples: n=27 (in pairs 19); XIST CP10K range 0.605-3.637; Y CP10K max 0.001181 (Y UMI max 3); min X/Y ratio (Y>0) 633.7
+Y-dominant samples: n=24 (in pairs 19); Y CP10K range all 0.09046-6.069; in pairs 2.228-6.069; XIST CP10K max 0.1002 (UMI max 39); min Y/X ratio (X>0) 39.74
+Stray UMI of the minority gene: 24 samples with >0, range 1-39
+
+=== Gaps between thresholds and the modes (fold) ===
+X_MIN=0.3: lowest XIST-high 0.605 is 2.02x above; highest XIST in Y-dominant 0.1002 is 2.99x below
+Y_MIN=0.03: lowest Y-high in pairs 2.228 is 74.3x above; lowest Y-high overall 0.09046 is 3.02x above; highest Y in XIST-dominant 0.001181 is 25.4x below
+K=10: min female X/Y 633.7 (63.4x above K); min male Y/X 39.74 (3.97x above K)
+
+=== Pair table under the proposed rule ===
+pair_id     pair_type sample_a sample_b  discordant_1umi call_a call_b  discordant_new  unverifiable_new
+  KUL01  Tumor-Normal  KUL01-T  KUL01-N            False      F      F           False             False
+  KUL19  Tumor-Normal  KUL19-T  KUL19-N            False      F      F           False             False
+  KUL21  Tumor-Normal  KUL21-T  KUL21-N            False      F      F           False             False
+  KUL28  Tumor-Normal  KUL28-T  KUL28-N            False      M      M           False             False
+  KUL30  Tumor-Normal  KUL30-T  KUL30-N            False      M      M           False             False
+  KUL31  Tumor-Normal  KUL31-T  KUL31-N            False      M      M           False             False
+  SMC01  Tumor-Normal  SMC01-T  SMC01-N            False      F      F           False             False
+  SMC02  Tumor-Normal  SMC02-T  SMC02-N            False      M      M           False             False
+  SMC03  Tumor-Normal  SMC03-T  SMC03-N            False      F      F           False             False
+  SMC04  Tumor-Normal  SMC04-T  SMC04-N            False      M      M           False             False
+  SMC05  Tumor-Normal  SMC05-T  SMC05-N            False      F      F           False             False
+  SMC06  Tumor-Normal  SMC06-T  SMC06-N            False      M      M           False             False
+  SMC07  Tumor-Normal  SMC07-T  SMC07-N            False      F      F           False             False
+  SMC08  Tumor-Normal  SMC08-T  SMC08-N            False      M      M           False             False
+  SMC09  Tumor-Normal  SMC09-T  SMC09-N            False      M      M           False             False
+  SMC10  Tumor-Normal  SMC10-T  SMC10-N            False      F      F           False             False
+  KUL01 Border-Normal  KUL01-B  KUL01-N            False      F      F           False             False
+  KUL19 Border-Normal  KUL19-B  KUL19-N            False      F      F           False             False
+  KUL21 Border-Normal  KUL21-B  KUL21-N            False      F      F           False             False
+  KUL28 Border-Normal  KUL28-B  KUL28-N            False      M      M           False             False
+  KUL30 Border-Normal  KUL30-B  KUL30-N            False      M      M           False             False
+  KUL31 Border-Normal  KUL31-B  KUL31-N            False      M      M           False             False
+n_pairs=22  discordant_1umi=0  discordant_new=0  unverifiable_new=0
+
+=== Sensitivity of the pair result to every parameter (grid) ===
+240 parameter combinations; n_discordant max = 0; combinations with any unverifiable pair = 30
+ x_min  y_min  k  n_discordant  n_unverifiable
+  0.11    2.4  1             0               1
+  0.11    2.4  2             0               1
+  0.11    2.4  5             0               1
+  0.11    2.4 10             0               1
+  0.11    2.4 20             0               1
+  0.11    2.4 39             0               1
+  0.20    2.4  1             0               1
+  0.20    2.4  2             0               1
+  0.20    2.4  5             0               1
+  0.20    2.4 10             0               1
+  0.20    2.4 20             0               1
+  0.20    2.4 39             0               1
+  0.30    2.4  1             0               1
+  0.30    2.4  2             0               1
+  0.30    2.4  5             0               1
+  0.30    2.4 10             0               1
+  0.30    2.4 20             0               1
+  0.30    2.4 39             0               1
+  0.50    2.4  1             0               1
+  0.50    2.4  2             0               1
+  0.50    2.4  5             0               1
+  0.50    2.4 10             0               1
+  0.50    2.4 20             0               1
+  0.50    2.4 39             0               1
+  0.60    2.4  1             0               1
+  0.60    2.4  2             0               1
+  0.60    2.4  5             0               1
+  0.60    2.4 10             0               1
+  0.60    2.4 20             0               1
+  0.60    2.4 39             0               1
+A female paired sample would be called M only if k <= 0.0016; a male paired sample would be called F only if k <= 0.025
+
+=== Power of C8 to detect a mis-pairing (cross-patient swaps within cohort and pair type) ===
+KUL Border-Normal: 18/30 wrong pairings (60%) would be flagged discordant
+KUL Tumor-Normal: 18/30 wrong pairings (60%) would be flagged discordant
+SMC Tumor-Normal: 50/90 wrong pairings (56%) would be flagged discordant
+
+=== Tumour-only samples (in no pair) ===
+ sample  XIST_cp10k  Y_cp10k sex_call
+SMC11-T    2.235750 0.000601        F
+SMC14-T    2.370940 0.000839        F
+SMC15-T    0.003559 3.904769        M
+SMC16-T    0.000000 0.090461        M
+SMC17-T    0.002036 2.457210        M
+SMC18-T    1.926920 0.000235        F
+SMC19-T    1.618560 0.000000        F
+SMC20-T    3.058480 0.001077        F
+SMC21-T    0.001078 0.354012        M
+SMC22-T    0.000428 4.799193        M
+SMC23-T    2.345610 0.000000        F
+SMC24-T    2.147380 0.000000        F
+SMC25-T    0.719072 0.000000        F
+
+=== 20-cell minimum: usable parent cells vs all compartment cells ===
+Stromal_cells >= 20: samples whose status differs = 0
+Stromal_cells >= 50: samples whose status differs = 0
+Myeloids >= 20: samples whose status differs = 1
+ sample  n_ct_Myeloids  n_parent_usable_Myeloids
+SMC05-T             20                        16
+Myeloids >= 50: samples whose status differs = 0
+T_cells >= 20: samples whose status differs = 0
+T_cells >= 50: samples whose status differs = 0
+Epithelial_cells >= 20: samples whose status differs = 5
+ sample  n_ct_Epithelial_cells  n_parent_usable_Epithelial_cells
+KUL01-B                   1102                                 0
+KUL19-B                    218                                 0
+KUL21-B                    740                                 0
+KUL30-B                    190                                 0
+KUL31-B                    545                                 0
+Epithelial_cells >= 50: samples whose status differs = 5
+ sample  n_ct_Epithelial_cells  n_parent_usable_Epithelial_cells
+KUL01-B                   1102                                 0
+KUL19-B                    218                                 0
+KUL21-B                    740                                 0
+KUL30-B                    190                                 0
+KUL31-B                    545                                 0

@@ -1,0 +1,60 @@
+2026-12-19 07:41:34 INFO === 02_build_h5ad started (UTC 2026-12-19T07:41:34Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 07:41:35 INFO [SMC] annotation: 63689 rows, columns ['Index', 'Patient', 'Class', 'Sample', 'Cell_type', 'Cell_subtype']
+2026-12-19 07:41:35 INFO [SMC] matrix header: 63689 barcodes, separator '\t', first ['SMC01-T_AAACCTGCATACGCCG', 'SMC01-T_AAACCTGGTCGCATAT']
+2026-12-19 07:41:36 INFO [SMC] C1 n_cells_matrix                                63689
+2026-12-19 07:41:36 INFO [SMC] C1 n_cells_annotation                            63689
+2026-12-19 07:41:36 INFO [SMC] C1 n_duplicate_barcodes_matrix                   0
+2026-12-19 07:41:36 INFO [SMC] C1 n_duplicate_index_annotation                  0
+2026-12-19 07:41:36 INFO [SMC] C1 n_matrix_not_in_annotation                    0
+2026-12-19 07:41:36 INFO [SMC] C1 n_annotation_not_in_matrix                    0
+2026-12-19 07:41:36 INFO [SMC] C1 n_matched                                     63689
+2026-12-19 07:41:36 INFO [SMC] C1 n_join_mismatches                             0
+2026-12-19 07:41:36 INFO [SMC] C1 pct_matched_of_matrix                         100.0
+2026-12-19 07:41:36 INFO [SMC] C1 one_to_one                                    True
+2026-12-19 07:41:36 INFO [SMC] C1 cohort                                        SMC
+2026-12-19 07:41:36 INFO [SMC] C1 expected_cells_config                         63689
+2026-12-19 07:41:36 INFO [SMC] C1 matrix_total_equals_expected                  True
+2026-12-19 07:41:36 INFO [SMC] C1 annotation_total_equals_expected              True
+2026-12-19 07:41:36 INFO [SMC] C1 n_barcode_prefix_ne_sample                    0
+2026-12-19 07:41:36 INFO [SMC] C1 n_samples                                     33
+2026-12-19 07:41:36 INFO [SMC] C1 n_samples_with_multiple_patient_or_class      0
+2026-12-19 07:41:36 INFO [SMC] parsing GSE132465_GEO_processed_CRC_10X_raw_UMI_count_matrix.txt.gz (streaming, one gene per line)
+2026-12-19 07:42:00 INFO   parsed 5000 genes
+2026-12-19 07:42:26 INFO   parsed 10000 genes
+2026-12-19 07:42:51 INFO   parsed 15000 genes
+2026-12-19 07:43:16 INFO   parsed 20000 genes
+2026-12-19 07:43:42 INFO   parsed 25000 genes
+2026-12-19 07:44:08 INFO   parsed 30000 genes
+2026-12-19 07:44:31 INFO [SMC] matrix: 33694 genes x 63689 cells, nnz=119755418, max count=26489, MT- genes=13; peak RSS so far 2.20 GB
+2026-12-19 07:44:31 INFO [SMC] writing SMC_counts.h5ad
+2026-12-19 07:44:35 INFO [SMC] DONE {'cohort': 'SMC', 'n_cells': 63689, 'n_genes': 33694, 'nnz': 119755418, 'max_count': 26489, 'counts_all_integer': True, 'x_dtype': 'int32', 'n_duplicate_symbol_rows': 0, 'n_mito_genes': 13, 'median_total_umi': 4259.0, 'median_genes_detected': 1265.0, 'h5ad_bytes': 592225570, 'peak_rss_gb': 2.65, 'seconds': 180.1, 'built_utc': '2026-12-19T07:44:35Z'}
+2026-12-19 07:44:35 INFO [KUL3] annotation: 27414 rows, columns ['Index', 'Patient', 'Class', 'Sample', 'Cell_type', 'Cell_subtype']
+2026-12-19 07:44:35 INFO [KUL3] matrix header: 27414 barcodes, separator '\t', first ['KUL01-T_AAACCTGGTCTTTCAT', 'KUL01-T_AAACGGGTCGGTTAAC']
+2026-12-19 07:44:35 INFO [KUL3] C1 n_cells_matrix                                27414
+2026-12-19 07:44:35 INFO [KUL3] C1 n_cells_annotation                            27414
+2026-12-19 07:44:35 INFO [KUL3] C1 n_duplicate_barcodes_matrix                   0
+2026-12-19 07:44:35 INFO [KUL3] C1 n_duplicate_index_annotation                  0
+2026-12-19 07:44:35 INFO [KUL3] C1 n_matrix_not_in_annotation                    0
+2026-12-19 07:44:35 INFO [KUL3] C1 n_annotation_not_in_matrix                    0
+2026-12-19 07:44:35 INFO [KUL3] C1 n_matched                                     27414
+2026-12-19 07:44:35 INFO [KUL3] C1 n_join_mismatches                             0
+2026-12-19 07:44:35 INFO [KUL3] C1 pct_matched_of_matrix                         100.0
+2026-12-19 07:44:35 INFO [KUL3] C1 one_to_one                                    True
+2026-12-19 07:44:35 INFO [KUL3] C1 cohort                                        KUL3
+2026-12-19 07:44:35 INFO [KUL3] C1 expected_cells_config                         27414
+2026-12-19 07:44:35 INFO [KUL3] C1 matrix_total_equals_expected                  True
+2026-12-19 07:44:35 INFO [KUL3] C1 annotation_total_equals_expected              True
+2026-12-19 07:44:35 INFO [KUL3] C1 n_barcode_prefix_ne_sample                    0
+2026-12-19 07:44:35 INFO [KUL3] C1 n_samples                                     18
+2026-12-19 07:44:35 INFO [KUL3] C1 n_samples_with_multiple_patient_or_class      0
+2026-12-19 07:44:35 INFO [KUL3] parsing GSE144735_processed_KUL3_CRC_10X_raw_UMI_count_matrix.txt.gz (streaming, one gene per line)
+2026-12-19 07:44:46 INFO   parsed 5000 genes
+2026-12-19 07:44:57 INFO   parsed 10000 genes
+2026-12-19 07:45:07 INFO   parsed 15000 genes
+2026-12-19 07:45:18 INFO   parsed 20000 genes
+2026-12-19 07:45:28 INFO   parsed 25000 genes
+2026-12-19 07:45:39 INFO   parsed 30000 genes
+2026-12-19 07:45:48 INFO [KUL3] matrix: 33694 genes x 27414 cells, nnz=47813836, max count=28905, MT- genes=13; peak RSS so far 2.65 GB
+2026-12-19 07:45:48 INFO [KUL3] writing KUL3_counts.h5ad
+2026-12-19 07:45:50 INFO [KUL3] DONE {'cohort': 'KUL3', 'n_cells': 27414, 'n_genes': 33694, 'nnz': 47813836, 'max_count': 28905, 'counts_all_integer': True, 'x_dtype': 'int32', 'n_duplicate_symbol_rows': 0, 'n_mito_genes': 13, 'median_total_umi': 4276.0, 'median_genes_detected': 1306.0, 'h5ad_bytes': 235494771, 'peak_rss_gb': 2.65, 'seconds': 74.4, 'built_utc': '2026-12-19T07:45:50Z'}
+2026-12-19 07:45:50 INFO 02_build_h5ad finished; peak RSS of this process 2.65 GB. Next: python analysis/03_sample_sheet.py

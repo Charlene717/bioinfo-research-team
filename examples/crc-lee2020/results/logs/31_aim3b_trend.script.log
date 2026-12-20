@@ -1,0 +1,30 @@
+2026-12-19 10:29:02 INFO === 31_aim3b_trend started (UTC 2026-12-19T10:29:02Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:29:02 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 10:29:02 INFO wrote aim3_exploratory_3b_per_patient.tsv (54 rows)
+2026-12-19 10:29:04 INFO wrote aim3_exploratory_3b_border_tumour_content.tsv (18 rows)
+2026-12-19 10:29:04 INFO 3b myofibroblast_of_stromal: myofibroblast_of_stromal: 4 of 5 patients monotone normal < border < core, Page's L = 69.0, nominal one-sided p = 0.001415 (minimum attainable 0.0001286)
+2026-12-19 10:29:04 INFO 3b spp1_of_myeloid: spp1_of_myeloid: 1 of 4 patients monotone normal < border < core, Page's L = 53.0, nominal one-sided p = 0.05633 (minimum attainable 0.0007716)
+2026-12-19 10:29:04 INFO 3b treg_of_t: treg_of_t: 3 of 3 patients monotone normal < border < core, Page's L = 42.0, nominal one-sided p = 0.00463 (minimum attainable 0.00463)
+2026-12-19 10:29:04 INFO wrote aim3_exploratory_3b_trend.tsv (3 rows)
+2026-12-19 10:29:04 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (2 rows)
+2026-12-19 10:29:04 INFO 31_aim3b_trend finished (deviation_A3 mode)
+2026-12-19 11:38:13 INFO === 31_aim3b_trend started (UTC 2026-12-19T11:38:13Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:38:13 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:38:13 INFO wrote aim3_exploratory_3b_per_patient.tsv (54 rows)
+2026-12-19 11:38:14 INFO wrote aim3_exploratory_3b_border_tumour_content.tsv (18 rows)
+2026-12-19 11:38:14 INFO 3b myofibroblast_of_stromal: myofibroblast_of_stromal: 4 of 5 patients monotone normal < border < core, Page's L = 69.0, nominal one-sided p = 0.001415 (minimum attainable 0.0001286)
+2026-12-19 11:38:14 INFO 3b spp1_of_myeloid: spp1_of_myeloid: 1 of 4 patients monotone normal < border < core, Page's L = 53.0, nominal one-sided p = 0.05633 (minimum attainable 0.0007716)
+2026-12-19 11:38:14 INFO 3b treg_of_t: treg_of_t: 3 of 3 patients monotone normal < border < core, Page's L = 42.0, nominal one-sided p = 0.00463 (minimum attainable 0.00463)
+2026-12-19 11:38:14 INFO wrote aim3_exploratory_3b_trend.tsv (3 rows)
+2026-12-19 11:38:14 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (4 rows)
+2026-12-19 11:38:14 INFO 31_aim3b_trend finished (deviation_A3 mode)
+2026-12-19 12:10:31 INFO === 31_aim3b_trend started (UTC 2026-12-19T12:10:31Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:10:31 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:10:31 INFO wrote aim3_exploratory_3b_per_patient.tsv (54 rows)
+2026-12-19 12:10:32 INFO wrote aim3_exploratory_3b_border_tumour_content.tsv (18 rows)
+2026-12-19 12:10:32 INFO 3b myofibroblast_of_stromal: myofibroblast_of_stromal: 4 of 5 patients monotone normal < border < core, Page's L = 69.0, nominal one-sided p = 0.001415 (minimum attainable 0.0001286)
+2026-12-19 12:10:32 INFO 3b spp1_of_myeloid: spp1_of_myeloid: 1 of 4 patients monotone normal < border < core, Page's L = 53.0, nominal one-sided p = 0.05633 (minimum attainable 0.0007716)
+2026-12-19 12:10:32 INFO 3b treg_of_t: treg_of_t: 3 of 3 patients monotone normal < border < core, Page's L = 42.0, nominal one-sided p = 0.00463 (minimum attainable 0.00463)
+2026-12-19 12:10:32 INFO wrote aim3_exploratory_3b_trend.tsv (3 rows)
+2026-12-19 12:10:32 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (9 rows)
+2026-12-19 12:10:32 INFO 31_aim3b_trend finished (deviation_A3 mode)

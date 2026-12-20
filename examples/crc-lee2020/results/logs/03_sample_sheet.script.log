@@ -1,0 +1,23 @@
+2026-12-19 07:46:02 INFO === 03_sample_sheet started (UTC 2026-12-19T07:46:02Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 07:46:03 INFO [SMC] 33 samples, 63689 cells
+2026-12-19 07:46:03 INFO [KUL3] 18 samples, 27414 cells
+2026-12-19 07:46:03 INFO wrote data/processed/sample_sheet.tsv: 51 rows x 66 columns
+2026-12-19 07:46:03 INFO CHECK PASS  SMC   total cells = expected_cells                                 expected=63689 observed=63689
+2026-12-19 07:46:03 INFO CHECK PASS  SMC   n_patients                                                   expected=23 observed=23
+2026-12-19 07:46:03 INFO CHECK PASS  SMC   samples with class not in {Tumor,Normal,Border}              expected=0 observed=0
+2026-12-19 07:46:03 INFO CHECK PASS  SMC   duplicated sample ids                                        expected=0 observed=0
+2026-12-19 07:46:03 INFO CHECK PASS  SMC   samples listed in config.excluded_samples that are in the sheet expected=0 observed=0
+2026-12-19 07:46:03 INFO CHECK PASS  SMC   n_matched_pairs (Tumor+Normal)                               expected=10 observed=10
+2026-12-19 07:46:03 INFO CHECK PASS  SMC   tumour_only_patients                                         expected=13 observed=13
+2026-12-19 07:46:03 INFO CHECK INFO  SMC   SMC samples below min200                                     expected=informational observed=0
+2026-12-19 07:46:03 INFO CHECK PASS  KUL3  total cells = expected_cells                                 expected=27414 observed=27414
+2026-12-19 07:46:03 INFO CHECK PASS  KUL3  n_patients                                                   expected=6 observed=6
+2026-12-19 07:46:03 INFO CHECK PASS  KUL3  samples with class not in {Tumor,Normal,Border}              expected=0 observed=0
+2026-12-19 07:46:03 INFO CHECK PASS  KUL3  duplicated sample ids                                        expected=0 observed=0
+2026-12-19 07:46:03 INFO CHECK PASS  KUL3  samples listed in config.excluded_samples that are in the sheet expected=1 observed=1
+2026-12-19 07:46:03 INFO CHECK PASS  KUL3  below-min200 samples == config.excluded_samples              expected=['KUL31-T'] observed=['KUL31-T']
+2026-12-19 07:46:03 INFO CHECK PASS  KUL3  n_core_pairs (Tumor+Normal both >= min200)                   expected=5 observed=5
+2026-12-19 07:46:03 INFO CHECK PASS  KUL3  n_border_pairs (Border+Normal both >= min200)                expected=6 observed=6
+2026-12-19 07:46:03 INFO CHECK PASS  KUL3  n_complete_triples                                           expected=5 observed=5
+2026-12-19 07:46:03 INFO wrote data/processed/metadata-mapping.md
+2026-12-19 07:46:03 INFO 03_sample_sheet finished. Next: python analysis/04_pseudobulk.py

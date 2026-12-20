@@ -1,0 +1,13 @@
+cohort	cell_type	n_samples	n_cells	median_of_median_umi	median_of_median_genes	median_of_median_mito_pct
+KUL3	B cells	18	4902	7288	1050.25	2.96862
+KUL3	Epithelial cells	18	6168	9315.5	2289.75	11.1824
+KUL3	Mast cells	18	248	2343	885.25	5.40422
+KUL3	Myeloids	18	2676	3924	1361.75	5.01292
+KUL3	Stromal cells	18	7650	6346.5	2124	4.61044
+KUL3	T cells	18	5770	2211	852	4.6415
+SMC	B cells	33	9146	4658	1176	2.56817
+SMC	Epithelial cells	33	18539	14988	3275	9.27842
+SMC	Mast cells	12	187	2238.5	774	4.93314
+SMC	Myeloids	33	6769	5450	1403	4.92723
+SMC	Stromal cells	33	5933	7320.5	2232	4.11603
+SMC	T cells	33	23115	2749	992	3.6513

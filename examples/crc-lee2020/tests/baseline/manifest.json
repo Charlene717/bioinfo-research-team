@@ -1,0 +1,443 @@
+{
+  "locked": "2026-12-19T12:11:20",
+  "reason": "round-2 audit: 3c permutation p blanked (invalid null, deviation A3-13); wording items A1-A6, R1-R5 (text columns only)",
+  "files": {
+    "aim1_annotation_sanity_per_gene.tsv": {
+      "source": "results/tables/aim1_annotation_sanity_per_gene.tsv",
+      "sha256": "73abac6302389f0370c232a205379a028d1b1044caa0aa6d5b664351f3edef8e"
+    },
+    "aim1_annotation_sanity_per_sample.tsv": {
+      "source": "results/tables/aim1_annotation_sanity_per_sample.tsv",
+      "sha256": "90bd31ba112116703ee7c86da8b2638ff05f696e98fb6ae79fd6483e888ac2b3"
+    },
+    "aim1_annotation_sanity_summary.tsv": {
+      "source": "results/tables/aim1_annotation_sanity_summary.tsv",
+      "sha256": "a5d8f2d4e748b35269c8aecfee6dcd6b7a0f0c45fff71f329d25ae9dbb55b2d7"
+    },
+    "aim1_composition_estimates.tsv": {
+      "source": "results/tables/aim1_composition_estimates.tsv",
+      "sha256": "be804c60779a7d0e4ddc7dacf99fb820ed567007a9d31ae19a542a3905639bb3"
+    },
+    "aim1_composition_per_patient.tsv": {
+      "source": "results/tables/aim1_composition_per_patient.tsv",
+      "sha256": "cb502124466cabfc1a29184b950cb00d15727ad9ffbf96db541c5fabf8796392"
+    },
+    "aim1_correlation_per_tumour.tsv": {
+      "source": "results/tables/aim1_correlation_per_tumour.tsv",
+      "sha256": "53a54d1bdf8f25093f0c7081f7022a0a9adb8d68c4c99cde8bce38effc35f7b6"
+    },
+    "aim1_correlation_targets.tsv": {
+      "source": "results/tables/aim1_correlation_targets.tsv",
+      "sha256": "2a1644bd1e87d168eb17418164c88c1b634076bba7e77840f0d58b547d4ed167"
+    },
+    "aim1_decision_log.tsv": {
+      "source": "results/tables/aim1_decision_log.tsv",
+      "sha256": "8ad33b64aff8995297cb86ce30b142eb2869883abf4dc756e9269824be1e814f"
+    },
+    "aim1_expression_pairs.tsv": {
+      "source": "results/tables/aim1_expression_pairs.tsv",
+      "sha256": "5e823109c8d85a5297066f72406535ca57ca50b7da45fe59e37f87bf6172c3e2"
+    },
+    "aim1_expression_per_gene.tsv": {
+      "source": "results/tables/aim1_expression_per_gene.tsv",
+      "sha256": "374050e93ee13744846458cddb9c9dd690d917afb75547bdff4aa7494cf2358d"
+    },
+    "aim1_expression_targets.tsv": {
+      "source": "results/tables/aim1_expression_targets.tsv",
+      "sha256": "d23bdfd1bbd51dc2b93d9575d832c614dff9cbe8cdad08c6f7e26110b17f1377"
+    },
+    "aim1_posthoc_ambient_spp1.tsv": {
+      "source": "results/tables/aim1_posthoc_ambient_spp1.tsv",
+      "sha256": "894f889f7021049685f71d541e75afbd357508fc9d2d7caddc74f8512b64c740"
+    },
+    "aim1_posthoc_cd8_decomposition.tsv": {
+      "source": "results/tables/aim1_posthoc_cd8_decomposition.tsv",
+      "sha256": "ceeb39d4525daa2fcc428bd3bd01048d31e4850e906cb315283209fa734dadfe"
+    },
+    "aim1_posthoc_ec_markers.tsv": {
+      "source": "results/tables/aim1_posthoc_ec_markers.tsv",
+      "sha256": "02db17361e188a9e4a0cd8165b0ac4ab79223f9b033390d0303b6b864798c326"
+    },
+    "aim1_posthoc_myeloid_composition.tsv": {
+      "source": "results/tables/aim1_posthoc_myeloid_composition.tsv",
+      "sha256": "7f795c7d506859cca1a709aa0d5b63ce2ec3afcb9649a5338712ce604039014d"
+    },
+    "aim1_posthoc_r4_restricted.tsv": {
+      "source": "results/tables/aim1_posthoc_r4_restricted.tsv",
+      "sha256": "7b1c66dd0ac54ce578030bad47b7c7237a24a05386bad12c475233868710ec9e"
+    },
+    "aim1_posthoc_spp1_decomposition.tsv": {
+      "source": "results/tables/aim1_posthoc_spp1_decomposition.tsv",
+      "sha256": "6ad152feccefff14f5291350eb10e460d0eac38ec842268fa268134cb6e30ab0"
+    },
+    "aim1_posthoc_spp1_excluded_myeloid.tsv": {
+      "source": "results/tables/aim1_posthoc_spp1_excluded_myeloid.tsv",
+      "sha256": "7a347cd312b0572360bbd7548aa4e0999470a71cb782f7a94847a2cc3eaa3c60"
+    },
+    "aim1_posthoc_spp1_excluded_per_sample.tsv": {
+      "source": "results/tables/aim1_posthoc_spp1_excluded_per_sample.tsv",
+      "sha256": "87bca8b8864a57a334f7cefc9e6a8df14f9f83f60b4f11d6521f606bd89d5ebe"
+    },
+    "aim1_posthoc_spp1_positive_cells.tsv": {
+      "source": "results/tables/aim1_posthoc_spp1_positive_cells.tsv",
+      "sha256": "544b2477db5a3a8c2e068883c55aca94de3e37ffea51e0de8767a6c6435ed193"
+    },
+    "aim1_r11_fap_gate.tsv": {
+      "source": "results/tables/aim1_r11_fap_gate.tsv",
+      "sha256": "187a2686a729424bec8e4382321f10ec49e718dd96114d7b569e19df370b4f52"
+    },
+    "aim1_r9_decomposition.tsv": {
+      "source": "results/tables/aim1_r9_decomposition.tsv",
+      "sha256": "4f31c07acadf561e0517c15351123423a7fba793a0e5b4a4d801c7c302d440f7"
+    },
+    "aim1_r9_subtype_composition.tsv": {
+      "source": "results/tables/aim1_r9_subtype_composition.tsv",
+      "sha256": "45dddc7b7633c998286babcbaceade24f8164c1bf50cfb71c37d7c14e0120f33"
+    },
+    "aim2_annotation_sanity_per_gene.tsv": {
+      "source": "results/tables/aim2_annotation_sanity_per_gene.tsv",
+      "sha256": "b3d8a05ab3fbc40bb90631ad326972ff4541ba0e59b1a24191e263423b949b32"
+    },
+    "aim2_annotation_sanity_per_sample.tsv": {
+      "source": "results/tables/aim2_annotation_sanity_per_sample.tsv",
+      "sha256": "e587297302faa7414ca9035d0464084dec852a04d731bcccb66cbf32156587ad"
+    },
+    "aim2_annotation_sanity_summary.tsv": {
+      "source": "results/tables/aim2_annotation_sanity_summary.tsv",
+      "sha256": "451a84da9fb57a61fa7af33af24c4f101951381e215e118e0d67d971ea00ea69"
+    },
+    "aim2_composition_estimates.tsv": {
+      "source": "results/tables/aim2_composition_estimates.tsv",
+      "sha256": "6c0f3858b21c48066effdd2e2fe9f37acf06a4a9dc55355788c683e42451fff8"
+    },
+    "aim2_composition_per_patient.tsv": {
+      "source": "results/tables/aim2_composition_per_patient.tsv",
+      "sha256": "06d1493a96291955026ce760741bdc5aa1ca57deed864e11a4b9acbdef048541"
+    },
+    "aim2_correlation_per_tumour.tsv": {
+      "source": "results/tables/aim2_correlation_per_tumour.tsv",
+      "sha256": "fad183169be201a4d06ef2267552c19c8bde8330e2e4791ea97b1e684c8d2e18"
+    },
+    "aim2_correlation_targets.tsv": {
+      "source": "results/tables/aim2_correlation_targets.tsv",
+      "sha256": "e909be6dddb0c924634f1b52516fe475bb65f661640366a822b108d22a8695b5"
+    },
+    "aim2_decision_log.tsv": {
+      "source": "results/tables/aim2_decision_log.tsv",
+      "sha256": "3fdb19cbef495f387e514e979e57d5797a9d9ecc089ef816c552be1f82c28c78"
+    },
+    "aim2_exploratory_r6_estimates.tsv": {
+      "source": "results/tables/aim2_exploratory_r6_estimates.tsv",
+      "sha256": "7e7a903c3cee2166fe1732819ec68c87ac72043337f553b753b09a59b6ff382d"
+    },
+    "aim2_exploratory_r6_per_patient.tsv": {
+      "source": "results/tables/aim2_exploratory_r6_per_patient.tsv",
+      "sha256": "a7314659db9d70199c0ea7add7ea155329ad926287073bb4b05c27e5ff40f004"
+    },
+    "aim2_expression_pairs.tsv": {
+      "source": "results/tables/aim2_expression_pairs.tsv",
+      "sha256": "6e6faa85a00f30eafc92645229e33ec863dfe9262bef8bf9b9d5b697d2bf90b7"
+    },
+    "aim2_expression_per_gene.tsv": {
+      "source": "results/tables/aim2_expression_per_gene.tsv",
+      "sha256": "aed890ceb46dd6bf35b669dd8cdf5ddfc89a4a942535d9b16a3e7e128af47d80"
+    },
+    "aim2_expression_targets.tsv": {
+      "source": "results/tables/aim2_expression_targets.tsv",
+      "sha256": "2fb172fcdac2165bbfa166a979a610ff36e64708a1da4d957894d5b2bd3dc3a7"
+    },
+    "aim2_posthoc_ambient_spp1.tsv": {
+      "source": "results/tables/aim2_posthoc_ambient_spp1.tsv",
+      "sha256": "062446fae53c9d06dc42e5dbce7714ff46ffd8b561fd6fd8c80d4db9a260aec5"
+    },
+    "aim2_posthoc_cd8_decomposition.tsv": {
+      "source": "results/tables/aim2_posthoc_cd8_decomposition.tsv",
+      "sha256": "5b41a7304ee5261af70e8033a2942c375438b92476bda5e6be6fde40cd51d2da"
+    },
+    "aim2_posthoc_ec_markers.tsv": {
+      "source": "results/tables/aim2_posthoc_ec_markers.tsv",
+      "sha256": "bcb3ab6311f804201d2490abe8da1a2bfae9251dfc023c08fc214168c7ae5c06"
+    },
+    "aim2_posthoc_myeloid_composition.tsv": {
+      "source": "results/tables/aim2_posthoc_myeloid_composition.tsv",
+      "sha256": "c17c2affe10230c3ab1e5952e2725ecb5d74e4ad8bbf2141e2179e7a4b670ce1"
+    },
+    "aim2_posthoc_spp1_decomposition.tsv": {
+      "source": "results/tables/aim2_posthoc_spp1_decomposition.tsv",
+      "sha256": "752ad277b263b253e61d0c418cad0aa5cd375af2d76a8a355e1bcb0c7ea84750"
+    },
+    "aim2_posthoc_spp1_excluded_myeloid.tsv": {
+      "source": "results/tables/aim2_posthoc_spp1_excluded_myeloid.tsv",
+      "sha256": "a20e5a3f8392100ac868c96581f07f917a3435fe90710554ab1394046a71f4e8"
+    },
+    "aim2_posthoc_spp1_excluded_per_sample.tsv": {
+      "source": "results/tables/aim2_posthoc_spp1_excluded_per_sample.tsv",
+      "sha256": "a3c7c57b996886ff536c11dab2315a91b0c4628ed82d71bdd877849f699cc52c"
+    },
+    "aim2_r11_fap_gate.tsv": {
+      "source": "results/tables/aim2_r11_fap_gate.tsv",
+      "sha256": "4ac6dcde283877766166056ff0b4a8519a839119c77af9a7932b1570158480df"
+    },
+    "aim2_r9_decomposition.tsv": {
+      "source": "results/tables/aim2_r9_decomposition.tsv",
+      "sha256": "d759ca324ef8f0fa18e8704ebcebf277884bf192f3b39626e66428d677f9d525"
+    },
+    "aim2_r9_subtype_composition.tsv": {
+      "source": "results/tables/aim2_r9_subtype_composition.tsv",
+      "sha256": "0097af75c88957811d109478ddfb3f2280d0587ef6cc62304197bea9ac8e8c80"
+    },
+    "aim2_spp1_label_annex.tsv": {
+      "source": "results/tables/aim2_spp1_label_annex.tsv",
+      "sha256": "cdf1ae6b59e56671f850c11caf27c935c412040963edba529e09df6a4fee1137"
+    },
+    "aim3_decision_log.tsv": {
+      "source": "results/tables/aim3_decision_log.tsv",
+      "sha256": "20c3070b58abf5357189581a0bc515e753cc2dc552ca89a2b6b26d6a55fbf390"
+    },
+    "aim3_exploratory_3a_associations.tsv": {
+      "source": "results/tables/aim3_exploratory_3a_associations.tsv",
+      "sha256": "7b705ab21fff1c3756bb478dec5be0a8f044296e75d1cfc371af19d5dec86f20"
+    },
+    "aim3_exploratory_3a_kul3_sign_consistency.tsv": {
+      "source": "results/tables/aim3_exploratory_3a_kul3_sign_consistency.tsv",
+      "sha256": "b2a04747f1399d66dbf2f2d4416e464261d7ad7586d13c2b900c403a3ff60cf5"
+    },
+    "aim3_exploratory_3a_per_tumour.tsv": {
+      "source": "results/tables/aim3_exploratory_3a_per_tumour.tsv",
+      "sha256": "6689d104822e7176d210b17810691a1f46b21ab1379cdf753168aa832af25932"
+    },
+    "aim3_exploratory_3b_border_tumour_content.tsv": {
+      "source": "results/tables/aim3_exploratory_3b_border_tumour_content.tsv",
+      "sha256": "5cef1a1907ed70abf3f55e3812a63b41f4cfceaecca60398cf0b9a737f18fbf2"
+    },
+    "aim3_exploratory_3b_per_patient.tsv": {
+      "source": "results/tables/aim3_exploratory_3b_per_patient.tsv",
+      "sha256": "50babb0b2727c68663aae3424fa7870afc5a28dbfba4e2d0421789d238aa88dd"
+    },
+    "aim3_exploratory_3b_trend.tsv": {
+      "source": "results/tables/aim3_exploratory_3b_trend.tsv",
+      "sha256": "0a2e1f7b89ef7e102e5adddd1e3de4977d50fe76bde430a0497840ce299f4a26"
+    },
+    "aim3_exploratory_3c_pairs.tsv": {
+      "source": "results/tables/aim3_exploratory_3c_pairs.tsv",
+      "sha256": "5b9b0df087f3b1b11599ecd5fa1da6ba9ac19c1cd6731247255b3dfc2eecb5e8"
+    },
+    "aim3_exploratory_3c_per_pair_sample.tsv": {
+      "source": "results/tables/aim3_exploratory_3c_per_pair_sample.tsv",
+      "sha256": "95a7f0afcd5dcd8761058db7d407c47a8c57ce513d4e6193f8fc009423bb909e"
+    },
+    "aim3_exploratory_3d_label_match.tsv": {
+      "source": "results/tables/aim3_exploratory_3d_label_match.tsv",
+      "sha256": "831666283eee0920c94c48f50b02ba9e4d07ec977a3830a57341f0ecd13e6bfc"
+    },
+    "aim3_exploratory_3d_preflight.tsv": {
+      "source": "results/tables/aim3_exploratory_3d_preflight.tsv",
+      "sha256": "20ec5f784553ce283046d0ace4be6a01d5220627ae360a0dd43fbdd5b286bf17"
+    },
+    "aim3_exploratory_3d_r1_recomputed.tsv": {
+      "source": "results/tables/aim3_exploratory_3d_r1_recomputed.tsv",
+      "sha256": "82b2a4a724149a00ec20b24078ff6011cf96018eb464eb78473f833d68104a76"
+    },
+    "aim3_exploratory_hypothesis_ledger.tsv": {
+      "source": "results/tables/aim3_exploratory_hypothesis_ledger.tsv",
+      "sha256": "1cd6bff5a11c1c4646cc599c99fb7ead7b9504411267442b75f404add3db59fa"
+    },
+    "c1_label_counts.tsv": {
+      "source": "results/tables/c1_label_counts.tsv",
+      "sha256": "dd4a45b8a9f3015e6f0f7783956e166ddfe8dbc2ec33dc06b525cce5029374cb"
+    },
+    "c1_label_counts_KUL3.tsv": {
+      "source": "results/tables/c1_label_counts_KUL3.tsv",
+      "sha256": "2ed22938ea0cb9feeac4cc9220ce91bd46407ed13bfe34e30db196ca9bcd0a77"
+    },
+    "c1_label_counts_SMC.tsv": {
+      "source": "results/tables/c1_label_counts_SMC.tsv",
+      "sha256": "f42d124090d8736a19149174ab2a67c8f8ba82978a4b50bb1764b3ce88b4a387"
+    },
+    "c1_label_join.tsv": {
+      "source": "results/tables/c1_label_join.tsv",
+      "sha256": "c158eef62a8512acd0b51491700428d883d7fa48a59e5d169588446344fe938f"
+    },
+    "c1_label_join_KUL3.tsv": {
+      "source": "results/tables/c1_label_join_KUL3.tsv",
+      "sha256": "a0b1cd05de1110edd97b48f3a7d8280182a63589d87ba6ce5aa59cb8d6852d95"
+    },
+    "c1_label_join_SMC.tsv": {
+      "source": "results/tables/c1_label_join_SMC.tsv",
+      "sha256": "2bdb32f624db3948b945bf3a345d94ba97eaac57db01e461fb6f54466f054c9a"
+    },
+    "c2_marker_sanity_KUL3.tsv": {
+      "source": "results/tables/c2_marker_sanity_KUL3.tsv",
+      "sha256": "2f4503879c5b0446d831a817ac9e50eba309a50791d49fbaf8128d5794898b98"
+    },
+    "c2_marker_sanity_SMC.tsv": {
+      "source": "results/tables/c2_marker_sanity_SMC.tsv",
+      "sha256": "72c7928969cfc1a3f247715d65d7e0d26945b16bef838f9f4947cd4d04ea6b9b"
+    },
+    "c2_summary_KUL3.tsv": {
+      "source": "results/tables/c2_summary_KUL3.tsv",
+      "sha256": "aca91e110da5b432f90c33f21d90b1be05e772e508d3a15089e650602813220a"
+    },
+    "c2_summary_SMC.tsv": {
+      "source": "results/tables/c2_summary_SMC.tsv",
+      "sha256": "3ec450b81c1772e280051202340f7e8b54577fb38f45d1c839d9a2eabad2946e"
+    },
+    "c3_ambient_annex_KUL3.tsv": {
+      "source": "results/tables/c3_ambient_annex_KUL3.tsv",
+      "sha256": "504fd3d1c23bb9f8da01230d45357e50e4119722a63ee478a508d7b158ec581d"
+    },
+    "c3_ambient_annex_SMC.tsv": {
+      "source": "results/tables/c3_ambient_annex_SMC.tsv",
+      "sha256": "5f3867aa5d88865cae4e4a4136c82672a0719839e2a86ef84b1ad8489ab19de0"
+    },
+    "c3_summary_KUL3.tsv": {
+      "source": "results/tables/c3_summary_KUL3.tsv",
+      "sha256": "d997a1ef5c1fa79cdab7a0627e2587145cbf96f368c76a9194e4ea75222fce9a"
+    },
+    "c3_summary_SMC.tsv": {
+      "source": "results/tables/c3_summary_SMC.tsv",
+      "sha256": "a2df72ffca965f15d5a9f179ec64fbd22a61e1dc5d40850b3eac0c6059da88f5"
+    },
+    "c4_stress_per_pair_KUL3.tsv": {
+      "source": "results/tables/c4_stress_per_pair_KUL3.tsv",
+      "sha256": "0d1f5fee8a3e3d1c65f657b4709469254c4285c6b2dd8c044bf8528f82837aa6"
+    },
+    "c4_stress_per_pair_SMC.tsv": {
+      "source": "results/tables/c4_stress_per_pair_SMC.tsv",
+      "sha256": "c7ceb9c383cfd9b87900ab04e83691a6e5f56481b2325e60bc6972c00a0c5bf4"
+    },
+    "c4_summary_KUL3.tsv": {
+      "source": "results/tables/c4_summary_KUL3.tsv",
+      "sha256": "a50eefab542b2abb006c77d2da09b96880d45343670a73ed27726aaa2abc7cc9"
+    },
+    "c4_summary_SMC.tsv": {
+      "source": "results/tables/c4_summary_SMC.tsv",
+      "sha256": "d30b01ac795df5bdb1dd6ac5a1a403bbdbddaafa1fb0de2dd944f97c14d638fd"
+    },
+    "c5_patient_coverage_KUL3.tsv": {
+      "source": "results/tables/c5_patient_coverage_KUL3.tsv",
+      "sha256": "390d0b40ad2e4a2f675c9f3e874f9c955e32df4c7a16b909456fb42347cc10dd"
+    },
+    "c5_patient_coverage_SMC.tsv": {
+      "source": "results/tables/c5_patient_coverage_SMC.tsv",
+      "sha256": "4ae646b7f27ea9f72bd2a60d8ded2ce081a6246e0d116a97efa746f84c7ec364"
+    },
+    "c5_summary_KUL3.tsv": {
+      "source": "results/tables/c5_summary_KUL3.tsv",
+      "sha256": "369fa1c4abca87712b3c2fe324e400d38430ebe093aa5b055b02a2208f2e9477"
+    },
+    "c5_summary_SMC.tsv": {
+      "source": "results/tables/c5_summary_SMC.tsv",
+      "sha256": "ed78764b997c874f28d5184c7bcacefbaba502af8a8f35dd84ec913638cea78a"
+    },
+    "c6_colonocyte_SMC.tsv": {
+      "source": "results/tables/c6_colonocyte_SMC.tsv",
+      "sha256": "54ca2e3487a91b418d4be179fbf3d0e54ba94d50bffe37318fff038006ddbf28"
+    },
+    "c6_summary_SMC.tsv": {
+      "source": "results/tables/c6_summary_SMC.tsv",
+      "sha256": "5b905bbc31608fb20b367e15eacf7759f712fa40986f1f73c4ba77e432c3801a"
+    },
+    "c7_arm_deviation_SMC.tsv": {
+      "source": "results/tables/c7_arm_deviation_SMC.tsv",
+      "sha256": "9910907475ec9e8c644ddf28eeb6975b6a717f5a863940ba92b489ea376109a9"
+    },
+    "c7_per_sample_SMC.tsv": {
+      "source": "results/tables/c7_per_sample_SMC.tsv",
+      "sha256": "c2540a4c1c07354ad75dd21e9913ec90e3c6dc39c09f59f06f14b9fb3733bbc9"
+    },
+    "c7_summary_SMC.tsv": {
+      "source": "results/tables/c7_summary_SMC.tsv",
+      "sha256": "edef6de217959a36640023a7ff6f6e5d94179f786ea116a8fefe9c88c8b3a5bc"
+    },
+    "c8_pair_identity.tsv": {
+      "source": "results/tables/c8_pair_identity.tsv",
+      "sha256": "79a1ab3035bb2b3f4ed4c129c3ce5e85999905f4437143fcae81e8695b4fc649"
+    },
+    "c8_sample_detection.tsv": {
+      "source": "results/tables/c8_sample_detection.tsv",
+      "sha256": "b9cadf11609e1c4c0bf0cb28ec868d8c298700a5af2e136c13b225857ba745fe"
+    },
+    "c8_summary.tsv": {
+      "source": "results/tables/c8_summary.tsv",
+      "sha256": "f8b40ce0dccc464fcbd49162142e55dec843e03a16eae7ebf8ed54545d233f8d"
+    },
+    "cell_counts_by_sample.tsv": {
+      "source": "results/tables/cell_counts_by_sample.tsv",
+      "sha256": "47abfe229d8379a8e5018476cd4b85d3d6710e783da15d2df085f0da74ab3e4b"
+    },
+    "controls_status_KUL3.tsv": {
+      "source": "results/tables/controls_status_KUL3.tsv",
+      "sha256": "7b346feba5c53243f752631a31178514e6be5a9f141f1253fec8b6277617bb62"
+    },
+    "controls_status_SMC.tsv": {
+      "source": "results/tables/controls_status_SMC.tsv",
+      "sha256": "304a143f150edcb13a6a99fac73a166ea102fa14cf06aa20dfd903077fbdb270"
+    },
+    "descriptive_positive_controls_SMC.tsv": {
+      "source": "results/tables/descriptive_positive_controls_SMC.tsv",
+      "sha256": "50fd486bd225fcd0d4491990677886d6031c3a29cd35f82b3c9e0a97d960fd79"
+    },
+    "deviation_A3_scorecard.tsv": {
+      "source": "results/tables/deviation_A3_scorecard.tsv",
+      "sha256": "4f708d9cf668a0116b1cda8d24185de2ec079aa29d995631d6efa20cb17329d0"
+    },
+    "gene_to_arm_summary.tsv": {
+      "source": "results/tables/gene_to_arm_summary.tsv",
+      "sha256": "69dbe43d57958785e3bb58d156ce497d2770e57898f4bc8af54da6d97c4c9e19"
+    },
+    "h5ad_build_KUL3.tsv": {
+      "source": "results/tables/h5ad_build_KUL3.tsv",
+      "sha256": "73ff25b6edf0148e114f4505cdd0efc625e86d18e13dc4ac68841a9954158e85"
+    },
+    "h5ad_build_SMC.tsv": {
+      "source": "results/tables/h5ad_build_SMC.tsv",
+      "sha256": "c685828adbc3cd1466dbf267cc64534cf480c68e3e7ddef386f83ddac05a3dc0"
+    },
+    "pseudobulk_groups_KUL3.tsv": {
+      "source": "results/tables/pseudobulk_groups_KUL3.tsv",
+      "sha256": "f72b98fb61aadec702af7e930a344da368e49ce8ef0592d28251428a1dbbf2c3"
+    },
+    "pseudobulk_groups_SMC.tsv": {
+      "source": "results/tables/pseudobulk_groups_SMC.tsv",
+      "sha256": "4dea08a3579554224ce1c344dbe96825b6c64af4a62217ecff014dbaedd137e3"
+    },
+    "qc_per_cell_type.tsv": {
+      "source": "results/tables/qc_per_cell_type.tsv",
+      "sha256": "d0d7bc90fc3bac2bea0965120b4aad5194555c9aefbd916cf35a4adba1f59480"
+    },
+    "qc_per_cohort.tsv": {
+      "source": "results/tables/qc_per_cohort.tsv",
+      "sha256": "89348532a7a38478ab362fb324883eee2613bfda040e3f97fd679acbdd3871cd"
+    },
+    "qc_per_sample.tsv": {
+      "source": "results/tables/qc_per_sample.tsv",
+      "sha256": "d4827cd8862da5bc59cdc146abb213944080254e72df24a0d71562184418933c"
+    },
+    "reproduction_scorecard.tsv": {
+      "source": "results/tables/reproduction_scorecard.tsv",
+      "sha256": "cf85dfb2c3563309491a1ae197b707db5f4fcb7c2ae607f66846efc13e01ab89"
+    },
+    "sample_sheet_checks.tsv": {
+      "source": "results/tables/sample_sheet_checks.tsv",
+      "sha256": "422e23c66eb9f637eb9bc113dd05ab5c7581ecee749fa60e39a58f8a6fbdd0ce"
+    },
+    "scorecard_KUL3.tsv": {
+      "source": "results/tables/scorecard_KUL3.tsv",
+      "sha256": "8e1de31ac8f4a48c6e3f3f84a3d5446bf913949fe673f4611a1eee6b4c7320f9"
+    },
+    "scorecard_SMC.tsv": {
+      "source": "results/tables/scorecard_SMC.tsv",
+      "sha256": "ffae3a1c5773e900024804a3f4be153c818baea619fbda0a5b89cad4f4b95271"
+    },
+    "stromal_subtype_top_markers_KUL3.tsv": {
+      "source": "results/tables/stromal_subtype_top_markers_KUL3.tsv",
+      "sha256": "367983592823ad35d345bc6ceb3f4a297faf5c7bc10d1b3f2988b219e4681291"
+    },
+    "stromal_subtype_top_markers_SMC.tsv": {
+      "source": "results/tables/stromal_subtype_top_markers_SMC.tsv",
+      "sha256": "46463a6c281dda7578dca7a170b6eb4fda015e8f06be4c29b28776acca7e4b7d"
+    }
+  },
+  "git_commit": "a74a10ee9bdbd9050110a712dd89222d1d93b330"
+}

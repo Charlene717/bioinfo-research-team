@@ -1,0 +1,25 @@
+== (1) attainable two-sided exact p ==
+5 smallest p values: [np.float64(0.0625), np.float64(0.125), np.float64(0.1875), np.float64(0.3125), np.float64(0.4375), np.float64(0.625)]
+6 smallest p values: [np.float64(0.03125), np.float64(0.0625), np.float64(0.09375), np.float64(0.15625), np.float64(0.21875), np.float64(0.3125)]
+10 smallest p values: [np.float64(0.00195), np.float64(0.00391), np.float64(0.00586), np.float64(0.00977), np.float64(0.01367), np.float64(0.01953)]
+
+== (2) power, exact two-sided signed-rank, n=10, shift=1 logit ==
+no sampling noise, SD_diff=1: power@0.05=0.785  power@0.05/11=0.288  P(p<=0.00195)=0.175
+SD_diff=1 + binomial noise, N_normal=37, N_tumour=300, p0=0.05: power@0.05=0.505  power@0.05/11=0.117  P(p<=0.00195)=0.067
+SD_diff=1 + binomial noise, N_normal=20, N_tumour=300, p0=0.05: power@0.05=0.345  power@0.05/11=0.065  P(p<=0.00195)=0.037
+no noise, SD_diff=0.5: power@0.05=0.999
+no noise, SD_diff=1.5: power@0.05=0.454
+no noise, SD_diff=2.0: power@0.05=0.281
+
+== (3) CI coverage for the centre of the paired differences (true centre = 1) ==
+n=10 normal: BCa-median coverage=0.927 (nominal .95; 0 failed) width=1.43 | exact HL coverage=0.945 (guaranteed 0.9512) width=1.39
+n=10 t3: BCa-median coverage=0.950 (nominal .95; 0 failed) width=1.69 | exact HL coverage=0.950 (guaranteed 0.9512) width=1.91
+n=5 normal: BCa-median coverage=0.932 (nominal .95; 0 failed) width=2.35 | exact HL coverage=0.932 (guaranteed 0.9375) width=2.35
+n=5 t3: BCa-median coverage=0.945 (nominal .95; 0 failed) width=3.21 | exact HL coverage=0.945 (guaranteed 0.9375) width=3.21
+n=5, H0 true: BCa-median 95% CI excludes 0 in 0.075 of runs (exact test can never reject at 0.05)
+
+== (4) empirical-logit zero artefact ==
+k=0 in both, N_normal=20, N_tumour=500: delta = -3.20 logit (true delta unknown, both zero)
+k=0 in both, N_normal=37, N_tumour=500: delta = -2.59 logit (true delta unknown, both zero)
+k=0 in both, N_normal=20, N_tumour=50: delta = -0.90 logit (true delta unknown, both zero)
+SE of empirical logit at p=0.05: N=20 -> 0.85 ; N=37 -> 0.67 ; N=300 -> 0.26

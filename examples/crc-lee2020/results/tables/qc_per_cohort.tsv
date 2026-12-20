@@ -1,0 +1,3 @@
+cohort	n_samples	n_cells	cells_per_sample_min	cells_per_sample_median	cells_per_sample_max	median_umi_per_cell_min_sample	median_umi_per_cell_median_sample	median_umi_per_cell_max_sample	median_genes_per_cell_median_sample	min_umi_any_cell	min_genes_any_cell	max_mito_pct_any_cell	median_mito_pct_median_sample	n_cells_zero_mito
+SMC	33	63689	660	1749	4070	2377	3919	22864.5	1190	1001	201	19.9951	4.2561	15
+KUL3	18	27414	75	1625	3263	2622.5	5003.5	7205.5	1359	1001	201	19.9941	5.05005	2

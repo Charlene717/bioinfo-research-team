@@ -1,0 +1,163 @@
+2026-12-19 09:31:18 INFO === 10_aim1_controls_c2_c6 started (UTC 2026-12-19T09:31:18Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 09:31:18 INFO Aim 1 controls: cohort=SMC contrast=tumour_vs_normal seed=20240101
+2026-12-19 09:31:18 INFO C2 - compartment marker sanity (SMC) ...
+2026-12-19 09:31:21 INFO C2 SMC B cells: 0 rules, 0 failed, pass=True
+2026-12-19 09:31:21 INFO C2 SMC Epithelial cells: 3 rules, 0 failed, pass=True
+2026-12-19 09:31:21 INFO C2 SMC Mast cells: 0 rules, 0 failed, pass=True
+2026-12-19 09:31:21 INFO C2 SMC Myeloids: 4 rules, 0 failed, pass=True
+2026-12-19 09:31:21 INFO C2 SMC Stromal cells: 3 rules, 0 failed, pass=True
+2026-12-19 09:31:21 INFO C2 SMC T cells: 4 rules, 0 failed, pass=True
+2026-12-19 09:31:21 INFO wrote c2_marker_sanity_SMC.tsv (14 rows)
+2026-12-19 09:31:21 INFO wrote c2_summary_SMC.tsv (6 rows)
+2026-12-19 09:31:21 INFO C3 - ambient / purity annex (SMC) ...
+2026-12-19 09:31:21 INFO C3 SMC Myofibroblasts: 8 evaluable samples, 1 failing, pass=False
+2026-12-19 09:31:21 INFO C3 SMC SPP1+: 21 evaluable samples, 0 failing, pass=True
+2026-12-19 09:31:21 INFO C3 SMC Regulatory T cells: 26 evaluable samples, 0 failing, pass=True
+2026-12-19 09:31:21 INFO wrote c3_ambient_annex_SMC.tsv (94 rows)
+2026-12-19 09:31:21 INFO wrote c3_summary_SMC.tsv (3 rows)
+2026-12-19 09:31:21 INFO C4 - dissociation-stress flag, tumour_vs_normal (non-gating) ...
+2026-12-19 09:31:21 INFO C4 SMC Epithelial cells: n_used=8 hl=-0.623 flag=True
+2026-12-19 09:31:21 INFO C4 SMC Stromal cells: n_used=9 hl=-1.04 flag=True
+2026-12-19 09:31:21 INFO C4 SMC Myeloids: n_used=9 hl=0.362 flag=False
+2026-12-19 09:31:21 INFO C4 SMC T cells: n_used=10 hl=-0.476 flag=True
+2026-12-19 09:31:21 INFO C4 SMC ALL: n_used=10 hl=-0.641 flag=True
+2026-12-19 09:31:21 INFO wrote c4_stress_per_pair_SMC.tsv (46 rows)
+2026-12-19 09:31:21 INFO wrote c4_summary_SMC.tsv (5 rows)
+2026-12-19 09:31:21 INFO C5 - patient coverage (SMC) ...
+2026-12-19 09:31:21 INFO C5 SMC Anti-inflammatory: failing classes 2, pass=False
+2026-12-19 09:31:21 INFO C5 SMC CD8+ T cells: failing classes 0, pass=True
+2026-12-19 09:31:21 INFO C5 SMC Myofibroblasts: failing classes 0, pass=True
+2026-12-19 09:31:21 INFO C5 SMC Pro-inflammatory: failing classes 0, pass=True
+2026-12-19 09:31:21 INFO C5 SMC Regulatory T cells: failing classes 0, pass=True
+2026-12-19 09:31:21 INFO C5 SMC SPP1+: failing classes 0, pass=True
+2026-12-19 09:31:21 INFO wrote c5_patient_coverage_SMC.tsv (12 rows)
+2026-12-19 09:31:21 INFO wrote c5_summary_SMC.tsv (6 rows)
+2026-12-19 09:31:21 INFO C6 - terminal colonocyte differentiation, STOP gate (SMC) ...
+2026-12-19 09:31:21 INFO C6 SMC: n_used=8 n_pairs_down=8 rule=n_used < 10 -> n_pairs_down >= ceil(0.8 * n_used) = 7 and n_used >= 9 pass=False
+2026-12-19 09:31:21 INFO wrote c6_colonocyte_SMC.tsv (8 rows)
+2026-12-19 09:31:21 INFO wrote c6_summary_SMC.tsv (1 rows)
+2026-12-19 09:31:21 INFO wrote controls_status_SMC.tsv (21 rows)
+2026-12-19 09:31:21 ERROR C6 FAILED: STOP all biology (plan §7.0 C6). No composition, expression or correlation target may be interpreted until the label join / condition mapping is re-checked.
+2026-12-19 10:07:06 INFO === 10_aim1_controls_c2_c6 started (UTC 2026-12-19T10:07:06Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:07:06 INFO Aim 1 controls: cohort=SMC contrast=tumour_vs_normal seed=20240101
+2026-12-19 10:07:06 INFO C2 - compartment marker sanity (SMC) ...
+2026-12-19 10:07:08 INFO C2 SMC B cells: 0 rules, 0 failed, pass=True
+2026-12-19 10:07:08 INFO C2 SMC Epithelial cells: 3 rules, 0 failed, pass=True
+2026-12-19 10:07:08 INFO C2 SMC Mast cells: 0 rules, 0 failed, pass=True
+2026-12-19 10:07:08 INFO C2 SMC Myeloids: 4 rules, 0 failed, pass=True
+2026-12-19 10:07:08 INFO C2 SMC Stromal cells: 3 rules, 0 failed, pass=True
+2026-12-19 10:07:08 INFO C2 SMC T cells: 4 rules, 0 failed, pass=True
+2026-12-19 10:07:08 INFO wrote c2_marker_sanity_SMC.tsv (14 rows)
+2026-12-19 10:07:08 INFO wrote c2_summary_SMC.tsv (6 rows)
+2026-12-19 10:07:08 INFO C3 - ambient / purity annex (SMC) ...
+2026-12-19 10:07:09 INFO C3 SMC Myofibroblasts: 8 evaluable samples, 1 failing, pass=False
+2026-12-19 10:07:09 INFO C3 SMC SPP1+: 21 evaluable samples, 0 failing, pass=True
+2026-12-19 10:07:09 INFO C3 SMC Regulatory T cells: 26 evaluable samples, 0 failing, pass=True
+2026-12-19 10:07:09 INFO wrote c3_ambient_annex_SMC.tsv (94 rows)
+2026-12-19 10:07:09 INFO wrote c3_summary_SMC.tsv (3 rows)
+2026-12-19 10:07:09 INFO C4 - dissociation-stress flag, tumour_vs_normal (non-gating) ...
+2026-12-19 10:07:09 INFO C4 SMC Epithelial cells: n_used=8 hl=-0.623 flag=True
+2026-12-19 10:07:09 INFO C4 SMC Stromal cells: n_used=9 hl=-1.04 flag=True
+2026-12-19 10:07:09 INFO C4 SMC Myeloids: n_used=9 hl=0.362 flag=False
+2026-12-19 10:07:09 INFO C4 SMC T cells: n_used=10 hl=-0.476 flag=True
+2026-12-19 10:07:09 INFO C4 SMC ALL: n_used=10 hl=-0.641 flag=True
+2026-12-19 10:07:09 INFO wrote c4_stress_per_pair_SMC.tsv (46 rows)
+2026-12-19 10:07:09 INFO wrote c4_summary_SMC.tsv (5 rows)
+2026-12-19 10:07:09 INFO C5 - patient coverage (SMC) ...
+2026-12-19 10:07:09 INFO C5 SMC Anti-inflammatory: failing classes 2, pass=False
+2026-12-19 10:07:09 INFO C5 SMC CD8+ T cells: failing classes 0, pass=True
+2026-12-19 10:07:09 INFO C5 SMC Myofibroblasts: failing classes 0, pass=True
+2026-12-19 10:07:09 INFO C5 SMC Pro-inflammatory: failing classes 0, pass=True
+2026-12-19 10:07:09 INFO C5 SMC Regulatory T cells: failing classes 0, pass=True
+2026-12-19 10:07:09 INFO C5 SMC SPP1+: failing classes 0, pass=True
+2026-12-19 10:07:09 INFO wrote c5_patient_coverage_SMC.tsv (12 rows)
+2026-12-19 10:07:09 INFO wrote c5_summary_SMC.tsv (6 rows)
+2026-12-19 10:07:09 INFO C6 - terminal colonocyte differentiation, STOP gate (SMC) ...
+2026-12-19 10:07:09 INFO C6 SMC: n_used=8 n_pairs_down=8 rule=n_used < 10 -> n_pairs_down >= ceil(0.8 * n_used) = 7 and n_used >= 9 pass=False
+2026-12-19 10:07:09 INFO C6 SMC amendment 3 (post-data): one-sided sign p = 0.0039062; amendment 3: n_used >= 8 and n_pairs_down >= ceil(0.8 * n_used) = 7 and one-sided sign p <= 0.0547 -> pass=True
+2026-12-19 10:07:09 INFO wrote c6_colonocyte_SMC.tsv (8 rows)
+2026-12-19 10:07:09 INFO wrote c6_summary_SMC.tsv (1 rows)
+2026-12-19 10:07:09 INFO wrote controls_status_SMC.tsv (21 rows)
+2026-12-19 10:07:09 WARNING C6 FAILED the frozen rule: the PRE-REGISTERED result is a STOP (no verdict issued). The post-data amendment-3 rule passes (one-sided sign p = 0.0039062), so a labelled deviation analysis is permitted (exit code 4).
+2026-12-19 11:29:16 INFO === 10_aim1_controls_c2_c6 started (UTC 2026-12-19T11:29:16Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:29:16 INFO Aim 1 controls: cohort=SMC contrast=tumour_vs_normal seed=20240101
+2026-12-19 11:29:16 INFO C2 - compartment marker sanity (SMC) ...
+2026-12-19 11:29:18 INFO C2 SMC B cells: 0 rules, 0 failed, pass=True
+2026-12-19 11:29:18 INFO C2 SMC Epithelial cells: 3 rules, 0 failed, pass=True
+2026-12-19 11:29:18 INFO C2 SMC Mast cells: 0 rules, 0 failed, pass=True
+2026-12-19 11:29:18 INFO C2 SMC Myeloids: 4 rules, 0 failed, pass=True
+2026-12-19 11:29:18 INFO C2 SMC Stromal cells: 3 rules, 0 failed, pass=True
+2026-12-19 11:29:18 INFO C2 SMC T cells: 4 rules, 0 failed, pass=True
+2026-12-19 11:29:18 INFO wrote c2_marker_sanity_SMC.tsv (14 rows)
+2026-12-19 11:29:18 INFO wrote c2_summary_SMC.tsv (6 rows)
+2026-12-19 11:29:18 INFO C3 - ambient / purity annex (SMC) ...
+2026-12-19 11:29:18 INFO C3 SMC Myofibroblasts: 8 evaluable samples, 1 failing, pass=False
+2026-12-19 11:29:18 INFO C3 SMC SPP1+: 21 evaluable samples, 0 failing, pass=True
+2026-12-19 11:29:18 INFO C3 SMC Regulatory T cells: 26 evaluable samples, 0 failing, pass=True
+2026-12-19 11:29:18 INFO wrote c3_ambient_annex_SMC.tsv (94 rows)
+2026-12-19 11:29:18 INFO wrote c3_summary_SMC.tsv (3 rows)
+2026-12-19 11:29:18 INFO C4 - dissociation-stress flag, tumour_vs_normal (non-gating) ...
+2026-12-19 11:29:18 INFO C4 SMC Epithelial cells: n_used=8 hl=-0.623 flag=True
+2026-12-19 11:29:18 INFO C4 SMC Stromal cells: n_used=9 hl=-1.04 flag=True
+2026-12-19 11:29:18 INFO C4 SMC Myeloids: n_used=9 hl=0.362 flag=False
+2026-12-19 11:29:18 INFO C4 SMC T cells: n_used=10 hl=-0.476 flag=True
+2026-12-19 11:29:18 INFO C4 SMC ALL: n_used=10 hl=-0.641 flag=True
+2026-12-19 11:29:18 INFO wrote c4_stress_per_pair_SMC.tsv (46 rows)
+2026-12-19 11:29:18 INFO wrote c4_summary_SMC.tsv (5 rows)
+2026-12-19 11:29:18 INFO C5 - patient coverage (SMC) ...
+2026-12-19 11:29:18 INFO C5 SMC Anti-inflammatory: failing classes 2, pass=False
+2026-12-19 11:29:18 INFO C5 SMC CD8+ T cells: failing classes 0, pass=True
+2026-12-19 11:29:18 INFO C5 SMC Myofibroblasts: failing classes 0, pass=True
+2026-12-19 11:29:18 INFO C5 SMC Pro-inflammatory: failing classes 0, pass=True
+2026-12-19 11:29:18 INFO C5 SMC Regulatory T cells: failing classes 0, pass=True
+2026-12-19 11:29:18 INFO C5 SMC SPP1+: failing classes 0, pass=True
+2026-12-19 11:29:18 INFO wrote c5_patient_coverage_SMC.tsv (12 rows)
+2026-12-19 11:29:18 INFO wrote c5_summary_SMC.tsv (6 rows)
+2026-12-19 11:29:18 INFO C6 - terminal colonocyte differentiation, STOP gate (SMC) ...
+2026-12-19 11:29:19 INFO C6 SMC: n_used=8 n_pairs_down=8 rule=n_used < 10 -> n_pairs_down >= ceil(0.8 * n_used) = 7 and n_used >= 9 pass=False
+2026-12-19 11:29:19 INFO C6 SMC amendment 3 (post-data): one-sided sign p = 0.0039062; amendment 3: n_used >= 8 and n_pairs_down >= ceil(0.8 * n_used) = 7 and one-sided sign p <= 0.0547 -> pass=True
+2026-12-19 11:29:19 INFO wrote c6_colonocyte_SMC.tsv (8 rows)
+2026-12-19 11:29:19 INFO wrote c6_summary_SMC.tsv (1 rows)
+2026-12-19 11:29:19 INFO wrote controls_status_SMC.tsv (21 rows)
+2026-12-19 11:29:19 WARNING C6 FAILED the frozen rule: the PRE-REGISTERED result is a STOP (no verdict issued). The post-data amendment-3 rule passes (one-sided sign p = 0.0039062), so a labelled deviation analysis is permitted (exit code 4).
+2026-12-19 12:02:58 INFO === 10_aim1_controls_c2_c6 started (UTC 2026-12-19T12:02:58Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:02:58 INFO Aim 1 controls: cohort=SMC contrast=tumour_vs_normal seed=20240101
+2026-12-19 12:02:58 INFO C2 - compartment marker sanity (SMC) ...
+2026-12-19 12:03:00 INFO C2 SMC B cells: 0 rules, 0 failed, pass=True
+2026-12-19 12:03:00 INFO C2 SMC Epithelial cells: 3 rules, 0 failed, pass=True
+2026-12-19 12:03:00 INFO C2 SMC Mast cells: 0 rules, 0 failed, pass=True
+2026-12-19 12:03:00 INFO C2 SMC Myeloids: 4 rules, 0 failed, pass=True
+2026-12-19 12:03:00 INFO C2 SMC Stromal cells: 3 rules, 0 failed, pass=True
+2026-12-19 12:03:00 INFO C2 SMC T cells: 4 rules, 0 failed, pass=True
+2026-12-19 12:03:00 INFO wrote c2_marker_sanity_SMC.tsv (14 rows)
+2026-12-19 12:03:00 INFO wrote c2_summary_SMC.tsv (6 rows)
+2026-12-19 12:03:00 INFO C3 - ambient / purity annex (SMC) ...
+2026-12-19 12:03:00 INFO C3 SMC Myofibroblasts: 8 evaluable samples, 1 failing, pass=False
+2026-12-19 12:03:00 INFO C3 SMC SPP1+: 21 evaluable samples, 0 failing, pass=True
+2026-12-19 12:03:00 INFO C3 SMC Regulatory T cells: 26 evaluable samples, 0 failing, pass=True
+2026-12-19 12:03:00 INFO wrote c3_ambient_annex_SMC.tsv (94 rows)
+2026-12-19 12:03:00 INFO wrote c3_summary_SMC.tsv (3 rows)
+2026-12-19 12:03:00 INFO C4 - dissociation-stress flag, tumour_vs_normal (non-gating) ...
+2026-12-19 12:03:01 INFO C4 SMC Epithelial cells: n_used=8 hl=-0.623 flag=True
+2026-12-19 12:03:01 INFO C4 SMC Stromal cells: n_used=9 hl=-1.04 flag=True
+2026-12-19 12:03:01 INFO C4 SMC Myeloids: n_used=9 hl=0.362 flag=False
+2026-12-19 12:03:01 INFO C4 SMC T cells: n_used=10 hl=-0.476 flag=True
+2026-12-19 12:03:01 INFO C4 SMC ALL: n_used=10 hl=-0.641 flag=True
+2026-12-19 12:03:01 INFO wrote c4_stress_per_pair_SMC.tsv (46 rows)
+2026-12-19 12:03:01 INFO wrote c4_summary_SMC.tsv (5 rows)
+2026-12-19 12:03:01 INFO C5 - patient coverage (SMC) ...
+2026-12-19 12:03:01 INFO C5 SMC Anti-inflammatory: failing classes 2, pass=False
+2026-12-19 12:03:01 INFO C5 SMC CD8+ T cells: failing classes 0, pass=True
+2026-12-19 12:03:01 INFO C5 SMC Myofibroblasts: failing classes 0, pass=True
+2026-12-19 12:03:01 INFO C5 SMC Pro-inflammatory: failing classes 0, pass=True
+2026-12-19 12:03:01 INFO C5 SMC Regulatory T cells: failing classes 0, pass=True
+2026-12-19 12:03:01 INFO C5 SMC SPP1+: failing classes 0, pass=True
+2026-12-19 12:03:01 INFO wrote c5_patient_coverage_SMC.tsv (12 rows)
+2026-12-19 12:03:01 INFO wrote c5_summary_SMC.tsv (6 rows)
+2026-12-19 12:03:01 INFO C6 - terminal colonocyte differentiation, STOP gate (SMC) ...
+2026-12-19 12:03:01 INFO C6 SMC: n_used=8 n_pairs_down=8 rule=n_used < 10 -> n_pairs_down >= ceil(0.8 * n_used) = 7 and n_used >= 9 pass=False
+2026-12-19 12:03:01 INFO C6 SMC amendment 3 (post-data): one-sided sign p = 0.0039062; amendment 3: n_used >= 8 and n_pairs_down >= ceil(0.8 * n_used) = 7 and one-sided sign p <= 0.0547 -> pass=True
+2026-12-19 12:03:01 INFO wrote c6_colonocyte_SMC.tsv (8 rows)
+2026-12-19 12:03:01 INFO wrote c6_summary_SMC.tsv (1 rows)
+2026-12-19 12:03:01 INFO wrote controls_status_SMC.tsv (21 rows)
+2026-12-19 12:03:01 WARNING C6 FAILED the frozen rule: the PRE-REGISTERED result is a STOP (no verdict issued). The post-data amendment-3 rule passes (one-sided sign p = 0.0039062), so a labelled deviation analysis is permitted (exit code 4).

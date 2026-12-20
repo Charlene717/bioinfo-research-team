@@ -1,0 +1,14 @@
+2026-12-19 10:30:18 INFO === 39_aim3_summary started (UTC 2026-12-19T10:30:18Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:30:18 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 10:30:18 INFO wrote results/summary/aim-3.md (133 lines)
+2026-12-19 10:30:18 INFO 39_aim3_summary finished (deviation_A3 mode); 4 ledger rows
+2026-12-19 11:38:39 INFO === 39_aim3_summary started (UTC 2026-12-19T11:38:39Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:38:39 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:38:39 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (9 rows)
+2026-12-19 11:38:39 INFO wrote results/summary/aim-3.md (212 lines)
+2026-12-19 11:38:39 INFO 39_aim3_summary finished (deviation_A3 mode); 9 ledger rows
+2026-12-19 12:10:57 INFO === 39_aim3_summary started (UTC 2026-12-19T12:10:57Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:10:57 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:10:57 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (9 rows)
+2026-12-19 12:10:58 INFO wrote results/summary/aim-3.md (218 lines)
+2026-12-19 12:10:58 INFO 39_aim3_summary finished (deviation_A3 mode); 9 ledger rows

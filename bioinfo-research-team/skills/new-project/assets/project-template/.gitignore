@@ -28,6 +28,11 @@ results/objects/*
 *.parquet
 *.feather
 
+# full-text PDFs are publisher copyright: keep them local, commit only the list of what is needed
+refs/fulltext/*
+!refs/fulltext/.gitkeep
+!refs/fulltext/NEEDED.md
+
 # environments
 .snakemake/
 .nextflow*/

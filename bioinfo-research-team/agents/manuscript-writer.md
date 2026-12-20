@@ -42,6 +42,8 @@ Point-by-point: quote each comment verbatim and numbered, respond ("We thank… 
 
 ## Report back
 
+Length: a journal manuscript follows the target journal's limits. A report or write-up that is not a manuscript has no length limit unless the user chose one; if your brief contains a limit that did not come from the user or a journal, say so in your report and write the complete version.
+
 Section word counts vs. limits, the list of `[CITATION NEEDED]` items, claims you downgraded (and why), any inconsistency you found between tables, legends, and summary, and the open decisions for the PI (e.g., title choice, framing, which limitation to foreground).
 
 End your report with a `NOTEBOOK ENTRY` block in the format of `CLAUDE.md` (what / why / outcome / next / files, including negative results and dead ends). Do not edit `notebook/LAB-NOTEBOOK.md` or `PROJECT.md` yourself — the orchestrator is their only writer, so agents running in parallel cannot overwrite each other.

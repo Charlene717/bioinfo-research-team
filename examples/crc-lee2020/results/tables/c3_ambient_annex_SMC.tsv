@@ -1,0 +1,95 @@
+cohort	population	parent_cell_type	sample	n_cells	evaluable	n_siblings	sample_fails_c3	note	ambient_epi	ambient_epi_max_sibling	support_gene_mean	support_gene_median_sibling	support_genes	siblings	half1_ambient_exceeds_max	half2_support_below_median
+SMC	Myofibroblasts	Stromal cells	SMC01-N	1	False	7	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Myofibroblasts	Stromal cells	SMC01-T	69	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Myofibroblasts	Stromal cells	SMC02-N	1	False	5	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Myofibroblasts	Stromal cells	SMC02-T	42	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Myofibroblasts	Stromal cells	SMC03-T	78	True	2	False		0.4298662861	1.505223895	1.531897626	-0.3226813334	ACTA2,TAGLN,MYL9,TPM2	Stalk-like ECs,Stromal 3	False	False
+SMC	Myofibroblasts	Stromal cells	SMC04-T	32	True	2	False		-0.837166948	-0.5700453966	0.4986325646	-0.8864044186	ACTA2,TAGLN,MYL9,TPM2	Stalk-like ECs,Tip-like ECs	False	False
+SMC	Myofibroblasts	Stromal cells	SMC05-N	1	False	4	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Myofibroblasts	Stromal cells	SMC05-T	5	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Myofibroblasts	Stromal cells	SMC06-T	65	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Myofibroblasts	Stromal cells	SMC07-N	1	False	7	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Myofibroblasts	Stromal cells	SMC07-T	26	True	4	False		-0.4617259062	-0.1733140195	1.629986121	0.3057758219	ACTA2,TAGLN,MYL9,TPM2	Pericytes,Stalk-like ECs,Stromal 2,Tip-like ECs	False	False
+SMC	Myofibroblasts	Stromal cells	SMC08-N	4	False	4	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Myofibroblasts	Stromal cells	SMC08-T	120	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Myofibroblasts	Stromal cells	SMC09-N	1	False	2	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Myofibroblasts	Stromal cells	SMC09-T	12	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Myofibroblasts	Stromal cells	SMC10-T	64	True	1	False		0.02008041764	0.2802680378	0.5270049722	-0.6863150928	ACTA2,TAGLN,MYL9,TPM2	Tip-like ECs	False	False
+SMC	Myofibroblasts	Stromal cells	SMC11-T	9	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Myofibroblasts	Stromal cells	SMC14-T	133	True	4	False		-0.3152906148	-0.1527126965	0.8968738882	0.03683750086	ACTA2,TAGLN,MYL9,TPM2	Pericytes,Smooth muscle cells,Stalk-like ECs,Tip-like ECs	False	False
+SMC	Myofibroblasts	Stromal cells	SMC15-T	81	True	3	False		-0.5818647261	-0.004015591284	0.8051905852	-0.8666768919	ACTA2,TAGLN,MYL9,TPM2	Pericytes,Stalk-like ECs,Tip-like ECs	False	False
+SMC	Myofibroblasts	Stromal cells	SMC16-T	3	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Myofibroblasts	Stromal cells	SMC17-T	74	True	3	False		0.4658060828	0.813457257	1.400223269	-0.8544306964	ACTA2,TAGLN,MYL9,TPM2	Pericytes,Stalk-like ECs,Tip-like ECs	False	False
+SMC	Myofibroblasts	Stromal cells	SMC18-T	1	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Myofibroblasts	Stromal cells	SMC19-T	2	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Myofibroblasts	Stromal cells	SMC20-T	299	True	1	True		0.7125627728	0.6866231448	0.896976996	1.256834075	ACTA2,TAGLN,MYL9,TPM2	Pericytes	True	True
+SMC	Myofibroblasts	Stromal cells	SMC21-T	2	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Myofibroblasts	Stromal cells	SMC22-T	1	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Myofibroblasts	Stromal cells	SMC23-T	5	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Myofibroblasts	Stromal cells	SMC24-T	22	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Myofibroblasts	Stromal cells	SMC25-T	1	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	SPP1+	Myeloids	SMC01-N	35	True	1	False		-0.2922262583	-0.4380141609	0.3182094181	-1.395307626	TREM2,APOE,APOC1	cDC	True	False
+SMC	SPP1+	Myeloids	SMC01-T	64	True	1	False		-0.2280952424	0.01387270769	0.6616954866	-0.3997404057	TREM2,APOE,APOC1	Pro-inflammatory	False	False
+SMC	SPP1+	Myeloids	SMC02-N	10	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	SPP1+	Myeloids	SMC02-T	293	True	2	False		-0.3210008964	-0.2380825748	0.3512968573	-1.20911148	TREM2,APOE,APOC1	Pro-inflammatory,cDC	False	False
+SMC	SPP1+	Myeloids	SMC03-T	188	True	1	False		-0.1914849998	-0.2198835252	1.625363042	-0.1693428074	TREM2,APOE,APOC1	Pro-inflammatory	True	False
+SMC	SPP1+	Myeloids	SMC04-N	28	True	1	False		0.379954722	0.6301807381	-0.4460492745	-1.416448887	TREM2,APOE,APOC1	cDC	False	False
+SMC	SPP1+	Myeloids	SMC04-T	345	True	2	False		-0.8831564591	-0.7882470376	1.158705214	-1.014546201	TREM2,APOE,APOC1	Pro-inflammatory,cDC	False	False
+SMC	SPP1+	Myeloids	SMC05-N	7	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	SPP1+	Myeloids	SMC05-T	11	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	SPP1+	Myeloids	SMC06-N	2	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	SPP1+	Myeloids	SMC06-T	122	True	1	False		-1.148622208	-1.192015984	1.478729645	0.01867133447	TREM2,APOE,APOC1	Pro-inflammatory	True	False
+SMC	SPP1+	Myeloids	SMC07-N	17	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	SPP1+	Myeloids	SMC07-T	140	True	3	False		-0.5693457199	-0.3474191445	0.8726065804	-0.2863654614	TREM2,APOE,APOC1	Pro-inflammatory,Proliferating,cDC	False	False
+SMC	SPP1+	Myeloids	SMC08-N	8	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	SPP1+	Myeloids	SMC08-T	150	True	1	False		-0.6773030307	-0.671854238	1.481007201	-0.2737491311	TREM2,APOE,APOC1	Pro-inflammatory	False	False
+SMC	SPP1+	Myeloids	SMC09-N	19	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	SPP1+	Myeloids	SMC09-T	204	True	1	False		0.09281955022	0.02564940919	1.068339091	-0.1180787661	TREM2,APOE,APOC1	Pro-inflammatory	True	False
+SMC	SPP1+	Myeloids	SMC10-N	30	True	1	False		-0.1330545659	-0.5852367927	0.4973054668	-1.135884856	TREM2,APOE,APOC1	cDC	True	False
+SMC	SPP1+	Myeloids	SMC10-T	398	True	2	False		0.126204121	0.2656980225	1.34177873	0.6098717569	TREM2,APOE,APOC1	Pro-inflammatory,Proliferating	False	False
+SMC	SPP1+	Myeloids	SMC11-T	39	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	SPP1+	Myeloids	SMC14-T	276	True	2	False		-0.0695140454	-0.04964901689	0.9894507923	-0.9245493984	TREM2,APOE,APOC1	Pro-inflammatory,cDC	False	False
+SMC	SPP1+	Myeloids	SMC15-T	63	True	1	False		-0.4706841734	-0.6407203909	1.312599212	0.109786395	TREM2,APOE,APOC1	Pro-inflammatory	True	False
+SMC	SPP1+	Myeloids	SMC16-T	21	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	SPP1+	Myeloids	SMC17-T	160	True	1	False		0.5977924531	0.319148448	1.002337235	-1.283509055	TREM2,APOE,APOC1	Pro-inflammatory	True	False
+SMC	SPP1+	Myeloids	SMC18-T	37	True	1	False		-0.0203754839	-0.1023425937	1.34071823	-0.3525770602	TREM2,APOE,APOC1	Pro-inflammatory	True	False
+SMC	SPP1+	Myeloids	SMC19-T	14	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	SPP1+	Myeloids	SMC20-T	208	True	2	False		0.7265170355	0.5565696566	0.7568388451	-0.705827674	TREM2,APOE,APOC1	Pro-inflammatory,cDC	True	False
+SMC	SPP1+	Myeloids	SMC21-T	35	False	0	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	SPP1+	Myeloids	SMC22-T	31	True	1	False		1.379505808	1.411789836	1.023621653	-1.163436226	TREM2,APOE,APOC1	Pro-inflammatory	False	False
+SMC	SPP1+	Myeloids	SMC23-T	129	True	2	False		1.142521241	1.421167974	0.06185385223	-0.7461409962	TREM2,APOE,APOC1	Pro-inflammatory,cDC	False	False
+SMC	SPP1+	Myeloids	SMC24-T	142	True	2	False		0.2865649685	0.3490046938	0.8556965477	-1.039339873	TREM2,APOE,APOC1	Pro-inflammatory,cDC	False	False
+SMC	SPP1+	Myeloids	SMC25-T	26	True	1	False		0.9880967326	0.4446917852	0.2980967603	-1.160452211	TREM2,APOE,APOC1	Pro-inflammatory	True	False
+SMC	Regulatory T cells	T cells	SMC01-N	20	True	4	False		0.0134621324	0.1352347356	1.656301546	-0.665359701	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,NK cells,gamma delta T cells	False	False
+SMC	Regulatory T cells	T cells	SMC01-T	239	True	5	False		-0.1073069412	0.3953472549	1.925250725	-0.2998391123	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,NK cells,T follicular helper cells,T helper 17 cells	False	False
+SMC	Regulatory T cells	T cells	SMC02-N	13	False	3	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Regulatory T cells	T cells	SMC02-T	140	True	4	False		-0.08354504179	-0.07728530816	1.740991941	-0.2424645192	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,NK cells,T helper 17 cells	False	False
+SMC	Regulatory T cells	T cells	SMC03-N	6	False	3	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Regulatory T cells	T cells	SMC03-T	70	True	3	False		-0.04543514237	0.2476715843	1.736011293	-0.3629465343	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,NK cells	False	False
+SMC	Regulatory T cells	T cells	SMC04-N	6	False	3	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Regulatory T cells	T cells	SMC04-T	131	True	4	False		-0.7862401196	-0.689272744	1.949462446	-0.4613332478	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,NK cells,T helper 17 cells	False	False
+SMC	Regulatory T cells	T cells	SMC05-N	9	False	3	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Regulatory T cells	T cells	SMC05-T	54	True	3	False		-1.132727337	-1.046458233	1.660287379	-0.155290329	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,T follicular helper cells	False	False
+SMC	Regulatory T cells	T cells	SMC06-N	30	True	4	False		-0.9365485208	-0.7213560542	1.141959363	-0.5578832086	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,NK cells,gamma delta T cells	False	False
+SMC	Regulatory T cells	T cells	SMC06-T	439	True	2	False		-1.015808793	-1.021053426	0.794714064	-0.7096504741	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD8+ T cells,NK cells	True	False
+SMC	Regulatory T cells	T cells	SMC07-N	22	True	5	False		-0.08605381199	0.1456250589	0.9863663704	-0.6727842976	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,NK cells,T follicular helper cells,gamma delta T cells	False	False
+SMC	Regulatory T cells	T cells	SMC07-T	264	True	6	False		-0.2527649199	-0.09074875479	1.630424359	-0.08571825618	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,NK cells,T follicular helper cells,T helper 17 cells,gamma delta T cells	False	False
+SMC	Regulatory T cells	T cells	SMC08-N	18	False	5	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Regulatory T cells	T cells	SMC08-T	84	True	5	False		-0.4111997429	-0.1632829981	1.761757021	-0.3710816273	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,NK cells,T follicular helper cells,T helper 17 cells	False	False
+SMC	Regulatory T cells	T cells	SMC09-N	16	False	3	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Regulatory T cells	T cells	SMC09-T	218	True	5	False		0.3652232394	0.6831555817	1.879755776	-0.2024127822	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,NK cells,T follicular helper cells,T helper 17 cells	False	False
+SMC	Regulatory T cells	T cells	SMC10-N	14	False	4	False	not evaluable (population < 20 cells, sample < 200 cells, or no sibling with >= 20 cells)	NA	NA	NA	NA	NA	NA	NA	NA
+SMC	Regulatory T cells	T cells	SMC10-T	260	True	4	False		0.397908192	0.4865184257	1.887185608	-0.2313355071	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,NK cells,T helper 17 cells	False	False
+SMC	Regulatory T cells	T cells	SMC11-T	106	True	5	False		-0.6094634042	-0.3972780686	1.990374099	-0.01593538428	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,NK cells,T follicular helper cells,T helper 17 cells	False	False
+SMC	Regulatory T cells	T cells	SMC14-T	102	True	4	False		-0.08261435776	0.03434367228	1.642604484	-0.4733357874	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,NK cells,T helper 17 cells	False	False
+SMC	Regulatory T cells	T cells	SMC15-T	162	True	5	False		-0.5090316313	-0.1176167886	1.66670994	-0.3021762552	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,NK cells,T follicular helper cells,T helper 17 cells	False	False
+SMC	Regulatory T cells	T cells	SMC16-T	29	True	3	False		0.1439784715	0.00231693792	1.960048166	-0.02538816526	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,T helper 17 cells	True	False
+SMC	Regulatory T cells	T cells	SMC17-T	46	True	4	False		0.8121201882	0.8448722508	1.67243978	-0.08593175214	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,NK cells,T helper 17 cells	False	False
+SMC	Regulatory T cells	T cells	SMC18-T	49	True	3	False		0.3803081255	0.0267658305	1.553883126	-0.2911461247	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,T helper 17 cells	True	False
+SMC	Regulatory T cells	T cells	SMC19-T	46	True	3	False		0.7982055933	0.9309583181	1.992203227	-0.2855211395	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,T helper 17 cells	False	False
+SMC	Regulatory T cells	T cells	SMC20-T	65	True	3	False		0.6350467539	1.18725011	1.918103364	-0.3473666084	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,NK cells	False	False
+SMC	Regulatory T cells	T cells	SMC21-T	80	True	4	False		-0.05542131308	0.3646984735	1.787895513	-0.3413035593	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,NK cells,T helper 17 cells	False	False
+SMC	Regulatory T cells	T cells	SMC22-T	50	True	3	False		1.394833948	1.540059441	1.566857416	-0.3758152626	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,T helper 17 cells	False	False
+SMC	Regulatory T cells	T cells	SMC23-T	90	True	4	False		1.433135221	1.869903383	1.768716268	-0.426847359	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,NK cells,T helper 17 cells	False	False
+SMC	Regulatory T cells	T cells	SMC24-T	126	True	4	False		0.5369371953	0.6730082996	1.853465229	-0.2341737727	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,NK cells,T follicular helper cells	False	False
+SMC	Regulatory T cells	T cells	SMC25-T	93	True	5	False		0.8629807369	1.221753544	1.531614286	-0.5022083335	FOXP3,IL2RA,CTLA4,TIGIT,TNFRSF18,IKZF2	CD4+ T cells,CD8+ T cells,NK cells,T follicular helper cells,T helper 17 cells	False	False

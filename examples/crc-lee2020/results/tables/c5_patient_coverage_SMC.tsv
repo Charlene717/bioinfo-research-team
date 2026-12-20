@@ -1,0 +1,13 @@
+cohort	population	class	n_patients_with_population	rule	passes
+SMC	Myofibroblasts	Normal	6	n_patients_with_population >= 2	True
+SMC	Myofibroblasts	Tumor	23	n_patients_with_population >= 2	True
+SMC	SPP1+	Normal	9	n_patients_with_population >= 2	True
+SMC	SPP1+	Tumor	23	n_patients_with_population >= 2	True
+SMC	Regulatory T cells	Normal	10	n_patients_with_population >= 2	True
+SMC	Regulatory T cells	Tumor	23	n_patients_with_population >= 2	True
+SMC	Anti-inflammatory	Normal	0	n_patients_with_population >= 2	False
+SMC	Anti-inflammatory	Tumor	0	n_patients_with_population >= 2	False
+SMC	Pro-inflammatory	Normal	10	n_patients_with_population >= 2	True
+SMC	Pro-inflammatory	Tumor	23	n_patients_with_population >= 2	True
+SMC	CD8+ T cells	Normal	10	n_patients_with_population >= 2	True
+SMC	CD8+ T cells	Tumor	23	n_patients_with_population >= 2	True

@@ -1,0 +1,2 @@
+n_pairs	n_discordant_pairs	n_unverifiable_pairs	call_rule	n_discordant_pairs_among_eligible	rule	c8_pass	superseded_1umi_n_discordant
+22	0	0	F iff X >= 0.3 and X >= 10*Y; M iff Y >= 0.03 and Y >= 10*X; else NC	0	n_discordant_pairs == 0	True	7

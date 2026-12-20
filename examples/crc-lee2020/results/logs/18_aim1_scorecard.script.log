@@ -1,0 +1,100 @@
+2026-12-19 10:10:58 INFO === 18_aim1_scorecard started (UTC 2026-12-19T10:10:58Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:10:59 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 10:10:59 INFO trap gate: trap_status.tsv -> required traps PASSED (proportions, de, de_from_cells, count_model), exit 0, code hash 9ff119b0735f
+2026-12-19 10:10:59 INFO confirmatory family (m = 8): R1: p=0.003906 q=0.00625, R3: p=1.451e-34 q=1.161e-33, R4: p=0.3828 q=0.3828, R5b: p=4.152e-32 q=1.661e-31, R7: p=0.001953 q=0.003906, R9: p=2.961e-24 q=7.895e-24, R10: p=0.0123 q=0.0164, R11: p=0.1811 q=0.207
+2026-12-19 10:10:59 WARNING deviation analysis: the SMC rows are also written to results/tables/deviation_A3_scorecard.tsv; the PRE-REGISTERED result is 'not issued (C6 STOP)'
+2026-12-19 10:10:59 INFO wrote scorecard_SMC.tsv and reproduction_scorecard.tsv (12 rows)
+2026-12-19 10:10:59 INFO   R1   confirmatory         reproduced                             7.4.1-4-A3
+2026-12-19 10:10:59 INFO   R4   confirmatory         inconclusive (underpowered by design)  7.4.1-2-A3
+2026-12-19 10:10:59 INFO   R7   confirmatory         reproduced                             7.4.1-4-A3
+2026-12-19 10:10:59 INFO   R3   confirmatory         reproduced                             7.4.2-4-A3
+2026-12-19 10:10:59 INFO   R5b  confirmatory         reproduced                             7.4.2-4-A3
+2026-12-19 10:10:59 INFO   R9   confirmatory         reproduced                             7.4.2-4-A3
+2026-12-19 10:10:59 INFO   R10  confirmatory         inconclusive (underpowered by design)  7.4.3-2-A3
+2026-12-19 10:10:59 INFO   R11  confirmatory         inconclusive (underpowered by design)  7.4.3-2-A3
+2026-12-19 10:10:59 INFO   R2   annotation_sanity    label-unclear                          7.4.4-4-A3
+2026-12-19 10:10:59 INFO   R5a  annotation_sanity    label-unclear                          7.4.4-4-A3
+2026-12-19 10:10:59 INFO   R8   annotation_sanity    label-consistent                       7.4.4-2-A3
+2026-12-19 10:10:59 INFO   R6   exploratory          not testable                           7.4.1-1-A3
+2026-12-19 10:10:59 WARNING PRE-REGISTERED count of reproduced confirmatory targets: not issued (C6 STOP). Deviation analysis (A3) count, reportable only beside it and never as a pre-registered reproduction: 5 of 8 (annotation-sanity rows are NOT counted)
+2026-12-19 10:10:59 INFO 18_aim1_scorecard finished
+2026-12-19 11:33:06 INFO === 18_aim1_scorecard started (UTC 2026-12-19T11:33:06Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:33:06 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:33:06 INFO trap gate: trap_status.tsv -> required traps PASSED (proportions, de, de_from_cells, count_model), exit 0, code hash 244653be7b46
+2026-12-19 11:33:06 INFO confirmatory family (m = 8): R1: p=0.003906 q=0.00625, R3: p=1.451e-34 q=1.161e-33, R4: p=0.3828 q=0.3828, R5b: p=4.152e-32 q=1.661e-31, R7: p=0.001953 q=0.003906, R9: p=2.961e-24 q=7.895e-24, R10: p=0.0123 q=0.0164, R11: p=0.1811 q=0.207
+2026-12-19 11:33:06 WARNING deviation analysis: the SMC rows are also written to results/tables/deviation_A3_scorecard.tsv (column verdict_deviation_A3); reproduction_scorecard.tsv holds only the PRE-REGISTERED result 'not issued (C6 STOP)'
+2026-12-19 11:33:06 INFO wrote scorecard_SMC.tsv and reproduction_scorecard.tsv (12 rows)
+2026-12-19 11:33:06 INFO   R1   confirmatory         reproduced                             7.4.1-4-A3
+2026-12-19 11:33:06 INFO   R4   confirmatory         inconclusive (underpowered by design)  7.4.1-2-A3
+2026-12-19 11:33:06 INFO   R7   confirmatory         reproduced                             7.4.1-4-A3
+2026-12-19 11:33:06 INFO   R3   confirmatory         reproduced                             7.4.2-4-A3
+2026-12-19 11:33:06 INFO   R5b  confirmatory         reproduced                             7.4.2-4-A3
+2026-12-19 11:33:06 INFO   R9   confirmatory         reproduced                             7.4.2-4-A3
+2026-12-19 11:33:06 INFO   R10  confirmatory         inconclusive (underpowered by design)  7.4.3-2-A3
+2026-12-19 11:33:06 INFO   R11  confirmatory         inconclusive (underpowered by design)  7.4.3-2-A3
+2026-12-19 11:33:06 INFO   R2   annotation_sanity    label-unclear                          7.4.4-4-A3
+2026-12-19 11:33:06 INFO   R5a  annotation_sanity    label-unclear                          7.4.4-4-A3
+2026-12-19 11:33:06 INFO   R8   annotation_sanity    label-consistent                       7.4.4-2-A3
+2026-12-19 11:33:06 INFO   R6   exploratory          not testable                           7.4.1-1-A3
+2026-12-19 11:33:06 WARNING PRE-REGISTERED count of reproduced confirmatory targets: not issued (C6 STOP). Deviation analysis (A3) count, reportable only beside it and never as a pre-registered reproduction: 5 of 8 (annotation-sanity rows are NOT counted)
+2026-12-19 11:33:06 INFO 18_aim1_scorecard finished
+2026-12-19 11:37:14 INFO === 18_aim1_scorecard started (UTC 2026-12-19T11:37:14Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:37:14 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:37:14 INFO trap gate: trap_status.tsv -> required traps PASSED (proportions, de, de_from_cells, count_model), exit 0, code hash 0e42ec035f2f
+2026-12-19 11:37:14 INFO confirmatory family (m = 8): R1: p=0.003906 q=0.00625, R3: p=1.451e-34 q=1.161e-33, R4: p=0.3828 q=0.3828, R5b: p=4.152e-32 q=1.661e-31, R7: p=0.001953 q=0.003906, R9: p=2.961e-24 q=7.895e-24, R10: p=0.0123 q=0.0164, R11: p=0.1811 q=0.207
+2026-12-19 11:37:14 WARNING deviation analysis: the SMC rows are also written to results/tables/deviation_A3_scorecard.tsv (column verdict_deviation_A3); reproduction_scorecard.tsv holds only the PRE-REGISTERED result 'not issued (C6 STOP)'
+2026-12-19 11:37:14 INFO wrote scorecard_SMC.tsv and reproduction_scorecard.tsv (12 rows)
+2026-12-19 11:37:14 INFO   R1   confirmatory         reproduced                             7.4.1-4-A3
+2026-12-19 11:37:14 INFO   R4   confirmatory         inconclusive (underpowered by design)  7.4.1-2-A3
+2026-12-19 11:37:14 INFO   R7   confirmatory         reproduced                             7.4.1-4-A3
+2026-12-19 11:37:14 INFO   R3   confirmatory         reproduced                             7.4.2-4-A3
+2026-12-19 11:37:14 INFO   R5b  confirmatory         reproduced                             7.4.2-4-A3
+2026-12-19 11:37:14 INFO   R9   confirmatory         reproduced                             7.4.2-4-A3
+2026-12-19 11:37:14 INFO   R10  confirmatory         inconclusive (underpowered by design)  7.4.3-2-A3
+2026-12-19 11:37:14 INFO   R11  confirmatory         inconclusive (underpowered by design)  7.4.3-2-A3
+2026-12-19 11:37:14 INFO   R2   annotation_sanity    label-unclear                          7.4.4-4-A3
+2026-12-19 11:37:14 INFO   R5a  annotation_sanity    label-unclear                          7.4.4-4-A3
+2026-12-19 11:37:14 INFO   R8   annotation_sanity    label-consistent                       7.4.4-2-A3
+2026-12-19 11:37:14 INFO   R6   exploratory          not testable                           7.4.1-1-A3
+2026-12-19 11:37:14 WARNING PRE-REGISTERED count of reproduced confirmatory targets: not issued (C6 STOP). Deviation analysis (A3) count, reportable only beside it and never as a pre-registered reproduction: 5 of 8 (annotation-sanity rows are NOT counted)
+2026-12-19 11:37:14 INFO 18_aim1_scorecard finished
+2026-12-19 11:37:42 INFO === 18_aim1_scorecard started (UTC 2026-12-19T11:37:42Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:37:42 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:37:42 INFO trap gate: trap_status.tsv -> required traps PASSED (proportions, de, de_from_cells, count_model), exit 0, code hash 5b103385937f
+2026-12-19 11:37:43 INFO confirmatory family (m = 8): R1: p=0.003906 q=0.00625, R3: p=1.451e-34 q=1.161e-33, R4: p=0.3828 q=0.3828, R5b: p=4.152e-32 q=1.661e-31, R7: p=0.001953 q=0.003906, R9: p=2.961e-24 q=7.895e-24, R10: p=0.0123 q=0.0164, R11: p=0.1811 q=0.207
+2026-12-19 11:37:43 WARNING deviation analysis: the SMC rows are also written to results/tables/deviation_A3_scorecard.tsv (column verdict_deviation_A3); reproduction_scorecard.tsv holds only the PRE-REGISTERED result 'not issued (C6 STOP)'
+2026-12-19 11:37:43 INFO wrote scorecard_SMC.tsv and reproduction_scorecard.tsv (12 rows)
+2026-12-19 11:37:43 INFO   R1   confirmatory         reproduced                             7.4.1-4-A3
+2026-12-19 11:37:43 INFO   R4   confirmatory         inconclusive (underpowered by design)  7.4.1-2-A3
+2026-12-19 11:37:43 INFO   R7   confirmatory         reproduced                             7.4.1-4-A3
+2026-12-19 11:37:43 INFO   R3   confirmatory         reproduced                             7.4.2-4-A3
+2026-12-19 11:37:43 INFO   R5b  confirmatory         reproduced                             7.4.2-4-A3
+2026-12-19 11:37:43 INFO   R9   confirmatory         reproduced                             7.4.2-4-A3
+2026-12-19 11:37:43 INFO   R10  confirmatory         inconclusive (underpowered by design)  7.4.3-2-A3
+2026-12-19 11:37:43 INFO   R11  confirmatory         inconclusive (underpowered by design)  7.4.3-2-A3
+2026-12-19 11:37:43 INFO   R2   annotation_sanity    label-unclear                          7.4.4-4-A3
+2026-12-19 11:37:43 INFO   R5a  annotation_sanity    label-unclear                          7.4.4-4-A3
+2026-12-19 11:37:43 INFO   R8   annotation_sanity    label-consistent                       7.4.4-2-A3
+2026-12-19 11:37:43 INFO   R6   exploratory          not testable                           7.4.1-1-A3
+2026-12-19 11:37:43 WARNING PRE-REGISTERED count of reproduced confirmatory targets: not issued (C6 STOP). Deviation analysis (A3) count, reportable only beside it and never as a pre-registered reproduction: 5 of 8 (annotation-sanity rows are NOT counted)
+2026-12-19 11:37:43 INFO 18_aim1_scorecard finished
+2026-12-19 12:07:08 INFO === 18_aim1_scorecard started (UTC 2026-12-19T12:07:08Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:07:08 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:07:08 INFO trap gate: trap_status.tsv -> required traps PASSED (proportions, de, de_from_cells, count_model), exit 0, code hash a43c6842be04
+2026-12-19 12:07:08 INFO confirmatory family (m = 8): R1: p=0.003906 q=0.00625, R3: p=1.451e-34 q=1.161e-33, R4: p=0.3828 q=0.3828, R5b: p=4.152e-32 q=1.661e-31, R7: p=0.001953 q=0.003906, R9: p=2.961e-24 q=7.895e-24, R10: p=0.0123 q=0.0164, R11: p=0.1811 q=0.207
+2026-12-19 12:07:09 WARNING deviation analysis: the SMC rows are also written to results/tables/deviation_A3_scorecard.tsv (column verdict_deviation_A3); reproduction_scorecard.tsv holds only the PRE-REGISTERED result 'not issued (C6 STOP)'
+2026-12-19 12:07:09 INFO wrote scorecard_SMC.tsv and reproduction_scorecard.tsv (12 rows)
+2026-12-19 12:07:09 INFO   R1   confirmatory         reproduced                             7.4.1-4-A3
+2026-12-19 12:07:09 INFO   R4   confirmatory         inconclusive (underpowered by design)  7.4.1-2-A3
+2026-12-19 12:07:09 INFO   R7   confirmatory         reproduced                             7.4.1-4-A3
+2026-12-19 12:07:09 INFO   R3   confirmatory         reproduced                             7.4.2-4-A3
+2026-12-19 12:07:09 INFO   R5b  confirmatory         reproduced                             7.4.2-4-A3
+2026-12-19 12:07:09 INFO   R9   confirmatory         reproduced                             7.4.2-4-A3
+2026-12-19 12:07:09 INFO   R10  confirmatory         inconclusive (underpowered by design)  7.4.3-2-A3
+2026-12-19 12:07:09 INFO   R11  confirmatory         inconclusive (underpowered by design)  7.4.3-2-A3
+2026-12-19 12:07:09 INFO   R2   annotation_sanity    label-unclear                          7.4.4-4-A3
+2026-12-19 12:07:09 INFO   R5a  annotation_sanity    label-unclear                          7.4.4-4-A3
+2026-12-19 12:07:09 INFO   R8   annotation_sanity    label-consistent                       7.4.4-2-A3
+2026-12-19 12:07:09 INFO   R6   exploratory          not testable                           7.4.1-1-A3
+2026-12-19 12:07:09 WARNING PRE-REGISTERED count of reproduced confirmatory targets: not issued (C6 STOP). Deviation analysis (A3) count, reportable only beside it and never as a pre-registered reproduction: 5 of 8 (annotation-sanity rows are NOT counted)
+2026-12-19 12:07:09 INFO 18_aim1_scorecard finished

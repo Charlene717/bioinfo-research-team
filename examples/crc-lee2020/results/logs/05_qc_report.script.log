@@ -1,0 +1,5 @@
+2026-12-19 07:46:16 INFO === 05_qc_report started (UTC 2026-12-19T07:46:16Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 07:46:17 INFO [SMC] 63689 cells
+2026-12-19 07:46:17 INFO [KUL3] 27414 cells
+2026-12-19 07:46:17 INFO wrote qc_per_sample.tsv (336 rows) and qc_per_cohort.tsv
+2026-12-19 07:46:17 INFO wrote results/summary/data-qc.md. Next: python analysis/06_controls_c1_c8.py

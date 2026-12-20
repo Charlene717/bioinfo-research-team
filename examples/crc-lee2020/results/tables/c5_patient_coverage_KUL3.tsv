@@ -1,0 +1,19 @@
+cohort	population	class	n_patients_with_population	rule	passes	deviation
+KUL3	Myofibroblasts	Border	6	n_patients_with_population >= 2	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Myofibroblasts	Normal	3	n_patients_with_population >= 2	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Myofibroblasts	Tumor	5	n_patients_with_population >= 2	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	SPP1+	Border	6	n_patients_with_population >= 2	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	SPP1+	Normal	2	n_patients_with_population >= 2	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	SPP1+	Tumor	6	n_patients_with_population >= 2	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Regulatory T cells	Border	6	n_patients_with_population >= 2	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Regulatory T cells	Normal	5	n_patients_with_population >= 2	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Regulatory T cells	Tumor	6	n_patients_with_population >= 2	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Anti-inflammatory	Border	6	n_patients_with_population >= 2	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Anti-inflammatory	Normal	6	n_patients_with_population >= 2	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Anti-inflammatory	Tumor	6	n_patients_with_population >= 2	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Pro-inflammatory	Border	6	n_patients_with_population >= 2	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Pro-inflammatory	Normal	6	n_patients_with_population >= 2	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	Pro-inflammatory	Tumor	6	n_patients_with_population >= 2	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	CD8+ T cells	Border	6	n_patients_with_population >= 2	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	CD8+ T cells	Normal	6	n_patients_with_population >= 2	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	CD8+ T cells	Tumor	6	n_patients_with_population >= 2	True	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen

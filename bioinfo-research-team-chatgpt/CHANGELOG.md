@@ -2,6 +2,16 @@
 
 **English** | [繁體中文](CHANGELOG.zh-TW.md)
 
+## 0.8.0 — 2026-12-19
+
+### Added
+- **Worked example `examples/crc-lee2020/`.** The team re-analysed a public colorectal-cancer single-cell study (two GEO cohorts) at patient level from the authors' annotations, end to end: frozen plan, three audited plan amendments, controls, a deviation analysis, an exploratory hypothesis ledger, five figures, an interactive results page and a bilingual report. Its pre-registered result is "stopped at a positive control — no verdict issued"; everything after that is labelled as a post-data deviation analysis. The example keeps the code, small result tables, numerical baseline, audits and lab notebook, and no raw data (`make data` downloads it).
+- **Full-text rule for the literature step.** New project tool `tools/fetch_fulltext.py` looks up open-access full text for the keys in `refs/references.bib` (Europe PMC; Unpaywall if you pass your own e-mail), downloads what is open, and writes `refs/fulltext/NEEDED.md` for the rest. `literature-scout`, `/lit-review` and `/team` now stop and ask the PI to supply a key paper that cannot be reached, and label anything read from an abstract only as `abstract-level`, instead of silently relying on the abstract.
+
+### Changed
+- **Report length is the user's choice** (`/team` rule 14, `manuscript-writer`): the team no longer sets a word limit on reports and write-ups by itself. It asks the user to choose when length could matter and, without an answer, writes the complete version. Journal limits still apply to manuscripts.
+- `scrna-interactive-site` engine: the two condition colours and their string key use neutral names (`--case` / `--ctl`, `t('case')`); which group labels count as the case group is one editable pattern (`CASE_RE` in `charts.js`). A page built with an earlier engine keeps working with its own copy; to move it to the new engine, rename the old case-colour variable and string key in its `views.js` to `--case` / `case`.
+
 ## 0.7.2 — 2026-12-19
 
 ### Fixed

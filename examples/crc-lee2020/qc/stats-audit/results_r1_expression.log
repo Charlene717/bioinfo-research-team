@@ -1,0 +1,132 @@
+groups: 1223; duplicated group_id strings: 48 (columns addressed by position)
+matrix: 33694 genes x 1223 columns
+column sums == pseudobulk_groups.total_umi for all columns: True
+
+==================== R5b: Cell_type = Myeloids
+ pair       t       n  ct  cn  complete
+SMC01 SMC01-T SMC01-N 171  67      True
+SMC02 SMC02-T SMC02-N 615  21      True
+SMC03 SMC03-T SMC03-N 316   3     False
+SMC04 SMC04-T SMC04-N 823  66      True
+SMC05 SMC05-T SMC05-N  20  21      True
+SMC06 SMC06-T SMC06-N 215  27      True
+SMC07 SMC07-T SMC07-N 332  28      True
+SMC08 SMC08-T SMC08-N 310  34      True
+SMC09 SMC09-T SMC09-N 401  35      True
+SMC10 SMC10-T SMC10-N 671  67      True
+complete pairs = 9; genes after low-count filter = 8269
+      baseMean  log2FoldChange  lfcSE    pvalue    lo    hi     q_set
+0                                                                    
+SPP1      1316            10.1 0.8559 4.152e-32 8.418 11.77 4.152e-32
+stress-adjusted (~ patient + stress + class), genes = 8269:
+      log2FoldChange  lfcSE    pvalue     q_set
+0                                              
+SPP1           9.971  1.005 3.473e-23 3.473e-23
+
+R5b family p (SPP1 Wald p) = 4.15154e-32; log2FC = 10.095456 [8.4179, 11.7730]; stress-adjusted log2FC = 9.971070 (p 3.47e-23)
+
+--- SPP1 per pair in all-myeloid pseudobulks (raw UMI, CP10K)
+ pair  cells_T  cells_N  SPP1_T  SPP1_N  cp10k_T  cp10k_N  log2_ratio_cp10k_ps
+SMC01      171       67     692       0    6.584    0.000                6.063
+SMC02      615       21    5063       1   18.929    0.057                6.922
+SMC04      823       66   17034       0   41.890    0.000                8.714
+SMC05       20       21     380       0   18.519    0.000                7.541
+SMC06      215       27   14017       0  100.013    0.000                9.967
+SMC07      332       28    1845       0    8.359    0.000                6.402
+SMC08      310       34   10599       9   45.148    0.385                6.542
+SMC09      401       35   10254       0   50.379    0.000                8.980
+SMC10      671       67   39985       7   88.713    0.159                8.422
+normals with SPP1 = 0 UMI: 6 of 9; normals with <= 5 UMI: 7
+pairs with tumour CP10K > normal CP10K: 9 of 9; exact sign-test p two-sided = 0.003906
+median per-pair log2 CP10K ratio (pseudocount 0.1 CP10K) = 7.541
+
+--- leave-one-pair-out SPP1 log2FC (main model)
+dropped  log2FC  lfcSE         p
+  SMC01   10.03 0.9173 7.616e-28
+  SMC02   10.39 0.9551 1.462e-27
+  SMC04   9.483 0.6784 2.124e-44
+  SMC05   10.03 0.9163 7.208e-28
+  SMC06   9.665 0.8459 3.112e-30
+  SMC07   10.26 0.9275 2.005e-28
+  SMC08   10.47 0.7283 7.373e-47
+  SMC09    9.62 0.7017 8.992e-43
+  SMC10   10.47  1.027 2.155e-24
+
+--- SPP1+-excluded myeloid pseudobulk (Cell_type Myeloids minus the Cell_subtype SPP1+ column of the same sample)
+cells after removing SPP1+ (T then N): [np.int64(107), np.int64(322), np.int64(478), np.int64(9), np.int64(93), np.int64(192), np.int64(160), np.int64(197), np.int64(273), np.int64(32), np.int64(11), np.int64(38), np.int64(14), np.int64(25), np.int64(11), np.int64(26), np.int64(16), np.int64(37)]
+pairs with >= 20 non-SPP1+ myeloid cells in both members: 5 of 9
+SPP1+-excluded: SPP1 log2FC = 9.9936 (SE 0.8680, p 1.13e-30); SPP1 UMI T: [np.int64(379), np.int64(4408), np.int64(3456), np.int64(4269), np.int64(10620)], N: [np.int64(0), np.int64(0), np.int64(0), np.int64(5), np.int64(1)]
+
+==================== R3: Cell_type = Stromal cells
+ pair       t       n  ct  cn  complete
+SMC01 SMC01-T SMC01-N 154 440      True
+SMC02 SMC02-T SMC02-N 105 265      True
+SMC03 SMC03-T SMC03-N 218  25      True
+SMC04 SMC04-T SMC04-N 149 439      True
+SMC05 SMC05-T SMC05-N  16 264     False
+SMC06 SMC06-T SMC06-N  83  87      True
+SMC07 SMC07-T SMC07-N 209 578      True
+SMC08 SMC08-T SMC08-N 158 233      True
+SMC09 SMC09-T SMC09-N  45 136      True
+SMC10 SMC10-T SMC10-N 158 730      True
+complete pairs = 9; genes after low-count filter = 11274
+        baseMean  log2FoldChange  lfcSE    pvalue    lo    hi     q_set
+0                                                                      
+FAP        64.33           3.069 0.4201 2.762e-13 2.246 3.892 3.452e-13
+POSTN      713.9           1.795 0.3987 6.726e-06 1.014 2.576 6.726e-06
+CTHRC1     638.6           4.353 0.3513 2.933e-35 3.665 5.042 1.466e-34
+INHBA      231.1           5.944 0.5295 3.036e-29 4.906 6.982 5.061e-29
+MMP11      219.8           3.848 0.3215 5.079e-33 3.218 4.479  1.27e-32
+stress-adjusted (~ patient + stress + class), genes = 11274:
+        log2FoldChange  lfcSE    pvalue     q_set
+0                                                
+FAP              2.101  0.887   0.01786   0.02233
+POSTN            1.222 0.8832    0.1665    0.1665
+CTHRC1           4.766 0.7779 8.944e-10 2.236e-09
+INHBA            7.367  1.095 1.737e-11 8.686e-11
+MMP11            3.165 0.7074 7.664e-06 1.277e-05
+
+R3 set rule: 5 of 5 up at within-set q < 0.05, 0 down -> met = True
+R3 family p (Simes over k = 5 within-set Wald p) = 1.46642e-34
+R3 stress-adjusted: 4 up, 0 down; mean adjusted log2FC = 3.7241 -> stress rule met = True
+R3 CAF score paired HL = 1.552043 [1.115128, 1.970946] level 0.960938; exact signed-rank p = 0.00390625; pairs positive = 9 of 9
+
+=== comparison with aim1_expression_per_gene.tsv / aim1_expression_targets.tsv
+R5b main            SPP1    log2FC  mine=10.0955 table=10.0955 OK
+R5b main            SPP1    pvalue  mine=4.15154e-32 table=4.15154e-32 OK
+R5b main            SPP1    lfcSE   mine=0.855924 table=0.855924 OK
+R5b stress_adjusted SPP1    log2FC  mine=9.97107 table=9.97107 OK
+R5b stress_adjusted SPP1    pvalue  mine=3.47297e-23 table=3.47297e-23 OK
+R5b stress_adjusted SPP1    lfcSE   mine=1.00534 table=1.00534 OK
+R3 main            FAP     log2FC  mine=3.06901 table=3.069 OK
+R3 main            FAP     pvalue  mine=2.76172e-13 table=2.75749e-13 OK
+R3 main            FAP     lfcSE   mine=0.420094 table=0.420081 OK
+R3 main            POSTN   log2FC  mine=1.79488 table=1.79488 OK
+R3 main            POSTN   pvalue  mine=6.72581e-06 table=6.71895e-06 OK
+R3 main            POSTN   lfcSE   mine=0.398668 table=0.398649 OK
+R3 main            CTHRC1  log2FC  mine=4.35325 table=4.35324 OK
+R3 main            CTHRC1  pvalue  mine=2.93284e-35 table=2.90245e-35 OK
+R3 main            CTHRC1  lfcSE   mine=0.35133 table=0.351306 OK
+R3 main            INHBA   log2FC  mine=5.94409 table=5.94408 OK
+R3 main            INHBA   pvalue  mine=3.03632e-29 table=3.02725e-29 OK
+R3 main            INHBA   lfcSE   mine=0.529489 table=0.529476 OK
+R3 main            MMP11   log2FC  mine=3.84843 table=3.84844 OK
+R3 main            MMP11   pvalue  mine=5.07932e-33 table=5.01503e-33 OK
+R3 main            MMP11   lfcSE   mine=0.321496 table=0.321468 OK
+R3 stress_adjusted FAP     log2FC  mine=2.10073 table=2.10072 OK
+R3 stress_adjusted FAP     pvalue  mine=0.0178613 table=0.0178742 DIFF
+R3 stress_adjusted FAP     lfcSE   mine=0.886952 table=0.887047 DIFF
+R3 stress_adjusted POSTN   log2FC  mine=1.22192 table=1.22192 OK
+R3 stress_adjusted POSTN   pvalue  mine=0.166527 table=0.16657 DIFF
+R3 stress_adjusted POSTN   lfcSE   mine=0.883243 table=0.883329 OK
+R3 stress_adjusted CTHRC1  log2FC  mine=4.76632 table=4.76633 OK
+R3 stress_adjusted CTHRC1  pvalue  mine=8.94363e-10 table=8.96434e-10 OK
+R3 stress_adjusted CTHRC1  lfcSE   mine=0.777895 table=0.777942 OK
+R3 stress_adjusted INHBA   log2FC  mine=7.3667 table=7.36673 OK
+R3 stress_adjusted INHBA   pvalue  mine=1.73718e-11 table=1.74933e-11 OK
+R3 stress_adjusted INHBA   lfcSE   mine=1.09517 table=1.09533 DIFF
+R3 stress_adjusted MMP11   log2FC  mine=3.16501 table=3.16502 OK
+R3 stress_adjusted MMP11   pvalue  mine=7.66419e-06 table=7.66565e-06 OK
+R3 stress_adjusted MMP11   lfcSE   mine=0.707368 table=0.707375 OK
+R3 HL table 1.552043 [1.115128, 1.970946] p_family 1.45123e-34; mine 1.552043 [1.115128, 1.970946] simes 1.46642e-34
+DIFFS: 4

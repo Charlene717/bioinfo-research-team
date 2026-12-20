@@ -1,0 +1,150 @@
+cohort	patient	role	sample	parent_cell_type	subtype	n_cells	umi_share_of_compartment	contrast	deviation
+SMC	SMC01	case	SMC01-T	T cells	CD4+ T cells	150	0.1149091941	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC01	case	SMC01-T	T cells	CD8+ T cells	451	0.3513462196	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC01	case	SMC01-T	T cells	NK cells	55	0.04210023354	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC01	case	SMC01-T	T cells	Regulatory T cells	239	0.2060458536	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC01	case	SMC01-T	T cells	T follicular helper cells	50	0.04546434284	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC01	case	SMC01-T	T cells	T helper 17 cells	117	0.1077057946	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC01	case	SMC01-T	T cells	Unknown	165	0.1211197814	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC01	case	SMC01-T	T cells	gamma delta T cells	17	0.01130858027	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC01	control	SMC01-N	T cells	CD4+ T cells	514	0.58743901	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC01	control	SMC01-N	T cells	CD8+ T cells	230	0.2470957154	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC01	control	SMC01-N	T cells	NK cells	22	0.02242148614	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC01	control	SMC01-N	T cells	Regulatory T cells	20	0.0220594732	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC01	control	SMC01-N	T cells	T follicular helper cells	9	0.01339897835	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC01	control	SMC01-N	T cells	T helper 17 cells	1	0.00184769768	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC01	control	SMC01-N	T cells	Unknown	33	0.0253269979	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC01	control	SMC01-N	T cells	gamma delta T cells	70	0.0804106413	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC02	case	SMC02-T	T cells	CD4+ T cells	82	0.1708432001	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC02	case	SMC02-T	T cells	CD8+ T cells	140	0.2339284841	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC02	case	SMC02-T	T cells	NK cells	29	0.04384626669	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC02	case	SMC02-T	T cells	Regulatory T cells	140	0.2905991324	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC02	case	SMC02-T	T cells	T follicular helper cells	9	0.01459237061	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC02	case	SMC02-T	T cells	T helper 17 cells	64	0.1424946038	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC02	case	SMC02-T	T cells	Unknown	63	0.1036959422	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC02	control	SMC02-N	T cells	CD4+ T cells	203	0.5137626635	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC02	control	SMC02-N	T cells	CD8+ T cells	61	0.131127718	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC02	control	SMC02-N	T cells	NK cells	5	0.009272671079	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC02	control	SMC02-N	T cells	Regulatory T cells	13	0.03307354757	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC02	control	SMC02-N	T cells	T follicular helper cells	2	0.007699571439	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC02	control	SMC02-N	T cells	Unknown	7	0.01508722905	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC02	control	SMC02-N	T cells	gamma delta T cells	115	0.2899765993	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC03	case	SMC03-T	T cells	CD4+ T cells	126	0.2610020373	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC03	case	SMC03-T	T cells	CD8+ T cells	100	0.1900715385	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC03	case	SMC03-T	T cells	NK cells	74	0.1237416052	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC03	case	SMC03-T	T cells	Regulatory T cells	70	0.1767526279	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC03	case	SMC03-T	T cells	T follicular helper cells	11	0.02381576502	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC03	case	SMC03-T	T cells	T helper 17 cells	2	0.004074644298	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC03	case	SMC03-T	T cells	Unknown	110	0.2205417817	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC03	control	SMC03-N	T cells	CD4+ T cells	307	0.6966666792	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC03	control	SMC03-N	T cells	CD8+ T cells	72	0.1384431483	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC03	control	SMC03-N	T cells	Regulatory T cells	6	0.01202171603	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC03	control	SMC03-N	T cells	T follicular helper cells	2	0.005467098956	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC03	control	SMC03-N	T cells	T helper 17 cells	1	0.003110183773	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC03	control	SMC03-N	T cells	Unknown	19	0.0350522057	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC03	control	SMC03-N	T cells	gamma delta T cells	63	0.109238968	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC04	case	SMC04-T	T cells	CD4+ T cells	192	0.4387095209	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC04	case	SMC04-T	T cells	CD8+ T cells	79	0.1525814436	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC04	case	SMC04-T	T cells	NK cells	21	0.03479246539	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC04	case	SMC04-T	T cells	Regulatory T cells	131	0.2987929923	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC04	case	SMC04-T	T cells	T follicular helper cells	6	0.0140376176	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC04	case	SMC04-T	T cells	T helper 17 cells	23	0.05186320117	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC04	case	SMC04-T	T cells	Unknown	7	0.009222759132	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC04	control	SMC04-N	T cells	CD4+ T cells	294	0.5521429677	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC04	control	SMC04-N	T cells	CD8+ T cells	161	0.2902785568	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC04	control	SMC04-N	T cells	NK cells	15	0.02943195884	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC04	control	SMC04-N	T cells	Regulatory T cells	6	0.01185292724	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC04	control	SMC04-N	T cells	T follicular helper cells	4	0.007035843455	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC04	control	SMC04-N	T cells	T helper 17 cells	1	0.001937108348	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC04	control	SMC04-N	T cells	Unknown	7	0.006932490716	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC04	control	SMC04-N	T cells	gamma delta T cells	48	0.100388147	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC05	case	SMC05-T	T cells	CD4+ T cells	127	0.3095204231	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC05	case	SMC05-T	T cells	CD8+ T cells	259	0.4619169879	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC05	case	SMC05-T	T cells	NK cells	19	0.03277629276	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC05	case	SMC05-T	T cells	Regulatory T cells	54	0.1076646965	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC05	case	SMC05-T	T cells	T follicular helper cells	37	0.07329308878	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC05	case	SMC05-T	T cells	T helper 17 cells	9	0.01482851098	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC05	control	SMC05-N	T cells	CD4+ T cells	186	0.4200436517	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC05	control	SMC05-N	T cells	CD8+ T cells	187	0.3557104524	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC05	control	SMC05-N	T cells	NK cells	15	0.02428265912	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC05	control	SMC05-N	T cells	Regulatory T cells	9	0.01874741222	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC05	control	SMC05-N	T cells	T follicular helper cells	2	0.002760905914	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC05	control	SMC05-N	T cells	Unknown	2	0.002024420063	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC05	control	SMC05-N	T cells	gamma delta T cells	84	0.1764304986	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC06	case	SMC06-T	T cells	CD4+ T cells	12	0.01570952899	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC06	case	SMC06-T	T cells	CD8+ T cells	20	0.0230890618	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC06	case	SMC06-T	T cells	NK cells	62	0.05937472731	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC06	case	SMC06-T	T cells	Regulatory T cells	439	0.5037714446	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC06	case	SMC06-T	T cells	T follicular helper cells	5	0.006840398249	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC06	case	SMC06-T	T cells	T helper 17 cells	3	0.001652660431	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC06	case	SMC06-T	T cells	Unknown	408	0.3895621787	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC06	control	SMC06-N	T cells	CD4+ T cells	540	0.6527496584	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC06	control	SMC06-N	T cells	CD8+ T cells	209	0.1932788314	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC06	control	SMC06-N	T cells	NK cells	26	0.02770315708	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC06	control	SMC06-N	T cells	Regulatory T cells	30	0.03213747457	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC06	control	SMC06-N	T cells	T follicular helper cells	5	0.005770335978	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC06	control	SMC06-N	T cells	T helper 17 cells	3	0.003314112791	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC06	control	SMC06-N	T cells	Unknown	9	0.007937118302	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC06	control	SMC06-N	T cells	gamma delta T cells	79	0.07710931147	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC07	case	SMC07-T	T cells	CD4+ T cells	934	0.4335021359	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC07	case	SMC07-T	T cells	CD8+ T cells	486	0.2057037298	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC07	case	SMC07-T	T cells	NK cells	89	0.03941176053	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC07	case	SMC07-T	T cells	Regulatory T cells	264	0.1230890718	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC07	case	SMC07-T	T cells	T follicular helper cells	80	0.04622885076	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC07	case	SMC07-T	T cells	T helper 17 cells	146	0.08372605054	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC07	case	SMC07-T	T cells	Unknown	12	0.005899510617	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC07	case	SMC07-T	T cells	gamma delta T cells	160	0.06243889	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC07	control	SMC07-N	T cells	CD4+ T cells	537	0.5798082185	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC07	control	SMC07-N	T cells	CD8+ T cells	208	0.1959955423	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC07	control	SMC07-N	T cells	NK cells	21	0.01818838898	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC07	control	SMC07-N	T cells	Regulatory T cells	22	0.02312522317	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC07	control	SMC07-N	T cells	T follicular helper cells	20	0.02211218971	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC07	control	SMC07-N	T cells	T helper 17 cells	2	0.003108586414	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC07	control	SMC07-N	T cells	Unknown	13	0.009007586281	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC07	control	SMC07-N	T cells	gamma delta T cells	147	0.1486542647	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC08	case	SMC08-T	T cells	CD4+ T cells	147	0.1603049079	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC08	case	SMC08-T	T cells	CD8+ T cells	264	0.2451498793	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC08	case	SMC08-T	T cells	NK cells	38	0.03163412664	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC08	case	SMC08-T	T cells	Regulatory T cells	84	0.09393829737	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC08	case	SMC08-T	T cells	T follicular helper cells	51	0.05824844461	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC08	case	SMC08-T	T cells	T helper 17 cells	219	0.2367275842	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC08	case	SMC08-T	T cells	Unknown	194	0.17399676	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC08	control	SMC08-N	T cells	CD4+ T cells	241	0.3810962778	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC08	control	SMC08-N	T cells	CD8+ T cells	294	0.3882461025	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC08	control	SMC08-N	T cells	NK cells	30	0.0342435807	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC08	control	SMC08-N	T cells	Regulatory T cells	18	0.02900814292	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC08	control	SMC08-N	T cells	T follicular helper cells	26	0.04195615697	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC08	control	SMC08-N	T cells	T helper 17 cells	8	0.01150824717	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC08	control	SMC08-N	T cells	Unknown	6	0.005157624165	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC08	control	SMC08-N	T cells	gamma delta T cells	80	0.1087838677	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC09	case	SMC09-T	T cells	CD4+ T cells	118	0.08851986299	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC09	case	SMC09-T	T cells	CD8+ T cells	1017	0.6844423306	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC09	case	SMC09-T	T cells	NK cells	26	0.01776770137	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC09	case	SMC09-T	T cells	Regulatory T cells	218	0.1600799382	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC09	case	SMC09-T	T cells	T follicular helper cells	23	0.02145919268	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC09	case	SMC09-T	T cells	T helper 17 cells	27	0.02382790672	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC09	case	SMC09-T	T cells	Unknown	2	0.001289078663	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC09	case	SMC09-T	T cells	gamma delta T cells	4	0.002613988764	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC09	control	SMC09-N	T cells	CD4+ T cells	218	0.5475717655	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC09	control	SMC09-N	T cells	CD8+ T cells	101	0.2498869594	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC09	control	SMC09-N	T cells	NK cells	8	0.01806816654	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC09	control	SMC09-N	T cells	Regulatory T cells	16	0.03798571818	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC09	control	SMC09-N	T cells	T follicular helper cells	1	0.002394220468	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC09	control	SMC09-N	T cells	T helper 17 cells	1	0.001541833172	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC09	control	SMC09-N	T cells	Unknown	10	0.01451298847	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC09	control	SMC09-N	T cells	gamma delta T cells	51	0.1280383483	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC10	case	SMC10-T	T cells	CD4+ T cells	134	0.1804592638	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC10	case	SMC10-T	T cells	CD8+ T cells	273	0.3494907171	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC10	case	SMC10-T	T cells	NK cells	26	0.02953059411	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC10	case	SMC10-T	T cells	Regulatory T cells	260	0.355080407	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC10	case	SMC10-T	T cells	T follicular helper cells	11	0.01382695908	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC10	case	SMC10-T	T cells	T helper 17 cells	39	0.0674335576	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC10	case	SMC10-T	T cells	Unknown	3	0.003357655634	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC10	case	SMC10-T	T cells	gamma delta T cells	1	0.0008208456375	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC10	control	SMC10-N	T cells	CD4+ T cells	285	0.4819766877	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC10	control	SMC10-N	T cells	CD8+ T cells	234	0.3757252267	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC10	control	SMC10-N	T cells	NK cells	21	0.02899002739	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC10	control	SMC10-N	T cells	Regulatory T cells	14	0.02721258172	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC10	control	SMC10-N	T cells	T follicular helper cells	1	0.001563390529	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC10	control	SMC10-N	T cells	Unknown	5	0.004493188319	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+SMC	SMC10	control	SMC10-N	T cells	gamma delta T cells	40	0.08003889763	tumour_vs_normal	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen

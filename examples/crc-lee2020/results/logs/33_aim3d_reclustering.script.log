@@ -1,0 +1,36 @@
+2026-12-19 10:29:13 INFO === 33_aim3d_reclustering started (UTC 2026-12-19T10:29:13Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:29:13 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 10:29:13 INFO 3d pre-flight: {'feasible': True, 'n_cells': 5933, 'n_genes': 33694, 'estimated_gb': 0.21, 'max_cells': 20000, 'max_estimated_gb': 4.0, 'reason': ''}
+2026-12-19 10:29:13 INFO wrote aim3_exploratory_3d_preflight.tsv (1 rows)
+2026-12-19 10:29:23 INFO 3d: 5933 Stromal cells cells x 33694 genes loaded
+2026-12-19 10:29:28 INFO 3d: 1961 HVGs after excluding 585 stress / cell-cycle / IG-TR genes
+2026-12-19 10:30:15 INFO 3d: resolution 0.4 -> 11 clusters
+2026-12-19 10:30:15 INFO 3d: resolution 0.8 -> 19 clusters
+2026-12-19 10:30:15 INFO wrote aim3_exploratory_3d_label_match.tsv (30 rows)
+2026-12-19 10:30:15 INFO wrote aim3_exploratory_3d_r1_recomputed.tsv (66 rows)
+2026-12-19 10:30:15 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (4 rows)
+2026-12-19 10:30:15 INFO 33_aim3d_reclustering finished (deviation_A3 mode)
+2026-12-19 11:38:24 INFO === 33_aim3d_reclustering started (UTC 2026-12-19T11:38:24Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:38:24 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:38:24 INFO 3d pre-flight: {'feasible': True, 'n_cells': 5933, 'n_genes': 33694, 'estimated_gb': 0.21, 'max_cells': 20000, 'max_estimated_gb': 4.0, 'reason': ''}
+2026-12-19 11:38:24 INFO wrote aim3_exploratory_3d_preflight.tsv (1 rows)
+2026-12-19 11:38:29 INFO 3d: 5933 Stromal cells cells x 33694 genes loaded
+2026-12-19 11:38:34 INFO 3d: 1961 HVGs after excluding 585 stress / cell-cycle / IG-TR genes
+2026-12-19 11:38:38 INFO 3d: resolution 0.4 -> 11 clusters
+2026-12-19 11:38:38 INFO 3d: resolution 0.8 -> 19 clusters
+2026-12-19 11:38:38 INFO wrote aim3_exploratory_3d_label_match.tsv (30 rows)
+2026-12-19 11:38:38 INFO wrote aim3_exploratory_3d_r1_recomputed.tsv (66 rows)
+2026-12-19 11:38:38 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (4 rows)
+2026-12-19 11:38:38 INFO 33_aim3d_reclustering finished (deviation_A3 mode)
+2026-12-19 12:10:41 INFO === 33_aim3d_reclustering started (UTC 2026-12-19T12:10:41Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:10:41 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:10:42 INFO 3d pre-flight: {'feasible': True, 'n_cells': 5933, 'n_genes': 33694, 'estimated_gb': 0.21, 'max_cells': 20000, 'max_estimated_gb': 4.0, 'reason': ''}
+2026-12-19 12:10:42 INFO wrote aim3_exploratory_3d_preflight.tsv (1 rows)
+2026-12-19 12:10:46 INFO 3d: 5933 Stromal cells cells x 33694 genes loaded
+2026-12-19 12:10:52 INFO 3d: 1961 HVGs after excluding 585 stress / cell-cycle / IG-TR genes
+2026-12-19 12:10:55 INFO 3d: resolution 0.4 -> 11 clusters
+2026-12-19 12:10:55 INFO 3d: resolution 0.8 -> 19 clusters
+2026-12-19 12:10:55 INFO wrote aim3_exploratory_3d_label_match.tsv (30 rows)
+2026-12-19 12:10:55 INFO wrote aim3_exploratory_3d_r1_recomputed.tsv (66 rows)
+2026-12-19 12:10:55 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (9 rows)
+2026-12-19 12:10:55 INFO 33_aim3d_reclustering finished (deviation_A3 mode)

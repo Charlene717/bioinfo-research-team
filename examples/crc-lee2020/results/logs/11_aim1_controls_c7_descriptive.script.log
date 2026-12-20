@@ -1,0 +1,24 @@
+2026-12-19 10:07:10 INFO === 11_aim1_controls_c7_descriptive started (UTC 2026-12-19T10:07:10Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:07:10 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 10:07:10 INFO C7 - arm deviation over 70723 mapped genes ...
+2026-12-19 10:08:11 INFO C7 SMC: 17 of 22 evaluable tumour samples show the expected pattern -> True
+2026-12-19 10:08:11 INFO descriptive control tip_like_ec_fraction: n_used=6 HL=-1.4 p=0.03125
+2026-12-19 10:08:11 INFO descriptive control igg_iga_plasma_ratio: n_used=7 HL=7.26 p=0.01562
+2026-12-19 10:08:11 INFO wrote descriptive_positive_controls_SMC.tsv (22 rows)
+2026-12-19 10:08:11 INFO 11_aim1_controls_c7_descriptive finished for SMC
+2026-12-19 11:29:19 INFO === 11_aim1_controls_c7_descriptive started (UTC 2026-12-19T11:29:19Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:29:19 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:29:20 INFO C7 - arm deviation over 70723 mapped genes ...
+2026-12-19 11:30:19 INFO C7 SMC: 17 of 22 evaluable tumour samples show the expected pattern -> True
+2026-12-19 11:30:19 INFO descriptive control tip_like_ec_fraction: n_used=6 HL=-1.4 p=0.03125
+2026-12-19 11:30:19 INFO descriptive control igg_iga_plasma_ratio: n_used=7 HL=7.26 p=0.01562
+2026-12-19 11:30:19 INFO wrote descriptive_positive_controls_SMC.tsv (22 rows)
+2026-12-19 11:30:19 INFO 11_aim1_controls_c7_descriptive finished for SMC
+2026-12-19 12:03:02 INFO === 11_aim1_controls_c7_descriptive started (UTC 2026-12-19T12:03:02Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:03:02 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:03:02 INFO C7 - arm deviation over 70723 mapped genes ...
+2026-12-19 12:04:02 INFO C7 SMC: 17 of 22 evaluable tumour samples show the expected pattern -> True
+2026-12-19 12:04:02 INFO descriptive control tip_like_ec_fraction: n_used=6 HL=-1.4 p=0.03125
+2026-12-19 12:04:02 INFO descriptive control igg_iga_plasma_ratio: n_used=7 HL=7.26 p=0.01562
+2026-12-19 12:04:02 INFO wrote descriptive_positive_controls_SMC.tsv (22 rows)
+2026-12-19 12:04:02 INFO 11_aim1_controls_c7_descriptive finished for SMC

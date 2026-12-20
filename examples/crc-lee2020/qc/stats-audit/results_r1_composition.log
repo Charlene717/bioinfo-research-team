@@ -1,0 +1,106 @@
+SMC declared matched pairs: 10 -> ['SMC01', 'SMC02', 'SMC03', 'SMC04', 'SMC05', 'SMC06', 'SMC07', 'SMC08', 'SMC09', 'SMC10']
+
+=== R1: ['Myofibroblasts'] / Stromal cells (usable parent = compartment minus ['Epithelial cells', 'Unknown', 'Unspecified Plasma'])
+ pair  kt  Nt  kn  Nn  total_t  total_n  included      d  zero_both
+SMC01  69 154   1 440     2791     2435      True 5.4730      False
+SMC02  42 105   1 265     1689     1316      True 4.7708      False
+SMC03  78 218   0  25     2123     1262      True 3.3497      False
+SMC04  32 149   0 439     1841     1788      True 5.4936      False
+SMC05   5  16   1 264      660     1114     False 4.4310      False
+SMC06  65  83   0  87     1541     1514      True 6.4291      False
+SMC07  26 209   1 578     4070     2214      True 4.0182      False
+SMC08 120 158   4 233     2089     1620      True 5.0728      False
+SMC09  12  45   1 136     3789     1154      True 3.5177      False
+SMC10  64 158   0 730     2200     1987      True 6.9049      False
+n_pairs_included=9 excluded=['SMC05'] n_used=9 zero_both=0 zero_one=4 positive=9 ties=False
+p (scipy exact) = 0.00390625; p_min_attainable = 0.00390625
+HL = 5.072817; exact Walsh CI [4.018173, 5.988879] level 0.960938
+precision-weighted = 4.861448; GLM(FE, X2) beta = 5.675172 [5.606393, 5.743951] converged=True
+
+=== R4: ['SPP1+', 'SPP1+A', 'SPP1+B'] / Myeloids (usable parent = compartment minus ['Epithelial cells', 'Unknown', 'Unspecified Plasma'])
+ pair  kt  Nt  kn  Nn  total_t  total_n  included       d  zero_both
+SMC01  64 138  35  67     2791     2435      True -0.2324      False
+SMC02 293 579  10  21     1689     1316      True  0.1151      False
+SMC03 188 308   0   3     2123     1262     False  2.3934      False
+SMC04 345 788  28  65     1841     1788      True  0.0247      False
+SMC05  11  16   7  21      660     1114     False  1.3968      False
+SMC06 122 209   2  26     1541     1514      True  2.6189      False
+SMC07 140 276  17  28     4070     2214      True -0.3910      False
+SMC08 150 289   8  34     2089     1620      True  1.2130      False
+SMC09 204 368  19  33     3789     1154      True -0.0786      False
+SMC10 398 587  30  67     2200     1987      True  0.9499      False
+n_pairs_included=8 excluded=['SMC03', 'SMC05'] n_used=8 zero_both=0 zero_one=0 positive=5 ties=False
+p (scipy exact) = 0.382812; p_min_attainable = 0.0078125
+HL = 0.423333; exact Walsh CI [-0.232427, 1.366983] level 0.960938
+precision-weighted = 0.324861; GLM(FE, X2) beta = 0.409510 [0.303035, 0.515985] converged=True
+
+=== R7: ['Regulatory T cells'] / T cells (usable parent = compartment minus ['Epithelial cells', 'Unknown', 'Unspecified Plasma'])
+ pair  kt   Nt  kn  Nn  total_t  total_n  included      d  zero_both
+SMC01 239 1079  20 866     2791     2435      True 2.4652      False
+SMC02 140  464  13 399     1689     1316      True 2.5174      False
+SMC03  70  383   6 451     2123     1262      True 2.7352      False
+SMC04 131  452   6 529     1841     1788      True 3.4947      False
+SMC05  54  505   9 483      660     1114      True 1.7966      False
+SMC06 439  541  30 892     1541     1514      True 4.7979      False
+SMC07 264 2159  22 957     4070     2214      True 1.7582      False
+SMC08  84  803  18 697     2089     1620      True 1.4618      False
+SMC09 218 1433  16 396     3789     1154      True 1.4220      False
+SMC10 260  744  14 595     2200     1987      True 3.0709      False
+n_pairs_included=10 excluded=[] n_used=10 zero_both=0 zero_one=0 positive=10 ties=False
+p (scipy exact) = 0.00195312; p_min_attainable = 0.00195312
+HL = 2.465242; exact Walsh CI [1.777382, 3.282846] level 0.951172
+precision-weighted = 2.598673; GLM(FE, X2) beta = 3.075853 [3.031811, 3.119896] converged=True
+
+=== BH over m = 8 (composition p recomputed; expression/correlation p from the scorecard)
+       p_family  q_recomputed  q_scorecard
+R1   0.00390625       0.00625      0.00625
+R4     0.382812      0.382812     0.382812
+R7   0.00195312    0.00390625   0.00390625
+R3  1.45123e-34   1.16098e-33  1.16098e-33
+R5b 4.15154e-32   1.66061e-31  1.66061e-31
+R9  2.96076e-24   7.89535e-24  7.89535e-24
+R10   0.0122988     0.0163984    0.0163984
+R11    0.181082      0.206951     0.206951
+
+=== comparison with deviation_A3_scorecard.tsv (SMC)
+R1   n_pairs_total        mine=9 scorecard=9 OK
+R1   n_pairs_used         mine=9 scorecard=9 OK
+R1   n_concordant_pairs   mine=9 scorecard=9 OK
+R1   p_exact              mine=0.00390625 scorecard=0.00390625 OK
+R1   effect               mine=5.0728171 scorecard=5.0728171 OK
+R1   ci_low               mine=4.0181734 scorecard=4.0181734 OK
+R1   ci_high              mine=5.9888795 scorecard=5.9888795 OK
+R1   ci_level_exact       mine=0.9609375 scorecard=0.9609375 OK
+R1   effect_weighted      mine=4.8614477 scorecard=4.8614477 OK
+R1   effect_count_model   mine=5.6751719 scorecard=5.6751719 OK
+R1   ci_low_count         mine=5.6063932 scorecard=5.6063932 OK
+R1   ci_high_count        mine=5.7439506 scorecard=5.7439506 OK
+R1   p_min_attainable     mine=0.00390625 scorecard=0.00390625 OK
+R4   n_pairs_total        mine=8 scorecard=8 OK
+R4   n_pairs_used         mine=8 scorecard=8 OK
+R4   n_concordant_pairs   mine=5 scorecard=5 OK
+R4   p_exact              mine=0.3828125 scorecard=0.3828125 OK
+R4   effect               mine=0.4233326 scorecard=0.4233326 OK
+R4   ci_low               mine=-0.23242651 scorecard=-0.23242651 OK
+R4   ci_high              mine=1.3669828 scorecard=1.3669828 OK
+R4   ci_level_exact       mine=0.9609375 scorecard=0.9609375 OK
+R4   effect_weighted      mine=0.32486083 scorecard=0.32486083 OK
+R4   effect_count_model   mine=0.40951021 scorecard=0.40951021 OK
+R4   ci_low_count         mine=0.30303502 scorecard=0.30303502 OK
+R4   ci_high_count        mine=0.51598541 scorecard=0.51598541 OK
+R4   p_min_attainable     mine=0.0078125 scorecard=0.0078125 OK
+R7   n_pairs_total        mine=10 scorecard=10 OK
+R7   n_pairs_used         mine=10 scorecard=10 OK
+R7   n_concordant_pairs   mine=10 scorecard=10 OK
+R7   p_exact              mine=0.001953125 scorecard=0.001953125 OK
+R7   effect               mine=2.4652418 scorecard=2.4652418 OK
+R7   ci_low               mine=1.7773822 scorecard=1.7773822 OK
+R7   ci_high              mine=3.282846 scorecard=3.282846 OK
+R7   ci_level_exact       mine=0.95117188 scorecard=0.95117188 OK
+R7   effect_weighted      mine=2.598673 scorecard=2.598673 OK
+R7   effect_count_model   mine=3.0758533 scorecard=3.0758533 OK
+R7   ci_low_count         mine=3.0318108 scorecard=3.0318108 OK
+R7   ci_high_count        mine=3.1198957 scorecard=3.1198957 OK
+R7   p_min_attainable     mine=0.001953125 scorecard=0.001953125 OK
+
+MISMATCHES: 0

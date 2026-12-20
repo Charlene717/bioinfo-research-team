@@ -1,0 +1,48 @@
+2026-12-19 10:11:09 INFO === 23_aim2_expression started (UTC 2026-12-19T10:11:09Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:11:10 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 10:11:10 INFO === KUL3 primary contrast: tumour_vs_normal ===
+2026-12-19 10:11:10 INFO [R3/all_stromal|tumour_vs_normal] Cell_type Stromal cells: 5 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 10:11:39 INFO [R5b/all_myeloid|tumour_vs_normal] Cell_type Myeloids: 4 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 10:11:53 INFO [R9/cd8_t_cells|tumour_vs_normal] Cell_subtype CD8+ T cells: 2 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 10:11:53 INFO [R9/all_t_cells|tumour_vs_normal] Cell_type T cells: 4 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 10:12:03 INFO [R9/all_t_minus_treg|tumour_vs_normal] pooled T_cells_minus_Tregs: 4 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 10:12:12 INFO === KUL3 secondary contrast: border_vs_normal ===
+2026-12-19 10:12:12 INFO [R3/all_stromal|border_vs_normal] Cell_type Stromal cells: 6 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 10:12:39 INFO [R5b/all_myeloid|border_vs_normal] Cell_type Myeloids: 5 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 10:12:55 INFO [R9/cd8_t_cells|border_vs_normal] Cell_subtype CD8+ T cells: 3 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 10:12:58 INFO [R9/all_t_cells|border_vs_normal] Cell_type T cells: 5 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 10:13:13 INFO [R9/all_t_minus_treg|border_vs_normal] pooled T_cells_minus_Tregs: 5 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 10:13:26 INFO wrote aim2_expression_targets.tsv (10 target-version-contrast rows)
+2026-12-19 10:13:26 INFO 23_aim2_expression finished for KUL3
+2026-12-19 11:33:15 INFO === 23_aim2_expression started (UTC 2026-12-19T11:33:15Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:33:15 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:33:15 INFO === KUL3 primary contrast: tumour_vs_normal ===
+2026-12-19 11:33:15 INFO [R3/all_stromal|tumour_vs_normal] Cell_type Stromal cells: 5 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 11:33:41 INFO [R5b/all_myeloid|tumour_vs_normal] Cell_type Myeloids: 4 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 11:33:53 INFO [R9/cd8_t_cells|tumour_vs_normal] Cell_subtype CD8+ T cells: 2 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 11:33:54 INFO [R9/all_t_cells|tumour_vs_normal] Cell_type T cells: 4 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 11:34:05 INFO [R9/all_t_minus_treg|tumour_vs_normal] pooled T_cells_minus_Tregs: 4 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 11:34:13 INFO === KUL3 secondary contrast: border_vs_normal ===
+2026-12-19 11:34:13 INFO [R3/all_stromal|border_vs_normal] Cell_type Stromal cells: 6 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 11:34:39 INFO [R5b/all_myeloid|border_vs_normal] Cell_type Myeloids: 5 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 11:34:54 INFO [R9/cd8_t_cells|border_vs_normal] Cell_subtype CD8+ T cells: 3 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 11:34:56 INFO [R9/all_t_cells|border_vs_normal] Cell_type T cells: 5 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 11:35:11 INFO [R9/all_t_minus_treg|border_vs_normal] pooled T_cells_minus_Tregs: 5 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 11:35:24 INFO wrote aim2_expression_targets.tsv (10 target-version-contrast rows)
+2026-12-19 11:35:24 INFO 23_aim2_expression finished for KUL3
+2026-12-19 12:07:19 INFO === 23_aim2_expression started (UTC 2026-12-19T12:07:19Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:07:19 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:07:19 INFO === KUL3 primary contrast: tumour_vs_normal ===
+2026-12-19 12:07:19 INFO [R3/all_stromal|tumour_vs_normal] Cell_type Stromal cells: 5 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:07:52 INFO [R5b/all_myeloid|tumour_vs_normal] Cell_type Myeloids: 4 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:08:05 INFO [R9/cd8_t_cells|tumour_vs_normal] Cell_subtype CD8+ T cells: 2 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:08:05 INFO [R9/all_t_cells|tumour_vs_normal] Cell_type T cells: 4 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:08:15 INFO [R9/all_t_minus_treg|tumour_vs_normal] pooled T_cells_minus_Tregs: 4 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:08:26 INFO === KUL3 secondary contrast: border_vs_normal ===
+2026-12-19 12:08:26 INFO [R3/all_stromal|border_vs_normal] Cell_type Stromal cells: 6 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:08:51 INFO [R5b/all_myeloid|border_vs_normal] Cell_type Myeloids: 5 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:09:07 INFO [R9/cd8_t_cells|border_vs_normal] Cell_subtype CD8+ T cells: 3 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:09:10 INFO [R9/all_t_cells|border_vs_normal] Cell_type T cells: 5 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:09:25 INFO [R9/all_t_minus_treg|border_vs_normal] pooled T_cells_minus_Tregs: 5 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:09:39 INFO wrote aim2_expression_targets.tsv (10 target-version-contrast rows)
+2026-12-19 12:09:39 INFO 23_aim2_expression finished for KUL3

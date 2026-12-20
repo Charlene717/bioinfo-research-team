@@ -16,7 +16,7 @@ data/reference/       genomes/annotations, pinned releases
 data/README.md        provenance of every dataset (accession, date, checksum, licence, exclusions)
 docs/                 study-plan.md, analysis-conventions.md, domain-brief.md, domain-review.md, reproducibility-report.md
 docs/stats-audit/     plan-round-N.md (plan audits), round-N.md (results audits) — earlier rounds are never edited
-refs/                 literature-review.md, references.bib (verified only), search-log.md; partial/ for parallel scouts
+refs/                 literature-review.md, references.bib (verified only), search-log.md; partial/ for parallel scouts; fulltext/ (PDFs, not in git) + fulltext/NEEDED.md
 workflow/             Snakefile / Nextflow, envs/
 analysis/             numbered scripts 01_… that produce results/ non-interactively
 results/tables/       full statistics tables (tsv) — the only source of numbers for figures and text
@@ -40,7 +40,7 @@ tools/                check-gates.sh, raw-manifest.sh, make_trap_data.py (make t
 3. **Pre-specify, then analyse.** `docs/study-plan.md` fixes hypotheses, primary analysis, thresholds, and validation before results are seen; deviations are logged with reasons in the plan's decision log.
 4. **Replicates are samples, not cells/reads.** Sample-level claims use sample-level inference (pseudobulk, mixed models).
 5. **Honest reporting.** Negative results, failed validations, and dropped samples are recorded in the notebook and summary. No causal verbs for correlational findings; wording strength follows `manuscript/claims.md`.
-6. **Citations are verified.** Only keys present in `refs/references.bib` (each resolved against Crossref/PubMed by `literature-scout`) may be cited. Unknown → `[CITATION NEEDED]`.
+6. **Citations are verified.** Only keys present in `refs/references.bib` (each resolved against Crossref/PubMed by `literature-scout`) may be cited. Unknown → `[CITATION NEEDED]`. When the full text of a paper the work depends on cannot be reached, the team asks the PI to download it (`python tools/fetch_fulltext.py --open`; list in `refs/fulltext/NEEDED.md`) before relying on its abstract; anything still taken from an abstract is labelled `abstract-level`.
 7. **Reproducible by a stranger.** Seeds, versions, lockfiles, config, logs; `make all` (or the workflow) regenerates everything from `data/raw/`.
 8. **Ethics and access.** `PROJECT.md` records the data class and IRB/ethics approval before G1. Controlled-access data follow their agreements; local human data are de-identified with coded sample IDs before entering the project; nothing identifying is committed; sample- or patient-level information never goes into web searches or any external service.
 9. **Git hygiene.** Commit small, message in English, never commit data contents, `results/objects/`, secrets (the manifest and sample sheet are committed). Push before ending a session when a remote exists.

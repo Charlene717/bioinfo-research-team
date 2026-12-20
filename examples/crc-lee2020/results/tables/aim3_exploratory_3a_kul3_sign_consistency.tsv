@@ -1,0 +1,4 @@
+cohort	pair	n_core_samples	rho_descriptive	sign	note	evidence_level	deviation
+KUL3	myofibroblast_of_stromal__spp1_of_myeloid	4	0	0	descriptive sign only, n <= 6 (plan §7.6 3a); no p and no interval	exploratory (hypothesis only)	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	myofibroblast_of_stromal__treg_of_t	4	-0.4	-1	descriptive sign only, n <= 6 (plan §7.6 3a); no p and no interval	exploratory (hypothesis only)	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	spp1_of_myeloid__treg_of_t	4	0.8	1	descriptive sign only, n <= 6 (plan §7.6 3a); no p and no interval	exploratory (hypothesis only)	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen

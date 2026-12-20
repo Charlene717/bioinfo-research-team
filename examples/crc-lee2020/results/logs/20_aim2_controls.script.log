@@ -1,0 +1,129 @@
+2026-12-19 10:11:00 INFO === 20_aim2_controls started (UTC 2026-12-19T10:11:00Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:11:00 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 10:11:00 INFO Aim 2 controls: cohort=KUL3 contrasts=['tumour_vs_normal', 'border_vs_normal'] seed=20240101
+2026-12-19 10:11:00 INFO C2 - compartment marker sanity (KUL3) ...
+2026-12-19 10:11:02 INFO C2 KUL3 B cells: 0 rules, 0 failed, pass=True
+2026-12-19 10:11:02 INFO C2 KUL3 Epithelial cells: 3 rules, 0 failed, pass=True
+2026-12-19 10:11:02 INFO C2 KUL3 Mast cells: 0 rules, 0 failed, pass=True
+2026-12-19 10:11:02 INFO C2 KUL3 Myeloids: 4 rules, 0 failed, pass=True
+2026-12-19 10:11:02 INFO C2 KUL3 Stromal cells: 3 rules, 0 failed, pass=True
+2026-12-19 10:11:02 INFO C2 KUL3 T cells: 4 rules, 0 failed, pass=True
+2026-12-19 10:11:02 INFO wrote c2_marker_sanity_KUL3.tsv (14 rows)
+2026-12-19 10:11:02 INFO wrote c2_summary_KUL3.tsv (6 rows)
+2026-12-19 10:11:02 INFO C3 - ambient / purity annex (KUL3) ...
+2026-12-19 10:11:02 INFO C3 KUL3 Myofibroblasts: 10 evaluable samples, 0 failing, pass=True
+2026-12-19 10:11:02 INFO C3 KUL3 SPP1+: 6 evaluable samples, 0 failing, pass=True
+2026-12-19 10:11:02 INFO C3 KUL3 Regulatory T cells: 8 evaluable samples, 0 failing, pass=True
+2026-12-19 10:11:02 INFO wrote c3_ambient_annex_KUL3.tsv (45 rows)
+2026-12-19 10:11:02 INFO wrote c3_summary_KUL3.tsv (3 rows)
+2026-12-19 10:11:02 INFO C4 - dissociation-stress flag, tumour_vs_normal (non-gating) ...
+2026-12-19 10:11:02 INFO C4 KUL3 Epithelial cells: n_used=5 hl=0.106 flag=False
+2026-12-19 10:11:02 INFO C4 KUL3 Stromal cells: n_used=5 hl=0.221 flag=True
+2026-12-19 10:11:02 INFO C4 KUL3 Myeloids: n_used=4 hl=-0.04 flag=False
+2026-12-19 10:11:02 INFO C4 KUL3 T cells: n_used=4 hl=0.36 flag=True
+2026-12-19 10:11:02 INFO C4 KUL3 ALL: n_used=5 hl=0.642 flag=True
+2026-12-19 10:11:02 INFO C4 - dissociation-stress flag, border_vs_normal (non-gating) ...
+2026-12-19 10:11:03 INFO C4 KUL3 Epithelial cells: n_used=5 hl=0.0988 flag=False
+2026-12-19 10:11:03 INFO C4 KUL3 Stromal cells: n_used=6 hl=-0.0895 flag=False
+2026-12-19 10:11:03 INFO C4 KUL3 Myeloids: n_used=5 hl=-0.291 flag=True
+2026-12-19 10:11:03 INFO C4 KUL3 T cells: n_used=5 hl=-0.113 flag=False
+2026-12-19 10:11:03 INFO C4 KUL3 ALL: n_used=6 hl=0.0749 flag=False
+2026-12-19 10:11:03 INFO wrote c4_stress_per_pair_KUL3.tsv (50 rows)
+2026-12-19 10:11:03 INFO wrote c4_summary_KUL3.tsv (10 rows)
+2026-12-19 10:11:03 INFO C5 - patient coverage (KUL3) ...
+2026-12-19 10:11:03 INFO C5 KUL3 Anti-inflammatory: failing classes 0, pass=True
+2026-12-19 10:11:03 INFO C5 KUL3 CD8+ T cells: failing classes 0, pass=True
+2026-12-19 10:11:03 INFO C5 KUL3 Myofibroblasts: failing classes 0, pass=True
+2026-12-19 10:11:03 INFO C5 KUL3 Pro-inflammatory: failing classes 0, pass=True
+2026-12-19 10:11:03 INFO C5 KUL3 Regulatory T cells: failing classes 0, pass=True
+2026-12-19 10:11:03 INFO C5 KUL3 SPP1+: failing classes 0, pass=True
+2026-12-19 10:11:03 INFO wrote c5_patient_coverage_KUL3.tsv (18 rows)
+2026-12-19 10:11:03 INFO wrote c5_summary_KUL3.tsv (6 rows)
+2026-12-19 10:11:03 INFO wrote controls_status_KUL3.tsv (21 rows)
+2026-12-19 10:11:03 INFO 20_aim2_controls finished for KUL3
+2026-12-19 11:33:07 INFO === 20_aim2_controls started (UTC 2026-12-19T11:33:07Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:33:07 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:33:07 INFO Aim 2 controls: cohort=KUL3 contrasts=['tumour_vs_normal', 'border_vs_normal'] seed=20240101
+2026-12-19 11:33:07 INFO C2 - compartment marker sanity (KUL3) ...
+2026-12-19 11:33:09 INFO C2 KUL3 B cells: 0 rules, 0 failed, pass=True
+2026-12-19 11:33:09 INFO C2 KUL3 Epithelial cells: 3 rules, 0 failed, pass=True
+2026-12-19 11:33:09 INFO C2 KUL3 Mast cells: 0 rules, 0 failed, pass=True
+2026-12-19 11:33:09 INFO C2 KUL3 Myeloids: 4 rules, 0 failed, pass=True
+2026-12-19 11:33:09 INFO C2 KUL3 Stromal cells: 3 rules, 0 failed, pass=True
+2026-12-19 11:33:09 INFO C2 KUL3 T cells: 4 rules, 0 failed, pass=True
+2026-12-19 11:33:09 INFO wrote c2_marker_sanity_KUL3.tsv (14 rows)
+2026-12-19 11:33:09 INFO wrote c2_summary_KUL3.tsv (6 rows)
+2026-12-19 11:33:09 INFO C3 - ambient / purity annex (KUL3) ...
+2026-12-19 11:33:09 INFO C3 KUL3 Myofibroblasts: 10 evaluable samples, 0 failing, pass=True
+2026-12-19 11:33:09 INFO C3 KUL3 SPP1+: 6 evaluable samples, 0 failing, pass=True
+2026-12-19 11:33:09 INFO C3 KUL3 Regulatory T cells: 8 evaluable samples, 0 failing, pass=True
+2026-12-19 11:33:09 INFO wrote c3_ambient_annex_KUL3.tsv (45 rows)
+2026-12-19 11:33:09 INFO wrote c3_summary_KUL3.tsv (3 rows)
+2026-12-19 11:33:09 INFO C4 - dissociation-stress flag, tumour_vs_normal (non-gating) ...
+2026-12-19 11:33:09 INFO C4 KUL3 Epithelial cells: n_used=5 hl=0.106 flag=False
+2026-12-19 11:33:09 INFO C4 KUL3 Stromal cells: n_used=5 hl=0.221 flag=True
+2026-12-19 11:33:09 INFO C4 KUL3 Myeloids: n_used=4 hl=-0.04 flag=False
+2026-12-19 11:33:09 INFO C4 KUL3 T cells: n_used=4 hl=0.36 flag=True
+2026-12-19 11:33:09 INFO C4 KUL3 ALL: n_used=5 hl=0.642 flag=True
+2026-12-19 11:33:09 INFO C4 - dissociation-stress flag, border_vs_normal (non-gating) ...
+2026-12-19 11:33:09 INFO C4 KUL3 Epithelial cells: n_used=5 hl=0.0988 flag=False
+2026-12-19 11:33:09 INFO C4 KUL3 Stromal cells: n_used=6 hl=-0.0895 flag=False
+2026-12-19 11:33:09 INFO C4 KUL3 Myeloids: n_used=5 hl=-0.291 flag=True
+2026-12-19 11:33:09 INFO C4 KUL3 T cells: n_used=5 hl=-0.113 flag=False
+2026-12-19 11:33:09 INFO C4 KUL3 ALL: n_used=6 hl=0.0749 flag=False
+2026-12-19 11:33:09 INFO wrote c4_stress_per_pair_KUL3.tsv (50 rows)
+2026-12-19 11:33:09 INFO wrote c4_summary_KUL3.tsv (10 rows)
+2026-12-19 11:33:09 INFO C5 - patient coverage (KUL3) ...
+2026-12-19 11:33:09 INFO C5 KUL3 Anti-inflammatory: failing classes 0, pass=True
+2026-12-19 11:33:09 INFO C5 KUL3 CD8+ T cells: failing classes 0, pass=True
+2026-12-19 11:33:09 INFO C5 KUL3 Myofibroblasts: failing classes 0, pass=True
+2026-12-19 11:33:09 INFO C5 KUL3 Pro-inflammatory: failing classes 0, pass=True
+2026-12-19 11:33:09 INFO C5 KUL3 Regulatory T cells: failing classes 0, pass=True
+2026-12-19 11:33:09 INFO C5 KUL3 SPP1+: failing classes 0, pass=True
+2026-12-19 11:33:09 INFO wrote c5_patient_coverage_KUL3.tsv (18 rows)
+2026-12-19 11:33:09 INFO wrote c5_summary_KUL3.tsv (6 rows)
+2026-12-19 11:33:09 INFO wrote controls_status_KUL3.tsv (21 rows)
+2026-12-19 11:33:09 INFO 20_aim2_controls finished for KUL3
+2026-12-19 12:07:10 INFO === 20_aim2_controls started (UTC 2026-12-19T12:07:10Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:07:10 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:07:10 INFO Aim 2 controls: cohort=KUL3 contrasts=['tumour_vs_normal', 'border_vs_normal'] seed=20240101
+2026-12-19 12:07:10 INFO C2 - compartment marker sanity (KUL3) ...
+2026-12-19 12:07:12 INFO C2 KUL3 B cells: 0 rules, 0 failed, pass=True
+2026-12-19 12:07:12 INFO C2 KUL3 Epithelial cells: 3 rules, 0 failed, pass=True
+2026-12-19 12:07:12 INFO C2 KUL3 Mast cells: 0 rules, 0 failed, pass=True
+2026-12-19 12:07:12 INFO C2 KUL3 Myeloids: 4 rules, 0 failed, pass=True
+2026-12-19 12:07:12 INFO C2 KUL3 Stromal cells: 3 rules, 0 failed, pass=True
+2026-12-19 12:07:12 INFO C2 KUL3 T cells: 4 rules, 0 failed, pass=True
+2026-12-19 12:07:12 INFO wrote c2_marker_sanity_KUL3.tsv (14 rows)
+2026-12-19 12:07:12 INFO wrote c2_summary_KUL3.tsv (6 rows)
+2026-12-19 12:07:12 INFO C3 - ambient / purity annex (KUL3) ...
+2026-12-19 12:07:12 INFO C3 KUL3 Myofibroblasts: 10 evaluable samples, 0 failing, pass=True
+2026-12-19 12:07:12 INFO C3 KUL3 SPP1+: 6 evaluable samples, 0 failing, pass=True
+2026-12-19 12:07:12 INFO C3 KUL3 Regulatory T cells: 8 evaluable samples, 0 failing, pass=True
+2026-12-19 12:07:12 INFO wrote c3_ambient_annex_KUL3.tsv (45 rows)
+2026-12-19 12:07:12 INFO wrote c3_summary_KUL3.tsv (3 rows)
+2026-12-19 12:07:12 INFO C4 - dissociation-stress flag, tumour_vs_normal (non-gating) ...
+2026-12-19 12:07:12 INFO C4 KUL3 Epithelial cells: n_used=5 hl=0.106 flag=False
+2026-12-19 12:07:12 INFO C4 KUL3 Stromal cells: n_used=5 hl=0.221 flag=True
+2026-12-19 12:07:12 INFO C4 KUL3 Myeloids: n_used=4 hl=-0.04 flag=False
+2026-12-19 12:07:12 INFO C4 KUL3 T cells: n_used=4 hl=0.36 flag=True
+2026-12-19 12:07:12 INFO C4 KUL3 ALL: n_used=5 hl=0.642 flag=True
+2026-12-19 12:07:12 INFO C4 - dissociation-stress flag, border_vs_normal (non-gating) ...
+2026-12-19 12:07:12 INFO C4 KUL3 Epithelial cells: n_used=5 hl=0.0988 flag=False
+2026-12-19 12:07:12 INFO C4 KUL3 Stromal cells: n_used=6 hl=-0.0895 flag=False
+2026-12-19 12:07:12 INFO C4 KUL3 Myeloids: n_used=5 hl=-0.291 flag=True
+2026-12-19 12:07:12 INFO C4 KUL3 T cells: n_used=5 hl=-0.113 flag=False
+2026-12-19 12:07:12 INFO C4 KUL3 ALL: n_used=6 hl=0.0749 flag=False
+2026-12-19 12:07:12 INFO wrote c4_stress_per_pair_KUL3.tsv (50 rows)
+2026-12-19 12:07:12 INFO wrote c4_summary_KUL3.tsv (10 rows)
+2026-12-19 12:07:12 INFO C5 - patient coverage (KUL3) ...
+2026-12-19 12:07:12 INFO C5 KUL3 Anti-inflammatory: failing classes 0, pass=True
+2026-12-19 12:07:12 INFO C5 KUL3 CD8+ T cells: failing classes 0, pass=True
+2026-12-19 12:07:12 INFO C5 KUL3 Myofibroblasts: failing classes 0, pass=True
+2026-12-19 12:07:12 INFO C5 KUL3 Pro-inflammatory: failing classes 0, pass=True
+2026-12-19 12:07:12 INFO C5 KUL3 Regulatory T cells: failing classes 0, pass=True
+2026-12-19 12:07:12 INFO C5 KUL3 SPP1+: failing classes 0, pass=True
+2026-12-19 12:07:12 INFO wrote c5_patient_coverage_KUL3.tsv (18 rows)
+2026-12-19 12:07:12 INFO wrote c5_summary_KUL3.tsv (6 rows)
+2026-12-19 12:07:12 INFO wrote controls_status_KUL3.tsv (21 rows)
+2026-12-19 12:07:12 INFO 20_aim2_controls finished for KUL3

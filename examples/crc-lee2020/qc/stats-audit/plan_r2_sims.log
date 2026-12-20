@@ -1,0 +1,19 @@
+Part A -- C4 pass probability (n = 10 pairs, 23-gene set, 2000 reps per row)
+rho  delta  P(pass, round-2 rule: |CI bound|<0.25 & sign<=7)  P(pass, |HL|<0.5 & sign<=7)  median CI width (z)
+0.05   0.0     0.067     0.893    0.57
+0.05   0.5     0.049     0.795    0.57
+0.05   1.0     0.013     0.574    0.57
+0.20   0.0     0.001     0.884    0.96
+0.20   0.5     0.001     0.741    0.95
+0.20   1.0     0.000     0.424    0.94
+0.40   0.0     0.000     0.858    1.32
+0.40   0.5     0.000     0.633    1.30
+0.40   1.0     0.000     0.272    1.25
+0.60   0.0     0.000     0.788    1.59
+0.60   0.5     0.000     0.597    1.58
+0.60   1.0     0.000     0.203    1.49
+
+Part B -- count-model behaviour, R4-like data (10 pairs, N_normal ~ max(Pois(37),20), N_tumour ~ Pois(300))
+literature effect 0.68% -> 11.6%     fixed-effects quasi-binomial usable: 0.945 | Bayes GLMM finite: 1.000 | MH OR finite: 0.945 | all normals k=0: 0.055
+1-logit shift from 5%                fixed-effects quasi-binomial usable: 1.000 | Bayes GLMM finite: 1.000 | MH OR finite: 1.000 | all normals k=0: 0.000
+null, 5% both                        fixed-effects quasi-binomial usable: 1.000 | Bayes GLMM finite: 1.000 | MH OR finite: 1.000 | all normals k=0: 0.000

@@ -1,0 +1,21 @@
+2026-12-19 10:10:50 INFO === 15_aim1_correlation started (UTC 2026-12-19T10:10:50Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:10:50 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 10:10:53 INFO R11 FAP gate: statistic=FAP log1p-CP10K n_pass=6 of n_both=6 -> 3*n_pass >= 2*n_both is True
+2026-12-19 10:10:55 INFO [R10|SMC] rho=0.5748 p_perm=0.012299 n_used=19/23 (b=122)
+2026-12-19 10:10:57 INFO [R11|SMC] rho=0.3168 p_perm=0.18108 n_used=19/23 (b=1810)
+2026-12-19 10:10:57 INFO wrote aim1_correlation_targets.tsv (2 rows), per-tumour fractions for 23 tumours
+2026-12-19 10:10:57 INFO 15_aim1_correlation finished for SMC
+2026-12-19 11:32:47 INFO === 15_aim1_correlation started (UTC 2026-12-19T11:32:47Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:32:47 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:32:48 INFO R11 FAP gate: statistic=FAP log1p-CP10K n_pass=6 of n_both=6 -> 3*n_pass >= 2*n_both is True
+2026-12-19 11:32:50 INFO [R10|SMC] rho=0.5748 p_perm=0.012299 n_used=19/23 (b=122)
+2026-12-19 11:32:52 INFO [R11|SMC] rho=0.3168 p_perm=0.18108 n_used=19/23 (b=1810)
+2026-12-19 11:32:52 INFO wrote aim1_correlation_targets.tsv (2 rows), per-tumour fractions for 23 tumours
+2026-12-19 11:32:52 INFO 15_aim1_correlation finished for SMC
+2026-12-19 12:06:46 INFO === 15_aim1_correlation started (UTC 2026-12-19T12:06:46Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:06:46 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:06:48 INFO R11 FAP gate: statistic=FAP log1p-CP10K n_pass=6 of n_both=6 -> 3*n_pass >= 2*n_both is True
+2026-12-19 12:06:50 INFO [R10|SMC] rho=0.5748 p_perm=0.012299 n_used=19/23 (b=122)
+2026-12-19 12:06:53 INFO [R11|SMC] rho=0.3168 p_perm=0.18108 n_used=19/23 (b=1810)
+2026-12-19 12:06:53 INFO wrote aim1_correlation_targets.tsv (2 rows), per-tumour fractions for 23 tumours
+2026-12-19 12:06:53 INFO 15_aim1_correlation finished for SMC

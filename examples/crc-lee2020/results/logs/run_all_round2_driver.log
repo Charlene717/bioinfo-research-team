@@ -1,0 +1,521 @@
+== -m pytest -q tests tests_aim3 --deselect tests/test_baseline.py -> exit 0 in 20s
+........................................................................ [ 30%]
+........................................................................ [ 61%]
+........................................................................ [ 92%]
+..................                                                       [100%]
+234 passed, 109 deselected in 16.88s
+
+STDERR:
+
+== analysis/10_aim1_controls_c2_c6.py --force -> exit 4 in 5s
+2026-12-19 12:02:58 INFO === 10_aim1_controls_c2_c6 started (UTC 2026-12-19T12:02:58Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:02:58 INFO Aim 1 controls: cohort=SMC contrast=tumour_vs_normal seed=20240101
+2026-12-19 12:02:58 INFO C2 - compartment marker sanity (SMC) ...
+2026-12-19 12:03:00 INFO C2 SMC B cells: 0 rules, 0 failed, pass=True
+2026-12-19 12:03:00 INFO C2 SMC Epithelial cells: 3 rules, 0 failed, pass=True
+2026-12-19 12:03:00 INFO C2 SMC Mast cells: 0 rules, 0 failed, pass=True
+2026-12-19 12:03:00 INFO C2 SMC Myeloids: 4 rules, 0 failed, pass=True
+2026-12-19 12:03:00 INFO C2 SMC Stromal cells: 3 rules, 0 failed, pass=True
+2026-12-19 12:03:00 INFO C2 SMC T cells: 4 rules, 0 failed, pass=True
+2026-12-19 12:03:00 INFO wrote c2_marker_sanity_SMC.tsv (14 rows)
+2026-12-19 12:03:00 INFO wrote c2_summary_SMC.tsv (6 rows)
+2026-12-19 12:03:00 INFO C3 - ambient / purity annex (SMC) ...
+2026-12-19 12:03:00 INFO C3 SMC Myofibroblasts: 8 evaluable samples, 1 failing, pass=False
+2026-12-19 12:03:00 INFO C3 SMC SPP1+: 21 evaluable samples, 0 failing, pass=True
+2026-12-19 12:03:00 INFO C3 SMC Regulatory T cells: 26 evaluable samples, 0 failing, pass=True
+2026-12-19 12:03:00 INFO wrote c3_ambient_annex_SMC.tsv (94 rows)
+2026-12-19 12:03:00 INFO wrote c3_summary_SMC.tsv (3 rows)
+2026-12-19 12:03:00 INFO C4 - dissociation-stress flag, tumour_vs_normal (non-gating) ...
+2026-12-19 12:03:01 INFO C4 SMC Epithelial cells: n_used=8 hl=-0.623 flag=True
+2026-12-19 12:03:01 INFO C4 SMC Stromal cells: n_used=9 hl=-1.04 flag=True
+2026-12-19 12:03:01 INFO C4 SMC Myeloids: n_used=9 hl=0.362 flag=False
+2026-12-19 12:03:01 INFO C4 SMC T cells: n_used=10 hl=-0.476 flag=True
+2026-12-19 12:03:01 INFO C4 SMC ALL: n_used=10 hl=-0.641 flag=True
+2026-12-19 12:03:01 INFO wrote c4_stress_per_pair_SMC.tsv (46 rows)
+2026-12-19 12:03:01 INFO wrote c4_summary_SMC.tsv (5 rows)
+2026-12-19 12:03:01 INFO C5 - patient coverage (SMC) ...
+2026-12-19 12:03:01 INFO C5 SMC Anti-inflammatory: failing classes 2, pass=False
+2026-12-19 12:03:01 INFO C5 SMC CD8+ T cells: failing classes 0, pass=True
+2026-12-19 12:03:01 INFO C5 SMC Myofibroblasts: failing classes 0, pass=True
+2026-12-19 12:03:01 INFO C5 SMC Pro-inflammatory: failing classes 0, pass=True
+2026-12-19 12:03:01 INFO C5 SMC Regulatory T cells: failing classes 0, pass=True
+2026-12-19 12:03:01 INFO C5 SMC SPP1+: failing classes 0, pass=True
+2026-12-19 12:03:01 INFO wrote c5_patient_coverage_SMC.tsv (12 rows)
+2026-12-19 12:03:01 INFO wrote c5_summary_SMC.tsv (6 rows)
+2026-12-19 12:03:01 INFO C6 - terminal colonocyte differentiation, STOP gate (SMC) ...
+2026-12-19 12:03:01 INFO C6 SMC: n_used=8 n_pairs_down=8 rule=n_used < 10 -> n_pairs_down >= ceil(0.8 * n_used) = 7 and n_used >= 9 pass=False
+2026-12-19 12:03:01 INFO C6 SMC amendment 3 (post-data): one-sided sign p = 0.0039062; amendment 3: n_used >= 8 and n_pairs_down >= ceil(0.8 * n_used) = 7 and one-sided sign p <= 0.0547 -> pass=True
+2026-12-19 12:03:01 INFO wrote c6_colonocyte_SMC.tsv (8 rows)
+2026-12-19 12:03:01 INFO wrote c6_summary_SMC.tsv (1 rows)
+2026-12-19 12:03:01 INFO wrote controls_status_SMC.tsv (21 rows)
+2026-12-19 12:03:01 WARNING C6 FAILED the frozen rule: the PRE-REGISTERED result is a STOP (no verdict issued). The post-data amendment-3 rule passes (one-sided sign p = 0.0039062), so a labelled deviation analysis is permitted (exit code 4).
+
+STDERR:
+
+== analysis/11_aim1_controls_c7_descriptive.py --force -> exit 0 in 61s
+2026-12-19 12:03:02 INFO === 11_aim1_controls_c7_descriptive started (UTC 2026-12-19T12:03:02Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:03:02 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:03:02 INFO C7 - arm deviation over 70723 mapped genes ...
+2026-12-19 12:04:02 INFO C7 SMC: 17 of 22 evaluable tumour samples show the expected pattern -> True
+2026-12-19 12:04:02 INFO descriptive control tip_like_ec_fraction: n_used=6 HL=-1.4 p=0.03125
+2026-12-19 12:04:02 INFO descriptive control igg_iga_plasma_ratio: n_used=7 HL=7.26 p=0.01562
+2026-12-19 12:04:02 INFO wrote descriptive_positive_controls_SMC.tsv (22 rows)
+2026-12-19 12:04:02 INFO 11_aim1_controls_c7_descriptive finished for SMC
+
+STDERR:
+
+== analysis/12_aim1_composition.py --force -> exit 0 in 4s
+2026-12-19 12:04:03 INFO === 12_aim1_composition started (UTC 2026-12-19T12:04:03Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:04:03 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:04:04 INFO [R1|tumour_vs_normal] Myofibroblasts / Stromal cells; labels present: ['Myofibroblasts']
+2026-12-19 12:04:04 INFO [R1|tumour_vs_normal] primary: n_pairs=9 n_used=9 zero_both=0 HL=5.073 CI=(4.018, 5.989) p=0.0039062 count_model=glm_fixed
+2026-12-19 12:04:04 INFO [R4|tumour_vs_normal] SPP1++SPP1+A+SPP1+B / Myeloids; labels present: ['SPP1+']
+2026-12-19 12:04:04 INFO [R4|tumour_vs_normal] primary: n_pairs=8 n_used=8 zero_both=0 HL=0.4233 CI=(-0.2324, 1.367) p=0.38281 count_model=glm_fixed
+2026-12-19 12:04:05 INFO [R7|tumour_vs_normal] Regulatory T cells / T cells; labels present: ['Regulatory T cells']
+2026-12-19 12:04:05 INFO [R7|tumour_vs_normal] primary: n_pairs=10 n_used=10 zero_both=0 HL=2.465 CI=(1.777, 3.283) p=0.0019531 count_model=glm_fixed
+2026-12-19 12:04:06 INFO wrote aim1_composition_estimates.tsv (21 rows) and aim1_composition_per_patient.tsv (90 pair rows)
+2026-12-19 12:04:06 INFO 12_aim1_composition finished for SMC
+
+STDERR:
+
+== analysis/13_aim1_annotation_sanity.py --force -> exit 0 in 28s
+2026-12-19 12:04:07 INFO === 13_aim1_annotation_sanity started (UTC 2026-12-19T12:04:07Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:04:07 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:04:07 INFO annotation sanity on 20 samples of 10 patients (SMC, tumour_vs_normal)
+2026-12-19 12:04:34 INFO wrote aim1_annotation_sanity_summary.tsv (3 targets)
+2026-12-19 12:04:34 INFO [R2] set_rule_met=False against=False supporting=4/10 complete_pairs=5
+2026-12-19 12:04:34 INFO [R5a] set_rule_met=False against=False supporting=7/10 complete_pairs=nan
+2026-12-19 12:04:34 INFO [R8] set_rule_met=True against=False supporting=nan/10 complete_pairs=13
+2026-12-19 12:04:34 INFO 13_aim1_annotation_sanity finished for SMC
+
+STDERR:
+/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/de45ac537a86d69027e36aea3f73f3066fd9482544c8a213faddfcc330661cbe/lib/python3.13/site-packages/pydeseq2/dds.py:754: UserWarning: The dispersion trend curve fitting did not converge. Switching to a mean-based dispersion trend.
+  self._fit_parametric_dispersion_trend(vst)
+
+== analysis/14_aim1_expression.py --force -> exit 0 in 130s
+2026-12-19 12:04:36 INFO === 14_aim1_expression started (UTC 2026-12-19T12:04:36Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:04:36 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:04:36 INFO [R3/all_stromal|tumour_vs_normal] Cell_type Stromal cells: 9 of 10 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:05:11 INFO [R5b/all_myeloid|tumour_vs_normal] Cell_type Myeloids: 9 of 10 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:05:35 INFO [R9/cd8_t_cells|tumour_vs_normal] Cell_subtype CD8+ T cells: 10 of 10 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:05:53 INFO [R9/all_t_cells|tumour_vs_normal] Cell_type T cells: 10 of 10 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:06:20 INFO [R9/all_t_minus_treg|tumour_vs_normal] pooled T_cells_minus_Tregs: 10 of 10 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:06:44 INFO wrote aim1_expression_targets.tsv (5 target-version rows), per-gene (69 rows)
+2026-12-19 12:06:44 INFO R9 decomposition (median share over pairs):
+       share_composition  share_within
+gene                                  
+CTLA4           0.640110      0.359890
+PDCD1           0.349549      0.650451
+TIGIT           0.529450      0.470550
+2026-12-19 12:06:44 INFO 14_aim1_expression finished for SMC
+
+STDERR:
+/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/de45ac537a86d69027e36aea3f73f3066fd9482544c8a213faddfcc330661cbe/lib/python3.13/site-packages/pydeseq2/dds.py:754: UserWarning: The dispersion trend curve fitting did not converge. Switching to a mean-based dispersion trend.
+  self._fit_parametric_dispersion_trend(vst)
+
+== analysis/15_aim1_correlation.py --force -> exit 0 in 8s
+2026-12-19 12:06:46 INFO === 15_aim1_correlation started (UTC 2026-12-19T12:06:46Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:06:46 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:06:48 INFO R11 FAP gate: statistic=FAP log1p-CP10K n_pass=6 of n_both=6 -> 3*n_pass >= 2*n_both is True
+2026-12-19 12:06:50 INFO [R10|SMC] rho=0.5748 p_perm=0.012299 n_used=19/23 (b=122)
+2026-12-19 12:06:53 INFO [R11|SMC] rho=0.3168 p_perm=0.18108 n_used=19/23 (b=1810)
+2026-12-19 12:06:53 INFO wrote aim1_correlation_targets.tsv (2 rows), per-tumour fractions for 23 tumours
+2026-12-19 12:06:53 INFO 15_aim1_correlation finished for SMC
+
+STDERR:
+
+== analysis/16_aim1_posthoc_annex.py --force -> exit 0 in 14s
+2026-12-19 12:06:54 INFO === 16_aim1_posthoc_annex started (UTC 2026-12-19T12:06:54Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:06:54 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:06:54 WARNING POST-HOC ANNEX: every row written here is descriptive and nominal and changes no verdict, no consistency label and no control outcome (post hoc (requested by reviewers after results were seen; nominal; changes no verdict))
+2026-12-19 12:06:56 INFO check 1: SPP1 median share of the change attributable to composition: 0.136
+2026-12-19 12:06:57 INFO   SPP1 UMI read for 4000 of 63689 cells
+2026-12-19 12:06:59 INFO   SPP1 UMI read for 24000 of 63689 cells
+2026-12-19 12:06:59 INFO   SPP1 UMI read for 44000 of 63689 cells
+2026-12-19 12:07:00 INFO   SPP1 UMI read for 63689 of 63689 cells
+2026-12-19 12:07:00 INFO check 2: normal-arm SPP1+ cells with zero SPP1 UMI: 153 of 156
+2026-12-19 12:07:00 INFO check 2: 10 pairs available for the restricted re-tabulation
+2026-12-19 12:07:00 INFO check 3: median CP10K of the tip markers in `Tip-like ECs`: 0.84
+2026-12-19 12:07:00 WARNING check 5: not possible with this taxonomy: `CD8+ T cells` is itself a `Cell_subtype` label, so there is no finer author label inside it and no within-CD8 composition term can be computed from these pseudobulks. The all-T decomposition (aim1_r9_decomposition.tsv) is the closest available evidence; a re-clustering of the T-cell compartment (Aim 3d) is what would answer the question (domain review H-3).
+2026-12-19 12:07:07 INFO post-hoc annex wrote: aim1_posthoc_spp1_decomposition.tsv, aim1_posthoc_myeloid_composition.tsv, aim1_posthoc_spp1_positive_cells.tsv, aim1_posthoc_r4_restricted.tsv, aim1_posthoc_ec_markers.tsv, aim1_posthoc_ambient_spp1.tsv, aim1_posthoc_cd8_decomposition.tsv, aim1_posthoc_spp1_excluded_myeloid.tsv, aim1_posthoc_spp1_excluded_per_sample.tsv
+2026-12-19 12:07:07 INFO 16_posthoc_annex finished for SMC
+
+STDERR:
+/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/de45ac537a86d69027e36aea3f73f3066fd9482544c8a213faddfcc330661cbe/lib/python3.13/site-packages/pydeseq2/dds.py:754: UserWarning: The dispersion trend curve fitting did not converge. Switching to a mean-based dispersion trend.
+  self._fit_parametric_dispersion_trend(vst)
+
+== analysis/18_aim1_scorecard.py --force -> exit 0 in 1s
+2026-12-19 12:07:08 INFO === 18_aim1_scorecard started (UTC 2026-12-19T12:07:08Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:07:08 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:07:08 INFO trap gate: trap_status.tsv -> required traps PASSED (proportions, de, de_from_cells, count_model), exit 0, code hash a43c6842be04
+2026-12-19 12:07:08 INFO confirmatory family (m = 8): R1: p=0.003906 q=0.00625, R3: p=1.451e-34 q=1.161e-33, R4: p=0.3828 q=0.3828, R5b: p=4.152e-32 q=1.661e-31, R7: p=0.001953 q=0.003906, R9: p=2.961e-24 q=7.895e-24, R10: p=0.0123 q=0.0164, R11: p=0.1811 q=0.207
+2026-12-19 12:07:09 WARNING deviation analysis: the SMC rows are also written to results/tables/deviation_A3_scorecard.tsv (column verdict_deviation_A3); reproduction_scorecard.tsv holds only the PRE-REGISTERED result 'not issued (C6 STOP)'
+2026-12-19 12:07:09 INFO wrote scorecard_SMC.tsv and reproduction_scorecard.tsv (12 rows)
+2026-12-19 12:07:09 INFO   R1   confirmatory         reproduced                             7.4.1-4-A3
+2026-12-19 12:07:09 INFO   R4   confirmatory         inconclusive (underpowered by design)  7.4.1-2-A3
+2026-12-19 12:07:09 INFO   R7   confirmatory         reproduced                             7.4.1-4-A3
+2026-12-19 12:07:09 INFO   R3   confirmatory         reproduced                             7.4.2-4-A3
+2026-12-19 12:07:09 INFO   R5b  confirmatory         reproduced                             7.4.2-4-A3
+2026-12-19 12:07:09 INFO   R9   confirmatory         reproduced                             7.4.2-4-A3
+2026-12-19 12:07:09 INFO   R10  confirmatory         inconclusive (underpowered by design)  7.4.3-2-A3
+2026-12-19 12:07:09 INFO   R11  confirmatory         inconclusive (underpowered by design)  7.4.3-2-A3
+2026-12-19 12:07:09 INFO   R2   annotation_sanity    label-unclear                          7.4.4-4-A3
+2026-12-19 12:07:09 INFO   R5a  annotation_sanity    label-unclear                          7.4.4-4-A3
+2026-12-19 12:07:09 INFO   R8   annotation_sanity    label-consistent                       7.4.4-2-A3
+2026-12-19 12:07:09 INFO   R6   exploratory          not testable                           7.4.1-1-A3
+2026-12-19 12:07:09 WARNING PRE-REGISTERED count of reproduced confirmatory targets: not issued (C6 STOP). Deviation analysis (A3) count, reportable only beside it and never as a pre-registered reproduction: 5 of 8 (annotation-sanity rows are NOT counted)
+2026-12-19 12:07:09 INFO 18_aim1_scorecard finished
+
+STDERR:
+
+== analysis/19_aim1_summary.py --force -> exit 0 in 0s
+2026-12-19 12:07:09 INFO === 19_aim1_summary started (UTC 2026-12-19T12:07:09Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:07:09 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:07:09 INFO wrote results/summary/aim-1.md (191 lines)
+
+STDERR:
+
+== analysis/20_aim2_controls.py --force -> exit 0 in 3s
+2026-12-19 12:07:10 INFO === 20_aim2_controls started (UTC 2026-12-19T12:07:10Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:07:10 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:07:10 INFO Aim 2 controls: cohort=KUL3 contrasts=['tumour_vs_normal', 'border_vs_normal'] seed=20240101
+2026-12-19 12:07:10 INFO C2 - compartment marker sanity (KUL3) ...
+2026-12-19 12:07:12 INFO C2 KUL3 B cells: 0 rules, 0 failed, pass=True
+2026-12-19 12:07:12 INFO C2 KUL3 Epithelial cells: 3 rules, 0 failed, pass=True
+2026-12-19 12:07:12 INFO C2 KUL3 Mast cells: 0 rules, 0 failed, pass=True
+2026-12-19 12:07:12 INFO C2 KUL3 Myeloids: 4 rules, 0 failed, pass=True
+2026-12-19 12:07:12 INFO C2 KUL3 Stromal cells: 3 rules, 0 failed, pass=True
+2026-12-19 12:07:12 INFO C2 KUL3 T cells: 4 rules, 0 failed, pass=True
+2026-12-19 12:07:12 INFO wrote c2_marker_sanity_KUL3.tsv (14 rows)
+2026-12-19 12:07:12 INFO wrote c2_summary_KUL3.tsv (6 rows)
+2026-12-19 12:07:12 INFO C3 - ambient / purity annex (KUL3) ...
+2026-12-19 12:07:12 INFO C3 KUL3 Myofibroblasts: 10 evaluable samples, 0 failing, pass=True
+2026-12-19 12:07:12 INFO C3 KUL3 SPP1+: 6 evaluable samples, 0 failing, pass=True
+2026-12-19 12:07:12 INFO C3 KUL3 Regulatory T cells: 8 evaluable samples, 0 failing, pass=True
+2026-12-19 12:07:12 INFO wrote c3_ambient_annex_KUL3.tsv (45 rows)
+2026-12-19 12:07:12 INFO wrote c3_summary_KUL3.tsv (3 rows)
+2026-12-19 12:07:12 INFO C4 - dissociation-stress flag, tumour_vs_normal (non-gating) ...
+2026-12-19 12:07:12 INFO C4 KUL3 Epithelial cells: n_used=5 hl=0.106 flag=False
+2026-12-19 12:07:12 INFO C4 KUL3 Stromal cells: n_used=5 hl=0.221 flag=True
+2026-12-19 12:07:12 INFO C4 KUL3 Myeloids: n_used=4 hl=-0.04 flag=False
+2026-12-19 12:07:12 INFO C4 KUL3 T cells: n_used=4 hl=0.36 flag=True
+2026-12-19 12:07:12 INFO C4 KUL3 ALL: n_used=5 hl=0.642 flag=True
+2026-12-19 12:07:12 INFO C4 - dissociation-stress flag, border_vs_normal (non-gating) ...
+2026-12-19 12:07:12 INFO C4 KUL3 Epithelial cells: n_used=5 hl=0.0988 flag=False
+2026-12-19 12:07:12 INFO C4 KUL3 Stromal cells: n_used=6 hl=-0.0895 flag=False
+2026-12-19 12:07:12 INFO C4 KUL3 Myeloids: n_used=5 hl=-0.291 flag=True
+2026-12-19 12:07:12 INFO C4 KUL3 T cells: n_used=5 hl=-0.113 flag=False
+2026-12-19 12:07:12 INFO C4 KUL3 ALL: n_used=6 hl=0.0749 flag=False
+2026-12-19 12:07:12 INFO wrote c4_stress_per_pair_KUL3.tsv (50 rows)
+2026-12-19 12:07:12 INFO wrote c4_summary_KUL3.tsv (10 rows)
+2026-12-19 12:07:12 INFO C5 - patient coverage (KUL3) ...
+2026-12-19 12:07:12 INFO C5 KUL3 Anti-inflammatory: failing classes 0, pass=True
+2026-12-19 12:07:12 INFO C5 KUL3 CD8+ T cells: failing classes 0, pass=True
+2026-12-19 12:07:12 INFO C5 KUL3 Myofibroblasts: failing classes 0, pass=True
+2026-12-19 12:07:12 INFO C5 KUL3 Pro-inflammatory: failing classes 0, pass=True
+2026-12-19 12:07:12 INFO C5 KUL3 Regulatory T cells: failing classes 0, pass=True
+2026-12-19 12:07:12 INFO C5 KUL3 SPP1+: failing classes 0, pass=True
+2026-12-19 12:07:12 INFO wrote c5_patient_coverage_KUL3.tsv (18 rows)
+2026-12-19 12:07:12 INFO wrote c5_summary_KUL3.tsv (6 rows)
+2026-12-19 12:07:12 INFO wrote controls_status_KUL3.tsv (21 rows)
+2026-12-19 12:07:12 INFO 20_aim2_controls finished for KUL3
+
+STDERR:
+
+== analysis/21_aim2_composition.py --force -> exit 0 in 3s
+2026-12-19 12:07:13 INFO === 21_aim2_composition started (UTC 2026-12-19T12:07:13Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:07:13 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:07:13 INFO === KUL3 primary contrast: tumour_vs_normal ===
+2026-12-19 12:07:13 INFO [R1|tumour_vs_normal] Myofibroblasts / Stromal cells; labels present: ['Myofibroblasts']
+2026-12-19 12:07:14 INFO [R1|tumour_vs_normal] primary: n_pairs=5 n_used=5 zero_both=0 HL=3.698 CI=(3.176, 6.784) p=0.0625 count_model=glm_fixed
+2026-12-19 12:07:14 INFO [R4|tumour_vs_normal] SPP1++SPP1+A+SPP1+B / Myeloids; labels present: ['SPP1+A', 'SPP1+B']
+2026-12-19 12:07:14 INFO [R4|tumour_vs_normal] primary: n_pairs=4 n_used=4 zero_both=0 HL=4.09 CI=(2.379, 5.532) p=0.125 count_model=glm_fixed
+2026-12-19 12:07:14 INFO [R7|tumour_vs_normal] Regulatory T cells / T cells; labels present: ['Regulatory T cells']
+2026-12-19 12:07:14 INFO [R7|tumour_vs_normal] primary: n_pairs=4 n_used=4 zero_both=0 HL=3.072 CI=(1.275, 4.998) p=0.125 count_model=glm_fixed
+2026-12-19 12:07:14 INFO === KUL3 secondary contrast: border_vs_normal ===
+2026-12-19 12:07:14 INFO [R1|border_vs_normal] Myofibroblasts / Stromal cells; labels present: ['Myofibroblasts']
+2026-12-19 12:07:14 INFO [R1|border_vs_normal] primary: n_pairs=6 n_used=6 zero_both=0 HL=4.199 CI=(2.061, 6.338) p=0.03125 count_model=glm_fixed
+2026-12-19 12:07:14 INFO [R4|border_vs_normal] SPP1++SPP1+A+SPP1+B / Myeloids; labels present: ['SPP1+A', 'SPP1+B']
+2026-12-19 12:07:15 INFO [R4|border_vs_normal] primary: n_pairs=5 n_used=5 zero_both=0 HL=4.274 CI=(1.659, 5.533) p=0.0625 count_model=glm_fixed
+2026-12-19 12:07:15 INFO [R7|border_vs_normal] Regulatory T cells / T cells; labels present: ['Regulatory T cells']
+2026-12-19 12:07:15 INFO [R7|border_vs_normal] primary: n_pairs=5 n_used=5 zero_both=0 HL=2.531 CI=(0.7484, 4.545) p=0.0625 count_model=glm_fixed
+2026-12-19 12:07:15 INFO wrote aim2_composition_estimates.tsv (40 rows)
+2026-12-19 12:07:15 INFO wrote aim2_spp1_label_annex.tsv (23 rows)
+2026-12-19 12:07:15 INFO 21_aim2_composition finished for KUL3
+
+STDERR:
+
+== analysis/22_aim2_annotation_sanity.py --force -> exit 0 in 2s
+2026-12-19 12:07:16 INFO === 22_aim2_annotation_sanity started (UTC 2026-12-19T12:07:16Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:07:16 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:07:16 INFO KUL3 annotation sanity on 10 samples (5 core pairs)
+2026-12-19 12:07:17 INFO wrote aim2_annotation_sanity_summary.tsv (3 rows)
+2026-12-19 12:07:17 INFO [R2] supporting core samples 3/5, set_rule_met=False
+2026-12-19 12:07:17 INFO [R5a] supporting core samples 3/5, set_rule_met=False
+2026-12-19 12:07:17 INFO [R8] supporting core samples 4/5, set_rule_met=True
+2026-12-19 12:07:17 INFO 22_aim2_annotation_sanity finished for KUL3
+
+STDERR:
+
+== analysis/23_aim2_expression.py --force -> exit 0 in 142s
+2026-12-19 12:07:19 INFO === 23_aim2_expression started (UTC 2026-12-19T12:07:19Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:07:19 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:07:19 INFO === KUL3 primary contrast: tumour_vs_normal ===
+2026-12-19 12:07:19 INFO [R3/all_stromal|tumour_vs_normal] Cell_type Stromal cells: 5 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:07:52 INFO [R5b/all_myeloid|tumour_vs_normal] Cell_type Myeloids: 4 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:08:05 INFO [R9/cd8_t_cells|tumour_vs_normal] Cell_subtype CD8+ T cells: 2 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:08:05 INFO [R9/all_t_cells|tumour_vs_normal] Cell_type T cells: 4 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:08:15 INFO [R9/all_t_minus_treg|tumour_vs_normal] pooled T_cells_minus_Tregs: 4 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:08:26 INFO === KUL3 secondary contrast: border_vs_normal ===
+2026-12-19 12:08:26 INFO [R3/all_stromal|border_vs_normal] Cell_type Stromal cells: 6 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:08:51 INFO [R5b/all_myeloid|border_vs_normal] Cell_type Myeloids: 5 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:09:07 INFO [R9/cd8_t_cells|border_vs_normal] Cell_subtype CD8+ T cells: 3 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:09:10 INFO [R9/all_t_cells|border_vs_normal] Cell_type T cells: 5 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:09:25 INFO [R9/all_t_minus_treg|border_vs_normal] pooled T_cells_minus_Tregs: 5 of 6 declared pairs complete (>= 20 cells in both members)
+2026-12-19 12:09:39 INFO wrote aim2_expression_targets.tsv (10 target-version-contrast rows)
+2026-12-19 12:09:39 INFO 23_aim2_expression finished for KUL3
+
+STDERR:
+ymmetric and likely to be poorly estimated by the MAD.
+  self.fit_dispersion_prior()
+/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/de45ac537a86d69027e36aea3f73f3066fd9482544c8a213faddfcc330661cbe/lib/python3.13/site-packages/pydeseq2/dds.py:754: UserWarning: The dispersion trend curve fitting did not converge. Switching to a mean-based dispersion trend.
+  self._fit_parametric_dispersion_trend(vst)
+/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/de45ac537a86d69027e36aea3f73f3066fd9482544c8a213faddfcc330661cbe/lib/python3.13/site-packages/pydeseq2/dds.py:488: UserWarning: As the residual degrees of freedom is less than 3, the distribution of log dispersions is especially asymmetric and likely to be poorly estimated by the MAD.
+  self.fit_dispersion_prior()
+/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/de45ac537a86d69027e36aea3f73f3066fd9482544c8a213faddfcc330661cbe/lib/python3.13/site-packages/pydeseq2/dds.py:754: UserWarning: The dispersion trend curve fitting did not converge. Switching to a mean-based dispersion trend.
+  self._fit_parametric_dispersion_trend(vst)
+/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/de45ac537a86d69027e36aea3f73f3066fd9482544c8a213faddfcc330661cbe/lib/python3.13/site-packages/pydeseq2/dds.py:488: UserWarning: As the residual degrees of freedom is less than 3, the distribution of log dispersions is especially asymmetric and likely to be poorly estimated by the MAD.
+  self.fit_dispersion_prior()
+/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/de45ac537a86d69027e36aea3f73f3066fd9482544c8a213faddfcc330661cbe/lib/python3.13/site-packages/pydeseq2/dds.py:754: UserWarning: The dispersion trend curve fitting did not converge. Switching to a mean-based dispersion trend.
+  self._fit_parametric_dispersion_trend(vst)
+/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/de45ac537a86d69027e36aea3f73f3066fd9482544c8a213faddfcc330661cbe/lib/python3.13/site-packages/pydeseq2/dds.py:754: UserWarning: The dispersion trend curve fitting did not converge. Switching to a mean-based dispersion trend.
+  self._fit_parametric_dispersion_trend(vst)
+/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/de45ac537a86d69027e36aea3f73f3066fd9482544c8a213faddfcc330661cbe/lib/python3.13/site-packages/pydeseq2/dds.py:488: UserWarning: As the residual degrees of freedom is less than 3, the distribution of log dispersions is especially asymmetric and likely to be poorly estimated by the MAD.
+  self.fit_dispersion_prior()
+/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/de45ac537a86d69027e36aea3f73f3066fd9482544c8a213faddfcc330661cbe/lib/python3.13/site-packages/pydeseq2/dds.py:754: UserWarning: The dispersion trend curve fitting did not converge. Switching to a mean-based dispersion trend.
+  self._fit_parametric_dispersion_trend(vst)
+/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/de45ac537a86d69027e36aea3f73f3066fd9482544c8a213faddfcc330661cbe/lib/python3.13/site-packages/pydeseq2/dds.py:488: UserWarning: As the residual degrees of freedom is less than 3, the distribution of log dispersions is especially asymmetric and likely to be poorly estimated by the MAD.
+  self.fit_dispersion_prior()
+/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/de45ac537a86d69027e36aea3f73f3066fd9482544c8a213faddfcc330661cbe/lib/python3.13/site-packages/pydeseq2/dds.py:754: UserWarning: The dispersion trend curve fitting did not converge. Switching to a mean-based dispersion trend.
+  self._fit_parametric_dispersion_trend(vst)
+/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/de45ac537a86d69027e36aea3f73f3066fd9482544c8a213faddfcc330661cbe/lib/python3.13/site-packages/pydeseq2/dds.py:488: UserWarning: As the residual degrees of freedom is less than 3, the distribution of log dispersions is especially asymmetric and likely to be poorly estimated by the MAD.
+  self.fit_dispersion_prior()
+/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/de45ac537a86d69027e36aea3f73f3066fd9482544c8a213faddfcc330661cbe/lib/python3.13/site-packages/pydeseq2/dds.py:754: UserWarning: The dispersion trend curve fitting did not converge. Switching to a mean-based dispersion trend.
+  self._fit_parametric_dispersion_trend(vst)
+/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/de45ac537a86d69027e36aea3f73f3066fd9482544c8a213faddfcc330661cbe/lib/python3.13/site-packages/pydeseq2/dds.py:754: UserWarning: The dispersion trend curve fitting did not converge. Switching to a mean-based dispersion trend.
+  self._fit_parametric_dispersion_trend(vst)
+/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/de45ac537a86d69027e36aea3f73f3066fd9482544c8a213faddfcc330661cbe/lib/python3.13/site-packages/pydeseq2/dds.py:488: UserWarning: As the residual degrees of freedom is less than 3, the distribution of log dispersions is especially asymmetric and likely to be poorly estimated by the MAD.
+  self.fit_dispersion_prior()
+/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/de45ac537a86d69027e36aea3f73f3066fd9482544c8a213faddfcc330661cbe/lib/python3.13/site-packages/pydeseq2/dds.py:754: UserWarning: The dispersion trend curve fitting did not converge. Switching to a mean-based dispersion trend.
+  self._fit_parametric_dispersion_trend(vst)
+/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/de45ac537a86d69027e36aea3f73f3066fd9482544c8a213faddfcc330661cbe/lib/python3.13/site-packages/pydeseq2/dds.py:754: UserWarning: The dispersion trend curve fitting did not converge. Switching to a mean-based dispersion trend.
+  self._fit_parametric_dispersion_trend(vst)
+/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/de45ac537a86d69027e36aea3f73f3066fd9482544c8a213faddfcc330661cbe/lib/python3.13/site-packages/pydeseq2/dds.py:488: UserWarning: As the residual degrees of freedom is less than 3, the distribution of log dispersions is especially asymmetric and likely to be poorly estimated by the MAD.
+  self.fit_dispersion_prior()
+
+== analysis/24_aim2_r6_exploratory.py --force -> exit 0 in 3s
+2026-12-19 12:09:41 INFO === 24_aim2_r6_exploratory started (UTC 2026-12-19T12:09:41Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:09:41 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:09:41 INFO R6 labels present in KUL3: ['Anti-inflammatory', 'Pro-inflammatory']
+2026-12-19 12:09:41 INFO [R6|tumour_vs_normal] Anti-inflammatory / Myeloids; labels present: ['Anti-inflammatory']
+2026-12-19 12:09:42 INFO [R6|tumour_vs_normal] primary: n_pairs=4 n_used=4 zero_both=0 HL=-1.971 CI=(-3.072, -1.522) p=0.125 count_model=glm_fixed
+2026-12-19 12:09:42 INFO [R6|tumour_vs_normal] Pro-inflammatory / Myeloids; labels present: ['Pro-inflammatory']
+2026-12-19 12:09:42 INFO [R6|tumour_vs_normal] primary: n_pairs=4 n_used=4 zero_both=0 HL=-0.3315 CI=(-0.7267, -0.01881) p=0.125 count_model=glm_fixed
+2026-12-19 12:09:42 INFO [R6|border_vs_normal] Anti-inflammatory / Myeloids; labels present: ['Anti-inflammatory']
+2026-12-19 12:09:42 INFO [R6|border_vs_normal] primary: n_pairs=5 n_used=5 zero_both=0 HL=-1.839 CI=(-2.561, -1.153) p=0.0625 count_model=glm_fixed
+2026-12-19 12:09:42 INFO [R6|border_vs_normal] Pro-inflammatory / Myeloids; labels present: ['Pro-inflammatory']
+2026-12-19 12:09:42 INFO [R6|border_vs_normal] primary: n_pairs=5 n_used=5 zero_both=0 HL=-0.7453 CI=(-1.796, -0.2534) p=0.0625 count_model=glm_fixed
+2026-12-19 12:09:42 INFO wrote aim2_exploratory_r6_estimates.tsv (24 rows) - parent compartment Myeloids, excluded labels ['Unknown', 'Epithelial cells', 'Unspecified Plasma']
+2026-12-19 12:09:42 INFO 24_aim2_r6_exploratory finished for KUL3
+
+STDERR:
+
+== analysis/25_aim2_correlation_descriptive.py --force -> exit 0 in 6s
+2026-12-19 12:09:44 INFO === 25_aim2_correlation_descriptive started (UTC 2026-12-19T12:09:44Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:09:44 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:09:45 INFO R11 FAP gate: statistic=FAP log1p-CP10K n_pass=4 of n_both=4 -> 3*n_pass >= 2*n_both is True
+2026-12-19 12:09:46 INFO [R10|KUL3] rho=-0.4 p_perm=0.75252 n_used=4/5 (b=7525)
+2026-12-19 12:09:49 INFO [R11|KUL3] rho=0.2 p_perm=0.78622 n_used=5/5 (b=7862)
+2026-12-19 12:09:49 INFO wrote aim2_correlation_targets.tsv (2 rows) for 5 core samples
+2026-12-19 12:09:49 INFO 25_aim2_correlation_descriptive finished for KUL3
+
+STDERR:
+
+== analysis/26_aim2_posthoc_annex.py --force -> exit 0 in 9s
+2026-12-19 12:09:50 INFO === 16_aim1_posthoc_annex started (UTC 2026-12-19T12:09:50Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:09:50 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:09:50 WARNING POST-HOC ANNEX: every row written here is descriptive and nominal and changes no verdict, no consistency label and no control outcome (post hoc (requested by reviewers after results were seen; nominal; changes no verdict))
+2026-12-19 12:09:51 INFO check 1: SPP1 median share of the change attributable to composition: 0.359
+2026-12-19 12:09:51 WARNING check 2 skipped (--skip-h5ad)
+2026-12-19 12:09:51 INFO check 3: median CP10K of the tip markers in `Tip-like ECs`: 0.821
+2026-12-19 12:09:51 WARNING check 5: not possible with this taxonomy: `CD8+ T cells` is itself a `Cell_subtype` label, so there is no finer author label inside it and no within-CD8 composition term can be computed from these pseudobulks. The all-T decomposition (aim1_r9_decomposition.tsv) is the closest available evidence; a re-clustering of the T-cell compartment (Aim 3d) is what would answer the question (domain review H-3).
+2026-12-19 12:09:58 INFO post-hoc annex wrote: aim2_posthoc_spp1_decomposition.tsv, aim2_posthoc_myeloid_composition.tsv, aim2_posthoc_ec_markers.tsv, aim2_posthoc_ambient_spp1.tsv, aim2_posthoc_cd8_decomposition.tsv, aim2_posthoc_spp1_excluded_myeloid.tsv, aim2_posthoc_spp1_excluded_per_sample.tsv
+2026-12-19 12:09:58 INFO 16_posthoc_annex finished for KUL3
+
+STDERR:
+/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/de45ac537a86d69027e36aea3f73f3066fd9482544c8a213faddfcc330661cbe/lib/python3.13/site-packages/pydeseq2/dds.py:488: UserWarning: As the residual degrees of freedom is less than 3, the distribution of log dispersions is especially asymmetric and likely to be poorly estimated by the MAD.
+  self.fit_dispersion_prior()
+
+== analysis/28_aim2_scorecard.py --force -> exit 0 in 0s
+2026-12-19 12:09:59 INFO === 28_aim2_scorecard started (UTC 2026-12-19T12:09:59Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:09:59 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:09:59 INFO trap gate: trap_status.tsv -> required traps PASSED (proportions, de, de_from_cells, count_model), exit 0, code hash a43c6842be04
+2026-12-19 12:09:59 INFO wrote scorecard_KUL3.tsv (18 rows)
+2026-12-19 12:09:59 INFO wrote reproduction_scorecard.tsv (30 rows: 12 SMC + 18 KUL3)
+2026-12-19 12:09:59 WARNING deviation analysis: the combined scorecard is also written to results/tables/deviation_A3_scorecard.tsv (columns verdict_deviation_A3 / consistency_label_deviation_A3); reproduction_scorecard.tsv holds only the pre-registered result 'not issued (C6 STOP)'
+2026-12-19 12:09:59 INFO   R1   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 12:09:59 INFO   R4   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 12:09:59 INFO   R7   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 12:09:59 INFO   R3   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 12:09:59 INFO   R5b  consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 12:09:59 INFO   R9   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 12:09:59 INFO   R1   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 12:09:59 INFO   R4   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 12:09:59 INFO   R7   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 12:09:59 INFO   R3   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 12:09:59 INFO   R5b  consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 12:09:59 INFO   R9   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 12:09:59 INFO   R2   annotation_sanity    label-unclear                  7.4.4-4-A3
+2026-12-19 12:09:59 INFO   R5a  annotation_sanity    label-unclear                  7.4.4-4-A3
+2026-12-19 12:09:59 INFO   R8   annotation_sanity    label-consistent               7.4.4-2-A3
+2026-12-19 12:09:59 INFO   R10  descriptive          no consistency label computed  7.5-C12-A3
+2026-12-19 12:09:59 INFO   R11  descriptive          no consistency label computed  7.5-C12-A3
+2026-12-19 12:09:59 INFO   R12  consistency_check                                   7.5-R12-A3
+2026-12-19 12:09:59 INFO 28_aim2_scorecard finished
+
+STDERR:
+
+== analysis/29_aim2_summary.py --force -> exit 0 in 0s
+2026-12-19 12:09:59 INFO === 29_aim2_summary started (UTC 2026-12-19T12:09:59Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:09:59 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:09:59 INFO wrote results/summary/aim-2.md (172 lines)
+
+STDERR:
+
+== analysis/30_aim3a_association.py --force -> exit 0 in 31s
+2026-12-19 12:10:00 INFO === 30_aim3a_association started (UTC 2026-12-19T12:10:00Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:10:00 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:10:00 INFO wrote aim3_exploratory_3a_per_tumour.tsv (23 rows)
+2026-12-19 12:10:00 INFO 3a: 19 of 23 SMC tumours usable for all three fractions (covariates: log_parent_cells, log_total_cells, unknown_pct_in_parent, frac_epithelial)
+2026-12-19 12:10:00 INFO wrote aim3_exploratory_3a_kul3_sign_consistency.tsv (3 rows)
+2026-12-19 12:10:09 INFO 3a myofibroblast_of_stromal__spp1_of_myeloid: rho 0.311 (CI -0.169, 0.688) -> partial 0.309 (CI -0.687, 0.898), LOO [-0.081, 0.574], KUL3 sign +0, nominal p 0.1981
+2026-12-19 12:10:19 INFO 3a myofibroblast_of_stromal__treg_of_t: rho 0.553 (CI 0.030, 0.875) -> partial 0.467 (CI -0.430, 0.932), LOO [0.340, 0.673], KUL3 sign -1, nominal p 0.017
+2026-12-19 12:10:30 INFO 3a spp1_of_myeloid__treg_of_t: rho 0.105 (CI -0.452, 0.545) -> partial -0.173 (CI -0.970, 0.898), LOO [-0.600, 0.074], KUL3 sign +1, nominal p 0.673
+2026-12-19 12:10:30 INFO wrote aim3_exploratory_3a_associations.tsv (3 rows)
+2026-12-19 12:10:30 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (9 rows)
+2026-12-19 12:10:30 INFO 3a ledger row: contradict - myofibroblast_of_stromal__spp1_of_myeloid: the sign is not stable when one patient is dropped (partial rho 0.31, leave-one-out -0.08 to 0.57) - the plan's leave-one-out instability clause; myofibroblast_of_stromal__treg_of_t: partial rho 0.47 (unadjusted 0.55, leave-one-out 0.34 to 0.67); its bootstrap interval includes 0 after adjustment for 6 rank covariates at 12 residual df - attenuated, not vanished (implemented 'vanishes' rule, deviation A3-13b)
+2026-12-19 12:10:30 INFO 30_aim3a_association finished (deviation_A3 mode)
+
+STDERR:
+
+== analysis/31_aim3b_trend.py --force -> exit 0 in 2s
+2026-12-19 12:10:31 INFO === 31_aim3b_trend started (UTC 2026-12-19T12:10:31Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:10:31 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:10:31 INFO wrote aim3_exploratory_3b_per_patient.tsv (54 rows)
+2026-12-19 12:10:32 INFO wrote aim3_exploratory_3b_border_tumour_content.tsv (18 rows)
+2026-12-19 12:10:32 INFO 3b myofibroblast_of_stromal: myofibroblast_of_stromal: 4 of 5 patients monotone normal < border < core, Page's L = 69.0, nominal one-sided p = 0.001415 (minimum attainable 0.0001286)
+2026-12-19 12:10:32 INFO 3b spp1_of_myeloid: spp1_of_myeloid: 1 of 4 patients monotone normal < border < core, Page's L = 53.0, nominal one-sided p = 0.05633 (minimum attainable 0.0007716)
+2026-12-19 12:10:32 INFO 3b treg_of_t: treg_of_t: 3 of 3 patients monotone normal < border < core, Page's L = 42.0, nominal one-sided p = 0.00463 (minimum attainable 0.00463)
+2026-12-19 12:10:32 INFO wrote aim3_exploratory_3b_trend.tsv (3 rows)
+2026-12-19 12:10:32 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (9 rows)
+2026-12-19 12:10:32 INFO 31_aim3b_trend finished (deviation_A3 mode)
+
+STDERR:
+
+== analysis/32_aim3c_lr_cooccurrence.py --force -> exit 0 in 9s
+26-12-19 12:10:40 INFO 3c KUL3 SPP1+->Regulatory T cells SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->Myofibroblasts SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->SPP1+ SPP1-ITGAV+ITGB3: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->SPP1+ SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->Regulatory T cells SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Myofibroblasts SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Regulatory T cells SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->Myofibroblasts SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->SPP1+ SPP1-ITGA5+ITGB1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->SPP1+ CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->Regulatory T cells CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Myofibroblasts CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Regulatory T cells CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->Myofibroblasts CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->SPP1+ CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Stromal_1_2_3->Myofibroblasts CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Stromal_1_2_3->SPP1+ CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Stromal_1_2_3->Regulatory T cells CXCL12-CXCR4: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->SPP1+ TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->Regulatory T cells TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Myofibroblasts TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Regulatory T cells TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->Myofibroblasts TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->SPP1+ TGFB1-TGFBR1+TGFBR2: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->SPP1+ IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->Regulatory T cells IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Myofibroblasts IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Regulatory T cells IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->Myofibroblasts IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->SPP1+ IL1B-IL1R1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->SPP1+ RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Myofibroblasts->Regulatory T cells RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Myofibroblasts RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 SPP1+->Regulatory T cells RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->Myofibroblasts RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:40 INFO 3c KUL3 Regulatory T cells->SPP1+ RARRES2-CMKLR1: 0/5 pairs contribute, up in 0, nominal p nan, permutation p not reported (A3-13)
+2026-12-19 12:10:41 INFO wrote aim3_exploratory_3c_per_pair_sample.tsv (765 rows)
+2026-12-19 12:10:41 INFO wrote aim3_exploratory_3c_pairs.tsv (102 rows)
+2026-12-19 12:10:41 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (9 rows)
+2026-12-19 12:10:41 INFO 32_aim3c_lr_cooccurrence finished (deviation_A3 mode)
+
+STDERR:
+/home/claude/projects/crc-lee2020/analysis/32_aim3c_lr_cooccurrence.py:240: RuntimeWarning: Mean of empty slice
+  "mean_residual_after_depth_adjustment": float(np.nanmean(resid)) if len(d) else np.nan,
+/home/claude/projects/crc-lee2020/analysis/32_aim3c_lr_cooccurrence.py:240: RuntimeWarning: Mean of empty slice
+  "mean_residual_after_depth_adjustment": float(np.nanmean(resid)) if len(d) else np.nan,
+/home/claude/projects/crc-lee2020/analysis/32_aim3c_lr_cooccurrence.py:240: RuntimeWarning: Mean of empty slice
+  "mean_residual_after_depth_adjustment": float(np.nanmean(resid)) if len(d) else np.nan,
+/home/claude/projects/crc-lee2020/analysis/32_aim3c_lr_cooccurrence.py:240: RuntimeWarning: Mean of empty slice
+  "mean_residual_after_depth_adjustment": float(np.nanmean(resid)) if len(d) else np.nan,
+/home/claude/projects/crc-lee2020/analysis/32_aim3c_lr_cooccurrence.py:240: RuntimeWarning: Mean of empty slice
+  "mean_residual_after_depth_adjustment": float(np.nanmean(resid)) if len(d) else np.nan,
+
+== analysis/33_aim3d_reclustering.py --force -> exit 0 in 15s
+2026-12-19 12:10:41 INFO === 33_aim3d_reclustering started (UTC 2026-12-19T12:10:41Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:10:41 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:10:42 INFO 3d pre-flight: {'feasible': True, 'n_cells': 5933, 'n_genes': 33694, 'estimated_gb': 0.21, 'max_cells': 20000, 'max_estimated_gb': 4.0, 'reason': ''}
+2026-12-19 12:10:42 INFO wrote aim3_exploratory_3d_preflight.tsv (1 rows)
+2026-12-19 12:10:46 INFO 3d: 5933 Stromal cells cells x 33694 genes loaded
+2026-12-19 12:10:52 INFO 3d: 1961 HVGs after excluding 585 stress / cell-cycle / IG-TR genes
+2026-12-19 12:10:55 INFO 3d: resolution 0.4 -> 11 clusters
+2026-12-19 12:10:55 INFO 3d: resolution 0.8 -> 19 clusters
+2026-12-19 12:10:55 INFO wrote aim3_exploratory_3d_label_match.tsv (30 rows)
+2026-12-19 12:10:55 INFO wrote aim3_exploratory_3d_r1_recomputed.tsv (66 rows)
+2026-12-19 12:10:55 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (9 rows)
+2026-12-19 12:10:55 INFO 33_aim3d_reclustering finished (deviation_A3 mode)
+
+STDERR:
+/usr/local/lib/python3.13/functools.py:934: UserWarning: zero-centering a sparse array/matrix densifies it.
+  return dispatch(args[0].__class__)(*args, **kw)
+/home/claude/projects/crc-lee2020/analysis/33_aim3d_reclustering.py:103: FutureWarning: The argument key_added is deprecated and will be removed in the future. Use `out` instead.
+  sc.tl.leiden(a, resolution=res, key_added=key, random_state=int(cfg["seed"]),
+/home/claude/projects/crc-lee2020/analysis/33_aim3d_reclustering.py:103: FutureWarning: The argument key_added is deprecated and will be removed in the future. Use `out` instead.
+  sc.tl.leiden(a, resolution=res, key_added=key, random_state=int(cfg["seed"]),
+
+== analysis/39_aim3_summary.py --force -> exit 0 in 2s
+2026-12-19 12:10:57 INFO === 39_aim3_summary started (UTC 2026-12-19T12:10:57Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:10:57 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:10:57 INFO ledger: aim3_exploratory_hypothesis_ledger.tsv (9 rows)
+2026-12-19 12:10:58 INFO wrote results/summary/aim-3.md (218 lines)
+2026-12-19 12:10:58 INFO 39_aim3_summary finished (deviation_A3 mode); 9 ledger rows
+
+STDERR:
+
+== qc/baseline_diff.py -> exit 0 in 2s
+aim1_correlation_targets.tsv: +[] -[] changed:['notes(2)']
+aim1_decision_log.tsv: +[] -[] changed:['options(1)', 'choice(1)', 'reason(1)']
+aim3_decision_log.tsv: +[] -[] changed:['rows 10->11']
+aim3_exploratory_3c_pairs.tsv: +[] -[] changed:['p_permutation_nominal(5)', 'notes(102)']
+aim3_exploratory_hypothesis_ledger.tsv: +[] -[] changed:['criterion_and_what_was_shown(5)', 'effect_with_interval(2)', 'n_patients(2)', 'control_caveats(4)']
+deviation_A3_scorecard.tsv: +[] -[] changed:['notes(5)']
+reproduction_scorecard.tsv: +[] -[] changed:['notes(5)']
+scorecard_SMC.tsv: +[] -[] changed:['notes(5)']
+
+STDERR:
+

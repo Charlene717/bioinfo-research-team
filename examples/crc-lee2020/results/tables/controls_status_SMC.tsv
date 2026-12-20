@@ -1,0 +1,22 @@
+cohort	control	scope	gating	passes	flag	contrast	action_on_failure	passes_amendment3	sign_test_p_one_sided
+SMC	C2	B cells	True	True	False		STOP for this compartment; its targets become inconclusive (control failed)	NA	NA
+SMC	C2	Epithelial cells	True	True	False		STOP for this compartment; its targets become inconclusive (control failed)	NA	NA
+SMC	C2	Mast cells	True	True	False		STOP for this compartment; its targets become inconclusive (control failed)	NA	NA
+SMC	C2	Myeloids	True	True	False		STOP for this compartment; its targets become inconclusive (control failed)	NA	NA
+SMC	C2	Stromal cells	True	True	False		STOP for this compartment; its targets become inconclusive (control failed)	NA	NA
+SMC	C2	T cells	True	True	False		STOP for this compartment; its targets become inconclusive (control failed)	NA	NA
+SMC	C3	Myofibroblasts	True	False	False		blocks expression claims for that population (R5b inconclusive (control failed); R5a not testable)	NA	NA
+SMC	C3	SPP1+	True	True	False		blocks expression claims for that population (R5b inconclusive (control failed); R5a not testable)	NA	NA
+SMC	C3	Regulatory T cells	True	True	False		blocks expression claims for that population (R5b inconclusive (control failed); R5a not testable)	NA	NA
+SMC	C4	Epithelial cells	False	True	True	tumour_vs_normal	flag only; changes no verdict (plan §7.0 C4, §10 limitation 11)	NA	NA
+SMC	C4	Stromal cells	False	True	True	tumour_vs_normal	flag only; changes no verdict (plan §7.0 C4, §10 limitation 11)	NA	NA
+SMC	C4	Myeloids	False	True	False	tumour_vs_normal	flag only; changes no verdict (plan §7.0 C4, §10 limitation 11)	NA	NA
+SMC	C4	T cells	False	True	True	tumour_vs_normal	flag only; changes no verdict (plan §7.0 C4, §10 limitation 11)	NA	NA
+SMC	C4	ALL	False	True	True	tumour_vs_normal	flag only; changes no verdict (plan §7.0 C4, §10 limitation 11)	NA	NA
+SMC	C5	Anti-inflammatory	True	False	False		target -> not testable	NA	NA
+SMC	C5	CD8+ T cells	True	True	False		target -> not testable	NA	NA
+SMC	C5	Myofibroblasts	True	True	False		target -> not testable	NA	NA
+SMC	C5	Pro-inflammatory	True	True	False		target -> not testable	NA	NA
+SMC	C5	Regulatory T cells	True	True	False		target -> not testable	NA	NA
+SMC	C5	SPP1+	True	True	False		target -> not testable	NA	NA
+SMC	C6	Epithelial cells	True	False	False	tumour_vs_normal	STOP all biology (plan §7.0 C6, §9 risk 1); `passes` is the frozen pre-registered rule; `passes_amendment3` (post-data) only permits a labelled deviation analysis	True	0.00390625

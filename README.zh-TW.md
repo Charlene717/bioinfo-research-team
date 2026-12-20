@@ -14,6 +14,7 @@
 - **品質門檻 G1–G5**：涵蓋計畫核可、統計審核、內部審稿、可重現、投稿清單。`make gates` 直接比對各報告檔，不靠勾選。
 - **抓「默默出錯」的測試**：用已知答案的合成陷阱資料，抓出偽重複、樣本錯位、分母錯誤與 ID 被轉型；數值基準會抓出改變結果的重構。每張圖都要經過渲染後檢查與人工確認。
 - **原始資料保護與 checksum 清單**：`data/raw/` 只能新增、不能改動；每次分析前都會先跑 `make verify-raw` 檢查。
+- **一個實際跑完的範例：**[`examples/crc-lee2020/`](examples/crc-lee2020/) 以病人為單位重新分析一份公開的大腸直腸癌單細胞研究。它的事先登記結果是「在陽性對照關卡停止、未發出判定」；其餘內容是有標註的事後偏離分析，以及一份待驗證的假說清單。請從它的[報告](examples/crc-lee2020/REPORT.zh-TW.md)（[English](examples/crc-lee2020/REPORT.md)）讀起，可以看到關卡、審核與計畫修訂在出狀況時實際長什麼樣子。
 
 完整說明：[`bioinfo-research-team/README.zh-TW.md`](bioinfo-research-team/README.zh-TW.md) · 版本紀錄：[`CHANGELOG.zh-TW.md`](bioinfo-research-team/CHANGELOG.zh-TW.md)
 
@@ -67,6 +68,7 @@ git update-from-zip            # 使用 Code_Old_Version/ 裡版本最高的 bio
 ├── .agents/plugins/marketplace.json  ChatGPT／Codex 的 marketplace 設定
 ├── bioinfo-research-team/            Claude plugin 本體（唯一來源）：agents/、skills/、hooks/、scripts/、tests/
 ├── bioinfo-research-team-chatgpt/    ChatGPT／Codex 版（自動產生，不要直接改）
+├── examples/crc-lee2020/             實際跑完的範例：程式、小型結果表、圖、互動網頁、中英文報告、團隊紀錄（不含原始資料）
 ├── tools/                            sync_account_skills.py、build_chatgpt_plugin.py、build_release.py、update_repo.sh、git-hooks/
 ├── README.md · README.zh-TW.md       本頁（英文／中文）
 └── .gitignore                        擋住 private/ 與本機 R 檔案，不讓它們進 repo

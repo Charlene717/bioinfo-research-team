@@ -1,0 +1,46 @@
+2026-12-19 11:32:53 INFO === 16_aim1_posthoc_annex started (UTC 2026-12-19T11:32:53Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:32:53 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:32:53 WARNING POST-HOC ANNEX: every row written here is descriptive and nominal and changes no verdict, no consistency label and no control outcome (post hoc (requested by reviewers after results were seen; nominal; changes no verdict))
+2026-12-19 11:32:55 INFO check 1: SPP1 median share of the change attributable to composition: 0.136
+2026-12-19 11:32:56 INFO   SPP1 UMI read for 4000 of 63689 cells
+2026-12-19 11:32:57 INFO   SPP1 UMI read for 24000 of 63689 cells
+2026-12-19 11:32:58 INFO   SPP1 UMI read for 44000 of 63689 cells
+2026-12-19 11:32:59 INFO   SPP1 UMI read for 63689 of 63689 cells
+2026-12-19 11:32:59 INFO check 2: normal-arm SPP1+ cells with zero SPP1 UMI: 153 of 156
+2026-12-19 11:32:59 INFO check 2: 10 pairs available for the restricted re-tabulation
+2026-12-19 11:32:59 INFO check 3: median CP10K of the tip markers in `Tip-like ECs`: 0.84
+2026-12-19 11:32:59 WARNING check 5: not possible with this taxonomy: `CD8+ T cells` is itself a `Cell_subtype` label, so there is no finer author label inside it and no within-CD8 composition term can be computed from these pseudobulks. The all-T decomposition (aim1_r9_decomposition.tsv) is the closest available evidence; a re-clustering of the T-cell compartment (Aim 3d) is what would answer the question (domain review H-3).
+2026-12-19 11:33:04 INFO post-hoc annex wrote: aim1_posthoc_spp1_decomposition.tsv, aim1_posthoc_myeloid_composition.tsv, aim1_posthoc_spp1_positive_cells.tsv, aim1_posthoc_r4_restricted.tsv, aim1_posthoc_ec_markers.tsv, aim1_posthoc_ambient_spp1.tsv, aim1_posthoc_cd8_decomposition.tsv, aim1_posthoc_spp1_excluded_myeloid.tsv, aim1_posthoc_spp1_excluded_per_sample.tsv
+2026-12-19 11:33:04 INFO 16_posthoc_annex finished for SMC
+2026-12-19 11:35:33 INFO === 16_aim1_posthoc_annex started (UTC 2026-12-19T11:35:33Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:35:33 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:35:33 WARNING POST-HOC ANNEX: every row written here is descriptive and nominal and changes no verdict, no consistency label and no control outcome (post hoc (requested by reviewers after results were seen; nominal; changes no verdict))
+2026-12-19 11:35:35 INFO check 1: SPP1 median share of the change attributable to composition: 0.359
+2026-12-19 11:35:35 WARNING check 2 skipped (--skip-h5ad)
+2026-12-19 11:35:35 INFO check 3: median CP10K of the tip markers in `Tip-like ECs`: 0.821
+2026-12-19 11:35:35 WARNING check 5: not possible with this taxonomy: `CD8+ T cells` is itself a `Cell_subtype` label, so there is no finer author label inside it and no within-CD8 composition term can be computed from these pseudobulks. The all-T decomposition (aim1_r9_decomposition.tsv) is the closest available evidence; a re-clustering of the T-cell compartment (Aim 3d) is what would answer the question (domain review H-3).
+2026-12-19 11:35:42 INFO post-hoc annex wrote: aim2_posthoc_spp1_decomposition.tsv, aim2_posthoc_myeloid_composition.tsv, aim2_posthoc_ec_markers.tsv, aim2_posthoc_ambient_spp1.tsv, aim2_posthoc_cd8_decomposition.tsv, aim2_posthoc_spp1_excluded_myeloid.tsv, aim2_posthoc_spp1_excluded_per_sample.tsv
+2026-12-19 11:35:42 INFO 16_posthoc_annex finished for KUL3
+2026-12-19 12:06:54 INFO === 16_aim1_posthoc_annex started (UTC 2026-12-19T12:06:54Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:06:54 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:06:54 WARNING POST-HOC ANNEX: every row written here is descriptive and nominal and changes no verdict, no consistency label and no control outcome (post hoc (requested by reviewers after results were seen; nominal; changes no verdict))
+2026-12-19 12:06:56 INFO check 1: SPP1 median share of the change attributable to composition: 0.136
+2026-12-19 12:06:57 INFO   SPP1 UMI read for 4000 of 63689 cells
+2026-12-19 12:06:59 INFO   SPP1 UMI read for 24000 of 63689 cells
+2026-12-19 12:06:59 INFO   SPP1 UMI read for 44000 of 63689 cells
+2026-12-19 12:07:00 INFO   SPP1 UMI read for 63689 of 63689 cells
+2026-12-19 12:07:00 INFO check 2: normal-arm SPP1+ cells with zero SPP1 UMI: 153 of 156
+2026-12-19 12:07:00 INFO check 2: 10 pairs available for the restricted re-tabulation
+2026-12-19 12:07:00 INFO check 3: median CP10K of the tip markers in `Tip-like ECs`: 0.84
+2026-12-19 12:07:00 WARNING check 5: not possible with this taxonomy: `CD8+ T cells` is itself a `Cell_subtype` label, so there is no finer author label inside it and no within-CD8 composition term can be computed from these pseudobulks. The all-T decomposition (aim1_r9_decomposition.tsv) is the closest available evidence; a re-clustering of the T-cell compartment (Aim 3d) is what would answer the question (domain review H-3).
+2026-12-19 12:07:07 INFO post-hoc annex wrote: aim1_posthoc_spp1_decomposition.tsv, aim1_posthoc_myeloid_composition.tsv, aim1_posthoc_spp1_positive_cells.tsv, aim1_posthoc_r4_restricted.tsv, aim1_posthoc_ec_markers.tsv, aim1_posthoc_ambient_spp1.tsv, aim1_posthoc_cd8_decomposition.tsv, aim1_posthoc_spp1_excluded_myeloid.tsv, aim1_posthoc_spp1_excluded_per_sample.tsv
+2026-12-19 12:07:07 INFO 16_posthoc_annex finished for SMC
+2026-12-19 12:09:50 INFO === 16_aim1_posthoc_annex started (UTC 2026-12-19T12:09:50Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:09:50 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:09:50 WARNING POST-HOC ANNEX: every row written here is descriptive and nominal and changes no verdict, no consistency label and no control outcome (post hoc (requested by reviewers after results were seen; nominal; changes no verdict))
+2026-12-19 12:09:51 INFO check 1: SPP1 median share of the change attributable to composition: 0.359
+2026-12-19 12:09:51 WARNING check 2 skipped (--skip-h5ad)
+2026-12-19 12:09:51 INFO check 3: median CP10K of the tip markers in `Tip-like ECs`: 0.821
+2026-12-19 12:09:51 WARNING check 5: not possible with this taxonomy: `CD8+ T cells` is itself a `Cell_subtype` label, so there is no finer author label inside it and no within-CD8 composition term can be computed from these pseudobulks. The all-T decomposition (aim1_r9_decomposition.tsv) is the closest available evidence; a re-clustering of the T-cell compartment (Aim 3d) is what would answer the question (domain review H-3).
+2026-12-19 12:09:58 INFO post-hoc annex wrote: aim2_posthoc_spp1_decomposition.tsv, aim2_posthoc_myeloid_composition.tsv, aim2_posthoc_ec_markers.tsv, aim2_posthoc_ambient_spp1.tsv, aim2_posthoc_cd8_decomposition.tsv, aim2_posthoc_spp1_excluded_myeloid.tsv, aim2_posthoc_spp1_excluded_per_sample.tsv
+2026-12-19 12:09:58 INFO 16_posthoc_annex finished for KUL3

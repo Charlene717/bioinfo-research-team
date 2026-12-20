@@ -1,0 +1,23 @@
+# Aim-1 (SMC, GSE132465) implementation constants — owned by the Aim-1 analyst.
+# RULE: this file holds ONLY settings the frozen config/config.yaml does not define (cohort, contrast,
+# compute and output paths). Since plan amendment 2 (`g1-plan-amend-2`) every rule constant - C2 markers,
+# C7 rule, z-scope / sibling sets, unpaired interval level, trap-status file, confidence labels - is a
+# FROZEN key of config/config.yaml and is read from there; the duplicates were deleted (audit m-11).
+aim: 1
+cohort: SMC
+contrast: tumour_vs_normal            # plan §6: SMC Tumor vs matched Normal, paired, primary
+
+controls:
+  C6:
+    compartment: "Epithelial cells"   # plan §7.0 C6: tumour vs matched normal EPITHELIUM
+  C7:
+    enabled: true                     # C7 runs in the discovery cohort (plan §7.0; rule: config controls.C7_*)
+
+estimation:
+  gee_max_expanded_rows: 2000000      # memory safety cap for the Bernoulli expansion of the GEE sensitivity
+  de_n_cpus: 2                        # = config: threads
+
+reporting:
+  scorecard_file: results/tables/reproduction_scorecard.tsv
+  scorecard_cohort_file: results/tables/scorecard_SMC.tsv
+  summary_file: results/summary/aim-1.md

@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colorectal cancer scRNA-seq: results</title>
+<style>
+:root{--bg:#f5f6f8;--card:#fff;--ink:#1b2230;--ink2:#48506180;--ink3:#4a5263;--mute:#5f6877;--line:#e2e5eb;
+--acc:#12566b;--acc2:#1a7f8c;--case:#D55E00;--bord:#E69F00;--ctl:#0072B2;--up:#c0392b;--dn:#2b6cb0;--hi:#fff6cf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC","Segoe UI",Arial,sans-serif;font-size:14px;line-height:1.55}
+header{background:#0f3d49;color:#fff;padding:9px 18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;position:sticky;top:0;z-index:30}
+header h1{font-size:16px;margin:0;font-weight:600;flex:1;min-width:230px}
+header .sub{font-size:12px;color:#a8c6cb;font-weight:400;display:block;margin-top:1px}
+nav{display:flex;gap:3px;flex-wrap:wrap}
+nav button{background:transparent;color:#cde0e3;border:1px solid transparent;border-radius:6px;padding:5px 11px;font-size:13.5px;cursor:pointer;font-family:inherit}
+nav button.on{background:#fff;color:#0f3d49;font-weight:600}
+nav button:hover:not(.on){border-color:#4d7d87}
+.lang{background:#fff;color:#0f3d49;border:0;border-radius:6px;padding:5px 10px;cursor:pointer;font-weight:600;font-size:13px;font-family:inherit}
+main{max-width:1380px;margin:0 auto;padding:16px 18px 70px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:15px 16px;margin-bottom:15px}
+.card h2{font-size:15.5px;margin:0 0 3px}
+.card h3{font-size:13.5px;margin:14px 0 6px;color:var(--ink3)}
+.sub2{color:var(--ink3);font-size:12.8px;margin:0 0 10px}
+.note{color:var(--mute);font-size:12px;margin:6px 0 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:9px}
+.tile{border:1px solid var(--line);border-radius:8px;padding:9px 11px;background:#fcfdfd}
+.tile b{display:block;font-size:21px;font-weight:600;line-height:1.25}
+.tile span{color:var(--ink3);font-size:12.3px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+@media(max-width:980px){.g2,.g3{grid-template-columns:1fr}}
+table{border-collapse:collapse;width:100%;font-size:12.8px}
+th,td{border-bottom:1px solid var(--line);padding:4px 7px;text-align:left;white-space:nowrap}
+th{position:sticky;top:0;background:#eef1f4;cursor:pointer;user-select:none;font-weight:600;font-size:12.2px;z-index:2}
+th:hover{background:#e3e8ed}
+th.num,td.num{text-align:right;font-variant-numeric:tabular-nums}
+tbody tr:hover{background:#f2f8f9}
+.tw{max-height:460px;overflow:auto;border:1px solid var(--line);border-radius:8px}
+.ctl{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:9px 0}
+.ctl label{font-size:12.8px;color:var(--ink3);display:flex;gap:5px;align-items:center}
+input,select{font:inherit;font-size:12.8px;border:1px solid #c7cdd6;border-radius:6px;padding:4px 7px;background:#fff;font-family:inherit}
+input[type=search]{min-width:190px}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:6px;padding:5px 11px;cursor:pointer;font-size:12.8px;font-family:inherit}
+.btn.g{background:#fff;color:var(--acc);border:1px solid var(--acc)}
+.btn:hover{filter:brightness(1.12)}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
+.chip{border:1px solid var(--line);background:#fafbfc;border-radius:12px;padding:2px 9px;font-size:12px;cursor:pointer}
+.chip.on,.chip:hover{border-color:var(--acc);color:var(--acc);background:#eaf3f4}
+.legend{display:flex;gap:13px;flex-wrap:wrap;font-size:12.2px;color:var(--ink3);margin:5px 0 2px;align-items:center}
+.sw{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+svg{display:block;max-width:100%}
+.up{color:var(--case)}.dn{color:var(--ctl)}
+.sig{font-weight:700}
+.pill{display:inline-block;padding:0 6px;border-radius:9px;font-size:11.5px;border:1px solid var(--line);background:#f7f8fa;color:var(--ink3)}
+.tipbox{position:fixed;pointer-events:none;background:#1b2230;color:#fff;padding:5px 8px;border-radius:6px;font-size:12px;z-index:60;opacity:0;transition:opacity .08s;max-width:300px;white-space:pre-line}
+.empty{color:var(--mute);font-size:12.5px;padding:14px;text-align:center}
+.scrollx{overflow-x:auto}
+code{background:#f0f2f5;border-radius:4px;padding:0 4px;font-size:12px}
+ul.tight{margin:6px 0;padding-left:18px}ul.tight li{margin:2px 0}
+#banner{flex-basis:100%;background:#fff3cd;color:#3d2e00;border:1px solid #e0b800;border-radius:6px;padding:6px 10px;font-size:13px;font-weight:600;line-height:1.4}
+footer{max-width:1380px;margin:0 auto;padding:0 18px 40px;color:var(--ink3);font-size:12px}
+.warn{background:#fff3cd;border:1px solid #e0b800;border-radius:8px;padding:7px 10px;font-size:12.8px;color:#3d2e00;margin:8px 0}
+.post{opacity:.78;border-left:3px dashed #8a6d00;padding-left:8px}
+.src{font-size:11.5px;color:var(--ink3);margin:8px 0 0}
+tr.sel{background:#fff6cf}
+.wrapcells td{white-space:normal}
+tr.grey td{color:#7a8190}
+</style>
+</head>
+<body>
+<header>
+  <h1 id="ttl"> <span class="sub" id="sttl"></span></h1>
+  <nav id="nav"></nav>
+  <button class="lang" id="langBtn">EN</button>
+  <div id="banner" role="note"></div>
+</header>
+<main id="app"></main>
+<footer id="foot"></footer>
+<div class="tipbox" id="tip"></div>
+
+<script id="data" type="application/json">/*__DATA__*/</script>
+<script>
+"use strict";
+const RAW = JSON.parse(document.getElementById('data').textContent);
+const DB = RAW.tables;
+function b64bytes(s){ const b = atob(s), a = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); return a; }
+function b64u16(s){ const b = b64bytes(s); return new Uint16Array(b.buffer, b.byteOffset, b.length >> 1); }
+/* 稀疏基因表現量：索引用 LEB128 存「相鄰間距」，值用 u8。
+   展開成長度 n 的 Uint8Array（沒出現的細胞就是 0）。 */
+function b64sparse(iS, vS, n){
+  const ib = b64bytes(iS), vb = b64bytes(vS), out = new Uint8Array(n);
+  let p = 0, acc = 0, sh = 0, pos = -1, k = 0;
+  while (p < ib.length){
+    const c = ib[p++];
+    acc |= (c & 127) << sh;
+    if (c & 128){ sh += 7; continue; }
+    pos += acc; acc = 0; sh = 0;
+    if (pos >= 0 && pos < n) out[pos] = vb[k];
+    k++;
+  }
+  return out;
+}
+let LANG = 'en';
+
+
+/* ---------------- i18n ----------------
+   整份網頁的中英文字串都放這裡，畫圖的程式只寫 t('key')，不要寫死中文。
+   zh 與 en 的 key 必須一一對應；少掉的 key 會原樣印出 key 名稱。
+   分頁名稱放在 tabs.<分頁 key>，和 TABS 陣列的 key 一致。      */
+const L = {zh: {}, en: {}};   /* strings are defined in views.js */
+
+const t = k => { const d = L[LANG]; return k.split('.').reduce((o, p) => (o || {})[p], d) ?? k; };
+
+/* ---------------- data helpers ---------------- */
+function T(k){ return DB[k] || {cols:[], rows:[]}; }
+function objs(k){
+  const d = T(k); if (d._o) return d._o;
+  d._o = d.rows.map(r => { const o = {}; d.cols.forEach((c, i) => o[c] = r[i]); return o; });
+  return d._o;
+}
+const uniq = (a) => [...new Set(a)].filter(v => v !== null && v !== undefined && v !== '');
+const by = (arr, f) => { const m = new Map(); arr.forEach(x => { const k = f(x); if (!m.has(k)) m.set(k, []); m.get(k).push(x); }); return m; };
+function fmt(v, d){
+  if (v === null || v === undefined || v === '') return '';
+  if (typeof v !== 'number') return String(v);
+  if (v === 0) return '0';
+  const a = Math.abs(v);
+  if (d === undefined && Number.isInteger(v) && a < 1e9) return v.toLocaleString();
+  if (a < 1e-3 || a >= 1e6) return v.toExponential(1);
+  return v.toFixed(d === undefined ? (a < 1 ? 3 : a < 100 ? 2 : 0) : d);
+}
+function niceStep(range){
+  if (!isFinite(range) || range <= 0) return 1;
+  const raw = range / 4, mag = Math.pow(10, Math.floor(Math.log10(raw))), n = raw / mag;
+  return (n <= 1 ? 1 : n <= 2 ? 2 : n <= 2.5 ? 2.5 : n <= 5 ? 5 : 10) * mag;
+}
+function quantile(s, q){ if (!s.length) return NaN; const a = [...s].sort((x, y) => x - y); const p = (a.length - 1) * q, lo = Math.floor(p), hi = Math.ceil(p); return lo === hi ? a[lo] : a[lo] + (a[hi] - a[lo]) * (p - lo); }
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* ---------------- tooltip ---------------- */
+const tipEl = document.getElementById('tip');
+function tipOn(e, html){ tipEl.textContent = html; tipEl.style.opacity = 1; tipMove(e); }
+function tipMove(e){ const p = 14; let x = e.clientX + p, y = e.clientY + p;
+  if (x + tipEl.offsetWidth > innerWidth) x = e.clientX - tipEl.offsetWidth - p;
+  if (y + tipEl.offsetHeight > innerHeight) y = e.clientY - tipEl.offsetHeight - p;
+  tipEl.style.left = x + 'px'; tipEl.style.top = y + 'px'; }
+function tipOff(){ tipEl.style.opacity = 0; }
+function hover(el, text){ el.addEventListener('mouseenter', e => tipOn(e, text)); el.addEventListener('mousemove', tipMove); el.addEventListener('mouseleave', tipOff); }
+
+/* ---------------- generic table ---------------- */
+function tableEl(data, opt){
+  opt = opt || {};
+  const cols = opt.cols || data.cols;
+  const ci = cols.map(c => data.cols.indexOf(c));
+  let rows = data.rows.slice();
+  if (opt.where) rows = rows.filter(opt.where);
+  const wrap = document.createElement('div');
+  const bar = document.createElement('div'); bar.className = 'ctl';
+  const q = document.createElement('input'); q.type = 'search'; q.placeholder = t('filter');
+  const cnt = document.createElement('span'); cnt.className = 'note'; cnt.style.margin = '0';
+  /* 列數少的時候不放篩選框：整張表一眼就看得完，搜尋框只是佔位子。
+     門檻可用 opt.filterMin 覆寫；設 opt.filter:false 可強制不放。 */
+  const FILTER_MIN = opt.filterMin === undefined ? 9 : opt.filterMin;
+  const showFilter = opt.filter !== false && rows.length >= FILTER_MIN;
+  if (showFilter) bar.appendChild(q);
+  bar.appendChild(cnt);
+  if (opt.extraControls) opt.extraControls.forEach(c => bar.appendChild(c));
+  const tw = document.createElement('div'); tw.className = 'tw';
+  const tb = document.createElement('table');
+  tw.appendChild(tb); wrap.appendChild(bar); wrap.appendChild(tw);
+  let sortCol = opt.sort ? cols.indexOf(opt.sort) : -1, sortDir = opt.desc === false ? 1 : -1;
+  const isNum = ci.map(i => data.rows.some(r => typeof r[i] === 'number'));
+  function draw(){
+    const term = q.value.trim().toLowerCase();
+    let rs = rows;
+    if (term) rs = rs.filter(r => ci.some(i => String(r[i] ?? '').toLowerCase().includes(term)));
+    if (sortCol >= 0){
+      const i = ci[sortCol];
+      rs = rs.slice().sort((a, b) => {
+        const x = a[i], y = b[i];
+        if (x === null || x === undefined || x === '') return 1;
+        if (y === null || y === undefined || y === '') return -1;
+        return (typeof x === 'number' && typeof y === 'number') ? (x - y) * sortDir : String(x).localeCompare(String(y)) * sortDir;
+      });
+    }
+    const cap = opt.limit || 600;
+    const shown = rs.slice(0, cap);
+    cnt.textContent = rs.length + ' ' + t('rows') + (rs.length > cap ? ' · ' + t('showing') + ' ' + cap : '');
+    let h = '<thead><tr>' + cols.map((c, k) => '<th class="' + (isNum[k] ? 'num' : '') + '">' + esc(opt.labels && opt.labels[c] || c) + (sortCol === k ? (sortDir < 0 ? ' ▾' : ' ▴') : '') + '</th>').join('') + '</tr></thead><tbody>';
+    h += shown.map(r => '<tr>' + ci.map((i, k) => {
+      let v = r[i];
+      if (opt.cell && opt.cell[cols[k]]) return opt.cell[cols[k]](v, r);
+      return '<td class="' + (isNum[k] ? 'num' : '') + '">' + esc(fmt(v)) + '</td>';
+    }).join('') + '</tr>').join('');
+    h += '</tbody>';
+    if (!shown.length) h = '<tbody><tr><td class="empty">' + t('none') + '</td></tr></tbody>';
+    tb.innerHTML = h;
+    tb.querySelectorAll('th').forEach((th, k) => th.onclick = () => { if (sortCol === k) sortDir = -sortDir; else { sortCol = k; sortDir = -1; } draw(); });
+  }
+  q.addEventListener('input', draw); draw();
+  return wrap;
+}
+
+/* ---------------- SVG primitives ---------------- */
+const NS = 'http://www.w3.org/2000/svg';
+function svg(w, h){ const s = document.createElementNS(NS, 'svg'); s.setAttribute('viewBox', '0 0 ' + w + ' ' + h); s.setAttribute('width', '100%'); s.style.maxWidth = w + 'px'; return s; }
+function el(tag, attrs, parent){ const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+function txt(p, x, y, s, o){ const e = el('text', Object.assign({x, y, 'font-size': 11, fill: '#4a5263'}, o || {}), p); e.textContent = s; return e; }
+function axisX(p, x0, x1, y, lo, hi, label, ticks){
+  el('line', {x1: x0, x2: x1, y1: y, y2: y, stroke: '#c7cdd6'}, p);
+  const n = ticks || 5;
+  for (let i = 0; i <= n; i++){
+    const v = lo + (hi - lo) * i / n, x = x0 + (x1 - x0) * i / n;
+    el('line', {x1: x, x2: x, y1: y, y2: y + 4, stroke: '#c7cdd6'}, p);
+    txt(p, x, y + 15, fmt(v, Math.abs(hi - lo) < 3 ? 1 : 0), {'text-anchor': 'middle', 'font-size': 10});
+  }
+  if (label) txt(p, (x0 + x1) / 2, y + 30, label, {'text-anchor': 'middle', 'font-size': 11});
+}
+function heatColor(v, max){ if (v === null || isNaN(v)) return '#eef0f3'; const f = Math.max(0, Math.min(1, v / max)); const c = [[247, 251, 249], [150, 198, 180], [31, 95, 74]];   /* 對照＝墨綠 */ const i = f < .5 ? 0 : 1, g = f < .5 ? f * 2 : (f - .5) * 2; const a = c[i], b = c[i + 1]; return 'rgb(' + a.map((x, k) => Math.round(x + (b[k] - x) * g)).join(',') + ')'; }
+function divColor(v, max){ const f = Math.max(-1, Math.min(1, v / max)); if (f >= 0) return 'rgb(' + [255 - 63 * f, 255 - 196 * f, 255 - 212 * f].map(Math.round).join(',') + ')'; const g = -f; return 'rgb(' + [255 - 212 * g, 255 - 147 * g, 255 - 79 * g].map(Math.round).join(',') + ')'; }
+
+/* forest plot: items [{label, est, lo, hi, sig, n}] */
+function forest(items, opt){
+  opt = opt || {};
+  const padL = opt.padL || 150, w = opt.w || 640, rowH = opt.rowH || 20, h = items.length * rowH + 64;
+  const rightW = opt.right ? 30 : 0;
+  const s = svg(w, h);
+  const vals = items.flatMap(d => [d.lo, d.hi, d.est]).filter(v => typeof v === 'number' && isFinite(v));
+  let lo = opt.lo !== undefined ? opt.lo : Math.min(...vals, 0);
+  let hi = opt.hi !== undefined ? opt.hi : Math.max(...vals, 0);
+  const pad = (hi - lo) * .08 || .5; lo -= pad; hi += pad;
+  const x0 = padL, x1 = w - 28 - rightW;
+  let X;
+  if (opt.symlog){
+    /* 和簡報一樣：±opt.symlog 以內是線性，之外用對數壓縮，大效應才不會把小效應壓扁 */
+    const c0 = opt.symlog, cap = Math.max(Math.abs(lo), Math.abs(hi), c0 * 2), lin = .42;
+    const f = v => { const a = Math.min(Math.abs(v), cap), s = v < 0 ? -1 : 1;
+      return a <= c0 ? s * (a / c0) * lin
+                     : s * (lin + (1 - lin) * Math.log10(a / c0) / Math.log10(cap / c0)); };
+    const mid = (x0 + x1) / 2, half = (x1 - x0) / 2;
+    X = v => mid + f(v) * half;
+    opt._ticks = [-cap, -c0, 0, c0, cap];
+  } else {
+    X = v => x0 + (v - lo) / (hi - lo) * (x1 - x0);
+  }
+  el('line', {x1: X(0), x2: X(0), y1: 14, y2: items.length * rowH + 18, stroke: '#aab2bd', 'stroke-dasharray': '3 3'}, s);
+  /* 0 的虛線（和簡報一樣） */
+  el('line', {x1: X(0), x2: X(0), y1: 16, y2: items.length * rowH + 22,
+              stroke: '#9fb0bd', 'stroke-dasharray': '3 3'}, s);
+  items.forEach((d, i) => {
+    const y = 26 + i * rowH;
+    txt(s, padL - 8, y + 4, d.label, {'text-anchor': 'end', 'font-size': 11.5, fill: '#1b2230'});
+    if (typeof d.est !== 'number' || !isFinite(d.est)) return;
+    /* 合併效應那張照簡報用深色；單純效應量的森林圖才用正紅負藍 */
+    const col = opt.diamond ? '#123a4a' : (d.est >= 0 ? 'var(--up)' : 'var(--dn)');
+    if (isFinite(d.lo) && isFinite(d.hi)) el('line', {x1: X(d.lo), x2: X(d.hi), y1: y, y2: y, stroke: col, 'stroke-width': 1.6}, s);
+    /* 逐資料集的點（簡報正文那張的彩色小點） */
+    if (d.dots && d.dots.length) d.dots.forEach(p2 => {
+      if (typeof p2.v !== 'number' || !isFinite(p2.v)) return;
+      const dc = el('circle', {cx: X(p2.v), cy: y, r: 2.6, fill: p2.c || '#8a92a3',
+                               'fill-opacity': .95, stroke: '#fff', 'stroke-width': .6}, s);
+      hover(dc, (d.label || '') + '\n' + (p2.tip || fmt(p2.v)));
+    });
+    let c;
+    if (opt.diamond){
+      /* 合併效應用菱形，和簡報一致：實心＝通過 BH，空心＝未達 */
+      const cx = X(d.est), r = 5;
+      c = el('polygon', {points: [cx, y - r, cx + r, y, cx, y + r, cx - r, y].join(' '),
+        fill: d.sig ? '#123a4a' : '#fff', stroke: '#123a4a', 'stroke-width': 1.5}, s);
+    } else {
+      c = el('circle', {cx: X(d.est), cy: y, r: 4.2, fill: d.sig ? col : '#fff', stroke: col, 'stroke-width': 1.6}, s);
+    }
+    hover(c, d.label + '\n' + t('lfc') + ' ' + fmt(d.est) + (isFinite(d.lo) ? '  [' + fmt(d.lo) + ', ' + fmt(d.hi) + ']' : '') + (d.extra ? '\n' + d.extra : ''));
+    if (opt.right && d.right !== undefined && d.right !== '')
+      txt(s, w - 6, y + 4, String(d.right), {'text-anchor': 'end', 'font-size': 10.5,
+        fill: d.rightHot ? '#b45309' : '#9aa3ad', 'font-weight': d.rightHot ? 700 : 400});
+  });
+  if (opt.right) txt(s, w - 6, 14, opt.right, {'text-anchor': 'end', 'font-size': 10, fill: 'var(--mute)'});
+  if (opt.symlog){
+    /* 自訂刻度：−cap、−c、0、c、cap */
+    const yA = items.length * rowH + 22;
+    el('line', {x1: x0, x2: x1, y1: yA, y2: yA, stroke: '#c7cdd6'}, s);
+    opt._ticks.forEach(v => {
+      const x = X(v);
+      el('line', {x1: x, x2: x, y1: yA, y2: yA + 4, stroke: '#c7cdd6'}, s);
+      txt(s, x, yA + 15, fmt(v), {'text-anchor': 'middle', 'font-size': 10});
+    });
+    txt(s, (x0 + x1) / 2, yA + 30, opt.xlabel || t('lfc'),
+        {'text-anchor': 'middle', 'font-size': 10.5, fill: '#6b7280'});
+  } else {
+    axisX(s, padL, w - 28 - rightW, items.length * rowH + 22, lo, hi, opt.xlabel || t('lfc'));
+  }
+  return s;
+}
+
+/* box + jitter: groups [{label, values, color}] */
+function boxes(groups, opt){
+  opt = opt || {};
+  const w = opt.w || 700, padL = 56, padB = opt.padB || 74, h = (opt.h || 260) + padB;
+  const s = svg(w, h);
+  const all = groups.flatMap(g => (g.values || []).concat(g.stats ? [g.stats.mn, g.stats.mx] : []))
+                    .filter(v => typeof v === 'number' && isFinite(v));
+  let hi = Math.max(...all, 0), lo = opt.lo !== undefined ? opt.lo : Math.min(...all, 0);
+  if (hi === lo) hi = lo + 1;
+  const step = niceStep(hi - lo);
+  hi = Math.ceil(hi / step) * step; lo = Math.floor(lo / step) * step;
+  const plotH = h - padB - 14;
+  const Y = v => 14 + plotH - (v - lo) / (hi - lo) * plotH;
+  for (let v = lo; v <= hi + 1e-9; v += step){
+    const y = Y(v);
+    el('line', {x1: padL, x2: w - 10, y1: y, y2: y, stroke: '#eef0f3'}, s);
+    txt(s, padL - 6, y + 3.5, fmt(Math.abs(v) < 1e-9 ? 0 : v), {'text-anchor': 'end', 'font-size': 10});
+  }
+  if (opt.ylabel) txt(s, 13, 14 + plotH / 2, opt.ylabel, {'text-anchor': 'middle', 'font-size': 10.5, fill: '#6b7280', transform: 'rotate(-90 13 ' + (14 + plotH / 2) + ')'});
+  /* opt.pair = 每一組裡有幾個盒（通常 2：對照、疾病組）。
+     同一組的盒靠在一起，不同組之間留一段距離。 */
+  const P = Math.max(1, opt.pair || 1);
+  const nSlot = Math.ceil(groups.length / P);
+  const slotW = (w - padL - 14) / nSlot;
+  const inner = P > 1 ? Math.min(slotW * .34, 30) : 0;
+  const bw = slotW;
+  groups.forEach((g, i) => {
+    const si = Math.floor(i / P), mi = i % P;
+    const cx = padL + slotW * (si + .5) + (mi - (P - 1) / 2) * inner;
+    const bwi = P > 1 ? Math.max(5, Math.min(13, inner * .42)) : Math.min(26, slotW * .42);
+    const vs = g.values.filter(v => typeof v === 'number' && isFinite(v));
+    const col = g.color || 'var(--acc2)';
+    if (!vs.length && g.stats){
+      /* 來源只給五數綜合（沒有逐一捐贈者的點）時就照畫，盒與鬚一樣是真的分布 */
+      const S = g.stats;
+      el('line', {x1: cx, x2: cx, y1: Y(S.mx), y2: Y(S.mn), stroke: '#aab2bd'}, s);
+      el('line', {x1: cx - bwi * .6, x2: cx + bwi * .6, y1: Y(S.mx), y2: Y(S.mx), stroke: '#aab2bd'}, s);
+      el('line', {x1: cx - bwi * .6, x2: cx + bwi * .6, y1: Y(S.mn), y2: Y(S.mn), stroke: '#aab2bd'}, s);
+      const rc = el('rect', {x: cx - bwi, y: Y(S.q3), width: bwi * 2, height: Math.max(1, Y(S.q1) - Y(S.q3)),
+                             fill: col, 'fill-opacity': .18, stroke: col}, s);
+      hover(rc, g.label + '\nn = ' + S.n + '\nmax ' + fmt(S.mx) + '\nQ3 ' + fmt(S.q3) +
+                '\nmedian ' + fmt(S.med) + '\nQ1 ' + fmt(S.q1) + '\nmin ' + fmt(S.mn));
+      el('line', {x1: cx - bwi, x2: cx + bwi, y1: Y(S.med), y2: Y(S.med), stroke: col, 'stroke-width': 2}, s);
+    }
+    if (vs.length){
+      const q1 = quantile(vs, .25), med = quantile(vs, .5), q3 = quantile(vs, .75);
+      el('line', {x1: cx, x2: cx, y1: Y(Math.min(...vs)), y2: Y(Math.max(...vs)), stroke: '#aab2bd'}, s);
+      el('rect', {x: cx - bwi, y: Y(q3), width: bwi * 2, height: Math.max(1, Y(q1) - Y(q3)), fill: col, 'fill-opacity': .18, stroke: col}, s);
+      el('line', {x1: cx - bwi, x2: cx + bwi, y1: Y(med), y2: Y(med), stroke: col, 'stroke-width': 2}, s);
+      vs.forEach((v, k) => {
+        const jx = cx + ((k * 2654435761 % 1000) / 1000 - .5) * bwi * 1.5;
+        const c = el('circle', {cx: jx, cy: Y(v), r: 2.2, fill: col, 'fill-opacity': .55}, s);
+        if (g.names) hover(c, g.label + '\n' + g.names[k] + ': ' + fmt(v));
+      });
+    }
+    if (P > 1){
+      /* 組內只標條件（小字、正立），組名標在整組的中間 */
+      txt(s, cx, h - padB + 12, g.short || g.label,
+          {'text-anchor': 'middle', 'font-size': 9.5, fill: col});
+      if (mi === P - 1){
+        const gx = padL + slotW * (si + .5);
+        const lab = txt(s, gx, h - padB + 28, g.group || '',
+          {'text-anchor': 'end', 'font-size': 10.5,
+           transform: 'rotate(-32 ' + gx + ' ' + (h - padB + 28) + ')'});
+        if (g.sub) hover(lab, g.sub);
+      }
+    } else {
+      const lab = txt(s, cx, h - padB + 14, g.label, {'text-anchor': 'end', 'font-size': 10.5, transform: 'rotate(-38 ' + cx + ' ' + (h - padB + 14) + ')'});
+      if (g.sub) hover(lab, g.sub);
+    }
+  });
+  el('line', {x1: padL, x2: w - 10, y1: 14 + plotH, y2: 14 + plotH, stroke: '#c7cdd6'}, s);
+  return s;
+}
+
+/* heatmap: rows[], cols[], get(r,c) -> number|null */
+/* 腫瘤組用暖色、對照用冷色，兩張並排時一眼分得開。
+   opt.pal: 'case' 暖色 | 'ctl' 冷色（預設） */
+function heatColorWarm(v, max){
+  if (v === null || isNaN(v)) return '#eef0f3';
+  const f = Math.max(0, Math.min(1, v / max));
+  const c = [[255, 250, 242], [244, 190, 126], [196, 106, 12]];   /* 疾病組＝橘 */
+  const i = f < .5 ? 0 : 1, g = f < .5 ? f * 2 : (f - .5) * 2;
+  const a = c[i], b = c[i + 1];
+  return 'rgb(' + a.map((x, k) => Math.round(x + (b[k] - x) * g)).join(',') + ')';
+}
+function heatScale(opt){
+  return opt && opt.pal === 'case' ? heatColorWarm : heatColor;
+}
+function heat(rowsL, colsL, get, opt){
+  opt = opt || {};
+  const cw = opt.cw || 34, ch = opt.ch || 20, padL = opt.padL || 150, padT = opt.padT || 76;
+  const w = padL + colsL.length * cw + 14, h = padT + rowsL.length * ch + 10 + (opt.xlab || opt.ylab ? 6 : 0);
+  const s = svg(w, h);
+  let max = opt.max;
+  if (max === undefined){ max = 0; rowsL.forEach(r => colsL.forEach(c => { const v = get(r, c); if (typeof v === 'number' && isFinite(v)) max = Math.max(max, Math.abs(v)); })); max = max || 1; }
+  colsL.forEach((c, j) => txt(s, padL + cw * (j + .5), padT - 6, c, {'text-anchor': 'start', 'font-size': 10.5, transform: 'rotate(-55 ' + (padL + cw * (j + .5)) + ' ' + (padT - 6) + ')'}));
+  rowsL.forEach((r, i) => {
+    txt(s, padL - 7, padT + ch * (i + .65), r, {'text-anchor': 'end', 'font-size': 11});
+    colsL.forEach((c, j) => {
+      const v = get(r, c);
+      const rect = el('rect', {x: padL + cw * j + .5, y: padT + ch * i + .5, width: cw - 1, height: ch - 1,
+        fill: v === null || v === undefined || isNaN(v) ? '#f4f6f8' : (opt.diverging ? divColor(v, max) : heatScale(opt)(v, max)), stroke: '#fff'}, s);
+      if (v !== null && v !== undefined && !isNaN(v)) hover(rect, r + ' → ' + c + '\n' + (opt.vlabel || t('tipVal')) + ': ' + fmt(v));
+    });
+  });
+  /* 軸標註：縱軸在左上、橫軸在右上，講清楚誰是 sender、誰是 receiver */
+  if (opt.ylab) txt(s, 4, padT - 10, opt.ylab, {'font-size': 11, 'font-weight': 600, fill: 'var(--ink3)'});
+  if (opt.xlab) txt(s, padL + colsL.length * cw + 10, padT + 4, opt.xlab,
+                    {'font-size': 11, 'font-weight': 600, fill: 'var(--ink3)', 'text-anchor': 'end'});
+  const by0 = padT + rowsL.length * ch + 14, bx = padL, bwid = Math.min(150, colsL.length * cw);
+  for (let i = 0; i < 40; i++){
+    const f = i / 39, v = opt.diverging ? (f * 2 - 1) * max : f * max;
+    el('rect', {x: bx + bwid * f, y: by0, width: bwid / 39 + .6, height: 8,
+      fill: opt.diverging ? divColor(v, max) : heatScale(opt)(v, max)}, s);
+  }
+  txt(s, bx, by0 + 19, opt.diverging ? fmt(-max) : '0', {'font-size': 9.5});
+  txt(s, bx + bwid, by0 + 19, fmt(max), {'text-anchor': 'end', 'font-size': 9.5});
+  txt(s, bx + bwid + 8, by0 + 7, opt.vlabel || '', {'font-size': 10});
+  s.setAttribute('viewBox', '0 0 ' + w + ' ' + (by0 + 26));
+  s.style.maxWidth = w + 'px';
+  return s;
+}
+
+/* bar chart: items [{label, value, color}] */
+function bars(items, opt){
+  opt = opt || {};
+  const w = opt.w || 640, padL = opt.padL || 150, rowH = 19, h = items.length * rowH + 42;
+  const s = svg(w, h);
+  const max = Math.max(...items.map(d => Math.abs(d.value) || 0), 1e-9);
+  items.forEach((d, i) => {
+    const y = 12 + i * rowH;
+    txt(s, padL - 7, y + 12, d.label, {'text-anchor': 'end', 'font-size': 11});
+    const bw = Math.max(1, Math.abs(d.value) / max * (w - padL - 60));
+    const r = el('rect', {x: padL, y: y + 3, width: bw, height: rowH - 8, fill: d.color || 'var(--acc2)', 'fill-opacity': .85, rx: 2}, s);
+    hover(r, d.label + ': ' + fmt(d.value) + (d.extra ? '\n' + d.extra : ''));
+    txt(s, padL + bw + 5, y + 12, fmt(d.value), {'font-size': 10.5});
+  });
+  return s;
+}
+
+/* ---------------- layout helpers ---------------- */
+function card(title, subtitle){
+  const c = document.createElement('div'); c.className = 'card';
+  if (title){ const h = document.createElement('h2'); h.textContent = title; c.appendChild(h); }
+  if (subtitle){ const p = document.createElement('p'); p.className = 'sub2'; p.textContent = subtitle; c.appendChild(p); }
+  return c;
+}
+function h3(c, s){ const e = document.createElement('h3'); e.textContent = s; c.appendChild(e); return e; }
+function note(c, s){ const e = document.createElement('p'); e.className = 'note'; e.textContent = s; c.appendChild(e); return e; }
+function select(options, onchange, value){
+  const s = document.createElement('select');
+  options.forEach(o => { const op = document.createElement('option'); op.value = o.v !== undefined ? o.v : o; op.textContent = o.l !== undefined ? o.l : o; s.appendChild(op); });
+  if (value !== undefined) s.value = value;
+  s.onchange = () => onchange(s.value);
+  return s;
+}
+async function saveCsv(filename, text){
+  const data = '\ufeff' + text;
+  try {
+    const blob = new Blob([data], {type: 'text/csv;charset=utf-8'});
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+    a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+    return true;
+  } catch (e) { return false; }
+}
+function labeled(text, node){ const l = document.createElement('label'); l.appendChild(document.createTextNode(text)); l.appendChild(node); return l; }
+/* SVG 文字的概略寬度（9.8px 字）。中日韓字元約一個全形寬，其餘約 0.56 em。
+   只用來排版圖例，不需要精準。 */
+function textW(str, px){
+  const sz = px || 9.8;
+  let n = 0;
+  for (const ch of String(str)) n += /[\u2E80-\u9FFF\uF900-\uFAFF\uFF00-\uFF60]/.test(ch) ? 1 : 0.56;
+  return n * sz;
+}
+function legend(items){
+  const d = document.createElement('div'); d.className = 'legend';
+  items.forEach(i => { const s = document.createElement('span'); s.innerHTML = '<span class="sw" style="background:' + i.c + '"></span>' + esc(i.l); d.appendChild(s); });
+  return d;
+}
+function wrapScroll(node){ const d = document.createElement('div'); d.className = 'scrollx'; d.appendChild(node); return d; }
+
+/*__CHARTS__*/
+
+/*__VIEWS__*/
+
+/* ---------------- app ----------------
+   TABS 決定分頁順序；每個 key 都要在 views.js 裡有 VIEWS.<key>，
+   在 i18n 的 tabs.<key> 裡有名稱。後面的 .filter() 是「資料不在就不要出現這個分頁」，
+   比留一個空白分頁好。                                              */
+const TABS = ['ov', 'ctl', 'sc', 'comp', 'expr', 'corr', 'aim3', 'meth'].filter(k => VIEWS[k]);
+let CUR = TABS[0];
+function render(){
+  document.documentElement.lang = LANG === 'zh' ? 'zh-Hant' : 'en';
+  document.getElementById('ttl').childNodes[0].nodeValue = t('title');
+  document.getElementById('sttl').textContent = t('sub');
+  document.getElementById('banner').textContent = t('banner');
+  document.getElementById('foot').textContent = t('footer');
+  document.title = t('title');
+  document.getElementById('langBtn').textContent = LANG === 'zh' ? 'EN' : '\u4e2d\u6587';
+  const nav = document.getElementById('nav'); nav.innerHTML = '';
+  TABS.forEach(k => {
+    const b = document.createElement('button'); b.textContent = t('tabs.' + k);
+    if (k === CUR) b.className = 'on';
+    b.onclick = () => { CUR = k; render(); window.scrollTo(0, 0); };
+    nav.appendChild(b);
+  });
+  const app = document.getElementById('app'); app.innerHTML = '';
+  (VIEWS[CUR] || (() => {}))(app);
+}
+document.getElementById('langBtn').onclick = () => { LANG = LANG === 'zh' ? 'en' : 'zh'; render(); };
+render();
+</script>
+</body>
+</html>

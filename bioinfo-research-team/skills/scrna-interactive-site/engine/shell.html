@@ -6,7 +6,7 @@
 <title>scRNA-seq interactive results</title>
 <style>
 :root{--bg:#f5f6f8;--card:#fff;--ink:#1b2230;--ink2:#48506180;--ink3:#4a5263;--mute:#8a92a3;--line:#e2e5eb;
---acc:#12566b;--acc2:#1a7f8c;--ipf:#e07b1f;--ctl:#1f5f4a;--up:#c0392b;--dn:#2b6cb0;--hi:#fff6cf}
+--acc:#12566b;--acc2:#1a7f8c;--case:#e07b1f;--ctl:#1f5f4a;--up:#c0392b;--dn:#2b6cb0;--hi:#fff6cf}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC","Segoe UI",Arial,sans-serif;font-size:14px;line-height:1.55}
 header{background:#0f3d49;color:#fff;padding:9px 18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;position:sticky;top:0;z-index:30}
@@ -50,7 +50,7 @@ input[type=search]{min-width:190px}
 .legend{display:flex;gap:13px;flex-wrap:wrap;font-size:12.2px;color:var(--ink3);margin:5px 0 2px;align-items:center}
 .sw{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:4px;vertical-align:-1px}
 svg{display:block;max-width:100%}
-.up{color:var(--ipf)}.dn{color:var(--ctl)}
+.up{color:var(--case)}.dn{color:var(--ctl)}
 .sig{font-weight:700}
 .pill{display:inline-block;padding:0 6px;border-radius:9px;font-size:11.5px;border:1px solid var(--line);background:#f7f8fa;color:var(--ink3)}
 .tipbox{position:fixed;pointer-events:none;background:#1b2230;color:#fff;padding:5px 8px;border-radius:6px;font-size:12px;z-index:60;opacity:0;transition:opacity .08s;max-width:300px;white-space:pre-line}
@@ -108,7 +108,7 @@ const L = {
   filter:'篩選', rows:'列', showing:'顯示', all:'全部', none:'沒有符合的資料',
   download:'下載 CSV', dlCsv:'下載資料（CSV）', dlFail:'下載失敗，請改用瀏覽器的另存。',
   dpTable:'實際數字', dpRows:'{n} 列',
-  gene:'基因', pop:'細胞群', cond:'條件', ipf:'疾病組', ctl:'對照',
+  gene:'基因', pop:'細胞群', cond:'條件', case:'疾病組', ctl:'對照',
   dataset:'資料集', cells:'細胞數', donors:'捐贈者', types:'細胞型別',
   padj:'校正後 p 值', lfc:'log2 倍數變化', nsig:'未達顯著', donor:'捐贈者',
   up:'疾病組上升', down:'疾病組下降', dir:'方向', metric:'量測', level:'標註層級',
@@ -125,7 +125,7 @@ const L = {
   filter:'Filter', rows:'rows', showing:'showing', all:'All', none:'No matching rows',
   download:'Download CSV', dlCsv:'Download data (CSV)', dlFail:'Download failed; use the browser Save as instead.',
   dpTable:'The numbers', dpRows:'{n} rows',
-  gene:'Gene', pop:'Population', cond:'Condition', ipf:'Disease', ctl:'Control',
+  gene:'Gene', pop:'Population', cond:'Condition', case:'Disease', ctl:'Control',
   dataset:'Dataset', cells:'Cells', donors:'Donors', types:'Cell types',
   padj:'adjusted p', lfc:'log2 fold change', nsig:'not significant', donor:'Donor',
   up:'Up in disease', down:'Down in disease', dir:'Direction', metric:'Value', level:'Annotation level',
@@ -397,7 +397,7 @@ function boxes(groups, opt){
 
 /* heatmap: rows[], cols[], get(r,c) -> number|null */
 /* 疾病組用暖色、對照用冷色，兩張並排時一眼分得開。
-   opt.pal: 'ipf' 暖色 | 'ctl' 冷色（預設） */
+   opt.pal: 'case' 暖色 | 'ctl' 冷色（預設） */
 function heatColorWarm(v, max){
   if (v === null || isNaN(v)) return '#eef0f3';
   const f = Math.max(0, Math.min(1, v / max));
@@ -407,7 +407,7 @@ function heatColorWarm(v, max){
   return 'rgb(' + a.map((x, k) => Math.round(x + (b[k] - x) * g)).join(',') + ')';
 }
 function heatScale(opt){
-  return opt && opt.pal === 'ipf' ? heatColorWarm : heatColor;
+  return opt && opt.pal === 'case' ? heatColorWarm : heatColor;
 }
 function heat(rowsL, colsL, get, opt){
   opt = opt || {};

@@ -1,0 +1,22 @@
+2026-12-19 07:46:18 INFO === 06_controls_c1_c8 started (UTC 2026-12-19T07:46:18Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 07:46:18 INFO C1 SMC: matrix=63689 annotation=63689 matched=63689 mismatches=0 pass=True
+2026-12-19 07:46:18 INFO C1 KUL3: matrix=27414 annotation=27414 matched=27414 mismatches=0 pass=True
+2026-12-19 07:46:41 INFO === 06_controls_c1_c8 started (UTC 2026-12-19T07:46:41Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 07:46:41 INFO C1 SMC: matrix=63689 annotation=63689 matched=63689 mismatches=0 pass=True
+2026-12-19 07:46:41 INFO C1 KUL3: matrix=27414 annotation=27414 matched=27414 mismatches=0 pass=True
+2026-12-19 07:46:42 INFO C8: 22 pairs, 7 discordant (6 among pairs with both members >= min200); c8_pass=False
+2026-12-19 07:46:42 WARNING C8 discordant pairs:
+pair_id     pair_type sample_a sample_b  XIST_a  XIST_b  Y_a   Y_b  discordant  both_members_pass_min200  min_umi_detection
+  KUL21  Tumor-Normal  KUL21-T  KUL21-N    True    True True False        True                      True                  1
+  KUL31  Tumor-Normal  KUL31-T  KUL31-N   False    True True  True        True                     False                  1
+  SMC08  Tumor-Normal  SMC08-T  SMC08-N   False    True True  True        True                      True                  1
+  SMC10  Tumor-Normal  SMC10-T  SMC10-N    True    True True False        True                      True                  1
+  KUL21 Border-Normal  KUL21-B  KUL21-N    True    True True False        True                      True                  1
+  KUL28 Border-Normal  KUL28-B  KUL28-N   False    True True  True        True                      True                  1
+  KUL31 Border-Normal  KUL31-B  KUL31-N   False    True True  True        True                      True                  1
+2026-12-19 07:46:42 INFO 06_controls_c1_c8 finished. Next: python analysis/07_gene_arm.py
+2026-12-19 07:53:08 INFO === 06_controls_c1_c8 started (UTC 2026-12-19T07:53:08Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 07:53:08 INFO C1 SMC: matrix=63689 annotation=63689 matched=63689 mismatches=0 pass=True
+2026-12-19 07:53:08 INFO C1 KUL3: matrix=27414 annotation=27414 matched=27414 mismatches=0 pass=True
+2026-12-19 07:53:09 INFO C8: 22 pairs, 0 discordant (0 among pairs with both members >= min200); c8_pass=True
+2026-12-19 07:53:09 INFO 06_controls_c1_c8 finished. Next: python analysis/07_gene_arm.py

@@ -1,0 +1,125 @@
+2026-12-19 10:13:35 INFO === 28_aim2_scorecard started (UTC 2026-12-19T10:13:35Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:13:35 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 10:13:35 INFO trap gate: trap_status.tsv -> required traps PASSED (proportions, de, de_from_cells, count_model), exit 0, code hash 9ff119b0735f
+2026-12-19 10:13:35 INFO wrote scorecard_KUL3.tsv (18 rows)
+2026-12-19 10:13:35 INFO wrote reproduction_scorecard.tsv (30 rows: 12 SMC + 18 KUL3)
+2026-12-19 10:13:35 WARNING deviation analysis: the combined scorecard is also written to results/tables/deviation_A3_scorecard.tsv; the pre-registered result stays 'not issued (C6 STOP)'
+2026-12-19 10:13:35 INFO   R1   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 10:13:35 INFO   R4   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 10:13:35 INFO   R7   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 10:13:35 INFO   R3   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 10:13:35 INFO   R5b  consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 10:13:35 INFO   R9   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 10:13:35 INFO   R1   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 10:13:35 INFO   R4   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 10:13:35 INFO   R7   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 10:13:35 INFO   R3   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 10:13:35 INFO   R5b  consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 10:13:35 INFO   R9   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 10:13:35 INFO   R2   annotation_sanity    label-unclear                  7.4.4-4-A3
+2026-12-19 10:13:35 INFO   R5a  annotation_sanity    label-unclear                  7.4.4-4-A3
+2026-12-19 10:13:35 INFO   R8   annotation_sanity    label-consistent               7.4.4-2-A3
+2026-12-19 10:13:35 INFO   R10  descriptive          no consistency label computed  7.5-C12-A3
+2026-12-19 10:13:35 INFO   R11  descriptive          no consistency label computed  7.5-C12-A3
+2026-12-19 10:13:35 INFO   R12  consistency_check                                   7.5-R12-A3
+2026-12-19 10:13:35 INFO 28_aim2_scorecard finished
+2026-12-19 11:35:43 INFO === 28_aim2_scorecard started (UTC 2026-12-19T11:35:43Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:35:43 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:35:43 INFO trap gate: trap_status.tsv -> required traps PASSED (proportions, de, de_from_cells, count_model), exit 0, code hash 244653be7b46
+2026-12-19 11:35:43 INFO wrote scorecard_KUL3.tsv (18 rows)
+2026-12-19 11:35:43 INFO wrote reproduction_scorecard.tsv (30 rows: 12 SMC + 18 KUL3)
+2026-12-19 11:35:43 WARNING deviation analysis: the combined scorecard is also written to results/tables/deviation_A3_scorecard.tsv (columns verdict_deviation_A3 / consistency_label_deviation_A3); reproduction_scorecard.tsv holds only the pre-registered result 'not issued (C6 STOP)'
+2026-12-19 11:35:43 INFO   R1   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 11:35:43 INFO   R4   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:35:43 INFO   R7   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:35:43 INFO   R3   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 11:35:43 INFO   R5b  consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:35:43 INFO   R9   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:35:43 INFO   R1   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 11:35:43 INFO   R4   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:35:43 INFO   R7   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:35:43 INFO   R3   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 11:35:43 INFO   R5b  consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:35:43 INFO   R9   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:35:43 INFO   R2   annotation_sanity    label-unclear                  7.4.4-4-A3
+2026-12-19 11:35:43 INFO   R5a  annotation_sanity    label-unclear                  7.4.4-4-A3
+2026-12-19 11:35:43 INFO   R8   annotation_sanity    label-consistent               7.4.4-2-A3
+2026-12-19 11:35:43 INFO   R10  descriptive          no consistency label computed  7.5-C12-A3
+2026-12-19 11:35:43 INFO   R11  descriptive          no consistency label computed  7.5-C12-A3
+2026-12-19 11:35:43 INFO   R12  consistency_check                                   7.5-R12-A3
+2026-12-19 11:35:43 INFO 28_aim2_scorecard finished
+2026-12-19 11:37:15 INFO === 28_aim2_scorecard started (UTC 2026-12-19T11:37:15Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:37:15 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:37:15 INFO trap gate: trap_status.tsv -> required traps PASSED (proportions, de, de_from_cells, count_model), exit 0, code hash 0e42ec035f2f
+2026-12-19 11:37:15 INFO wrote scorecard_KUL3.tsv (18 rows)
+2026-12-19 11:37:15 INFO wrote reproduction_scorecard.tsv (30 rows: 12 SMC + 18 KUL3)
+2026-12-19 11:37:15 WARNING deviation analysis: the combined scorecard is also written to results/tables/deviation_A3_scorecard.tsv (columns verdict_deviation_A3 / consistency_label_deviation_A3); reproduction_scorecard.tsv holds only the pre-registered result 'not issued (C6 STOP)'
+2026-12-19 11:37:15 INFO   R1   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 11:37:15 INFO   R4   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:37:15 INFO   R7   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:37:15 INFO   R3   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 11:37:15 INFO   R5b  consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:37:15 INFO   R9   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:37:15 INFO   R1   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 11:37:15 INFO   R4   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:37:15 INFO   R7   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:37:15 INFO   R3   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 11:37:15 INFO   R5b  consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:37:15 INFO   R9   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:37:15 INFO   R2   annotation_sanity    label-unclear                  7.4.4-4-A3
+2026-12-19 11:37:15 INFO   R5a  annotation_sanity    label-unclear                  7.4.4-4-A3
+2026-12-19 11:37:15 INFO   R8   annotation_sanity    label-consistent               7.4.4-2-A3
+2026-12-19 11:37:15 INFO   R10  descriptive          no consistency label computed  7.5-C12-A3
+2026-12-19 11:37:15 INFO   R11  descriptive          no consistency label computed  7.5-C12-A3
+2026-12-19 11:37:15 INFO   R12  consistency_check                                   7.5-R12-A3
+2026-12-19 11:37:15 INFO 28_aim2_scorecard finished
+2026-12-19 11:37:43 INFO === 28_aim2_scorecard started (UTC 2026-12-19T11:37:43Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:37:43 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:37:43 INFO trap gate: trap_status.tsv -> required traps PASSED (proportions, de, de_from_cells, count_model), exit 0, code hash 5b103385937f
+2026-12-19 11:37:43 INFO wrote scorecard_KUL3.tsv (18 rows)
+2026-12-19 11:37:43 INFO wrote reproduction_scorecard.tsv (30 rows: 12 SMC + 18 KUL3)
+2026-12-19 11:37:43 WARNING deviation analysis: the combined scorecard is also written to results/tables/deviation_A3_scorecard.tsv (columns verdict_deviation_A3 / consistency_label_deviation_A3); reproduction_scorecard.tsv holds only the pre-registered result 'not issued (C6 STOP)'
+2026-12-19 11:37:43 INFO   R1   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 11:37:43 INFO   R4   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:37:43 INFO   R7   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:37:43 INFO   R3   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 11:37:43 INFO   R5b  consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:37:43 INFO   R9   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:37:43 INFO   R1   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 11:37:43 INFO   R4   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:37:43 INFO   R7   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:37:43 INFO   R3   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 11:37:43 INFO   R5b  consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:37:43 INFO   R9   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 11:37:43 INFO   R2   annotation_sanity    label-unclear                  7.4.4-4-A3
+2026-12-19 11:37:43 INFO   R5a  annotation_sanity    label-unclear                  7.4.4-4-A3
+2026-12-19 11:37:43 INFO   R8   annotation_sanity    label-consistent               7.4.4-2-A3
+2026-12-19 11:37:43 INFO   R10  descriptive          no consistency label computed  7.5-C12-A3
+2026-12-19 11:37:43 INFO   R11  descriptive          no consistency label computed  7.5-C12-A3
+2026-12-19 11:37:43 INFO   R12  consistency_check                                   7.5-R12-A3
+2026-12-19 11:37:43 INFO 28_aim2_scorecard finished
+2026-12-19 12:09:59 INFO === 28_aim2_scorecard started (UTC 2026-12-19T12:09:59Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:09:59 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:09:59 INFO trap gate: trap_status.tsv -> required traps PASSED (proportions, de, de_from_cells, count_model), exit 0, code hash a43c6842be04
+2026-12-19 12:09:59 INFO wrote scorecard_KUL3.tsv (18 rows)
+2026-12-19 12:09:59 INFO wrote reproduction_scorecard.tsv (30 rows: 12 SMC + 18 KUL3)
+2026-12-19 12:09:59 WARNING deviation analysis: the combined scorecard is also written to results/tables/deviation_A3_scorecard.tsv (columns verdict_deviation_A3 / consistency_label_deviation_A3); reproduction_scorecard.tsv holds only the pre-registered result 'not issued (C6 STOP)'
+2026-12-19 12:09:59 INFO   R1   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 12:09:59 INFO   R4   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 12:09:59 INFO   R7   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 12:09:59 INFO   R3   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 12:09:59 INFO   R5b  consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 12:09:59 INFO   R9   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 12:09:59 INFO   R1   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 12:09:59 INFO   R4   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 12:09:59 INFO   R7   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 12:09:59 INFO   R3   consistency_check    directionally consistent       7.5-consistent-A3
+2026-12-19 12:09:59 INFO   R5b  consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 12:09:59 INFO   R9   consistency_check    not testable                   7.5-not_testable-A3
+2026-12-19 12:09:59 INFO   R2   annotation_sanity    label-unclear                  7.4.4-4-A3
+2026-12-19 12:09:59 INFO   R5a  annotation_sanity    label-unclear                  7.4.4-4-A3
+2026-12-19 12:09:59 INFO   R8   annotation_sanity    label-consistent               7.4.4-2-A3
+2026-12-19 12:09:59 INFO   R10  descriptive          no consistency label computed  7.5-C12-A3
+2026-12-19 12:09:59 INFO   R11  descriptive          no consistency label computed  7.5-C12-A3
+2026-12-19 12:09:59 INFO   R12  consistency_check                                   7.5-R12-A3
+2026-12-19 12:09:59 INFO 28_aim2_scorecard finished

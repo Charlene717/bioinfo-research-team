@@ -1,0 +1,30 @@
+2026-12-19 10:08:12 INFO === 12_aim1_composition started (UTC 2026-12-19T10:08:12Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 10:08:12 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 10:08:12 INFO [R1|tumour_vs_normal] Myofibroblasts / Stromal cells; labels present: ['Myofibroblasts']
+2026-12-19 10:08:13 INFO [R1|tumour_vs_normal] primary: n_pairs=9 n_used=9 zero_both=0 HL=5.073 CI=(4.018, 5.989) p=0.0039062 count_model=glm_fixed
+2026-12-19 10:08:13 INFO [R4|tumour_vs_normal] SPP1++SPP1+A+SPP1+B / Myeloids; labels present: ['SPP1+']
+2026-12-19 10:08:13 INFO [R4|tumour_vs_normal] primary: n_pairs=8 n_used=8 zero_both=0 HL=0.4233 CI=(-0.2324, 1.367) p=0.38281 count_model=glm_fixed
+2026-12-19 10:08:14 INFO [R7|tumour_vs_normal] Regulatory T cells / T cells; labels present: ['Regulatory T cells']
+2026-12-19 10:08:14 INFO [R7|tumour_vs_normal] primary: n_pairs=10 n_used=10 zero_both=0 HL=2.465 CI=(1.777, 3.283) p=0.0019531 count_model=glm_fixed
+2026-12-19 10:08:15 INFO wrote aim1_composition_estimates.tsv (21 rows) and aim1_composition_per_patient.tsv (90 pair rows)
+2026-12-19 10:08:15 INFO 12_aim1_composition finished for SMC
+2026-12-19 11:30:20 INFO === 12_aim1_composition started (UTC 2026-12-19T11:30:20Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 11:30:20 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 11:30:20 INFO [R1|tumour_vs_normal] Myofibroblasts / Stromal cells; labels present: ['Myofibroblasts']
+2026-12-19 11:30:20 INFO [R1|tumour_vs_normal] primary: n_pairs=9 n_used=9 zero_both=0 HL=5.073 CI=(4.018, 5.989) p=0.0039062 count_model=glm_fixed
+2026-12-19 11:30:20 INFO [R4|tumour_vs_normal] SPP1++SPP1+A+SPP1+B / Myeloids; labels present: ['SPP1+']
+2026-12-19 11:30:20 INFO [R4|tumour_vs_normal] primary: n_pairs=8 n_used=8 zero_both=0 HL=0.4233 CI=(-0.2324, 1.367) p=0.38281 count_model=glm_fixed
+2026-12-19 11:30:20 INFO [R7|tumour_vs_normal] Regulatory T cells / T cells; labels present: ['Regulatory T cells']
+2026-12-19 11:30:20 INFO [R7|tumour_vs_normal] primary: n_pairs=10 n_used=10 zero_both=0 HL=2.465 CI=(1.777, 3.283) p=0.0019531 count_model=glm_fixed
+2026-12-19 11:30:22 INFO wrote aim1_composition_estimates.tsv (21 rows) and aim1_composition_per_patient.tsv (90 pair rows)
+2026-12-19 11:30:22 INFO 12_aim1_composition finished for SMC
+2026-12-19 12:04:03 INFO === 12_aim1_composition started (UTC 2026-12-19T12:04:03Z), cwd=/home/claude/projects/crc-lee2020 ===
+2026-12-19 12:04:03 WARNING ANALYSIS MODE: deviation_A3 - pre-registered result = not issued (C6 STOP); everything below is a POST-DATA deviation analysis (post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen), rule ids suffixed -A3
+2026-12-19 12:04:04 INFO [R1|tumour_vs_normal] Myofibroblasts / Stromal cells; labels present: ['Myofibroblasts']
+2026-12-19 12:04:04 INFO [R1|tumour_vs_normal] primary: n_pairs=9 n_used=9 zero_both=0 HL=5.073 CI=(4.018, 5.989) p=0.0039062 count_model=glm_fixed
+2026-12-19 12:04:04 INFO [R4|tumour_vs_normal] SPP1++SPP1+A+SPP1+B / Myeloids; labels present: ['SPP1+']
+2026-12-19 12:04:04 INFO [R4|tumour_vs_normal] primary: n_pairs=8 n_used=8 zero_both=0 HL=0.4233 CI=(-0.2324, 1.367) p=0.38281 count_model=glm_fixed
+2026-12-19 12:04:05 INFO [R7|tumour_vs_normal] Regulatory T cells / T cells; labels present: ['Regulatory T cells']
+2026-12-19 12:04:05 INFO [R7|tumour_vs_normal] primary: n_pairs=10 n_used=10 zero_both=0 HL=2.465 CI=(1.777, 3.283) p=0.0019531 count_model=glm_fixed
+2026-12-19 12:04:06 INFO wrote aim1_composition_estimates.tsv (21 rows) and aim1_composition_per_patient.tsv (90 pair rows)
+2026-12-19 12:04:06 INFO 12_aim1_composition finished for SMC

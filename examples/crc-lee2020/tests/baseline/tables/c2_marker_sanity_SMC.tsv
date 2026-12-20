@@ -1,0 +1,15 @@
+cohort	compartment	gene	role	marker_rank	cp10k	top_compartment	top_cp10k	rule	passes	passed_by_10fold_only	note	n_samples_rank_rule_met_descriptive
+SMC	T cells	CD3D	decisive	1	12.82061819	T cells	12.82061819	marker_rank == 1	True	False		33
+SMC	Myeloids	LYZ	decisive	1	42.86811175	Myeloids	42.86811175	marker_rank == 1	True	False		33
+SMC	Stromal cells	COL1A1	decisive	1	52.71515503	Stromal cells	52.71515503	marker_rank == 1, or == 2 behind Epithelial cells only	True	False		33
+SMC	Epithelial cells	EPCAM	decisive	1	13.88261449	Epithelial cells	13.88261449	marker_rank == 1, or == 2 behind Stromal cells only	True	False		33
+SMC	T cells	LYZ	should_be_absent	5	0.2080443839	Myeloids	42.86811175	marker_rank >= 3 OR cp10k <= 0.1 * top	True	False		32
+SMC	T cells	EPCAM	should_be_absent	3	0.3044247656	Epithelial cells	13.88261449	marker_rank >= 3 OR cp10k <= 0.1 * top	True	False		24
+SMC	T cells	MS4A1	should_be_absent	2	0.02448498371	B cells	0.7274026497	marker_rank >= 3 OR cp10k <= 0.1 * top	True	True	passed by the 10-fold clause only (reported in the results text)	12
+SMC	Myeloids	CD3D	should_be_absent	2	0.2097451869	T cells	12.82061819	marker_rank >= 3 OR cp10k <= 0.1 * top	True	True	passed by the 10-fold clause only (reported in the results text)	14
+SMC	Myeloids	EPCAM	should_be_absent	2	0.3146177803	Epithelial cells	13.88261449	marker_rank >= 3 OR cp10k <= 0.1 * top	True	True	passed by the 10-fold clause only (reported in the results text)	29
+SMC	Myeloids	MS4A1	should_be_absent	5	0.005506436887	B cells	0.7274026497	marker_rank >= 3 OR cp10k <= 0.1 * top	True	False		30
+SMC	Stromal cells	EPCAM	should_be_absent	4	0.2517679164	Epithelial cells	13.88261449	marker_rank >= 3 OR cp10k <= 0.1 * top	True	False		21
+SMC	Stromal cells	PTPRC	should_be_absent	5	0.06007028072	T cells	5.491186474	marker_rank >= 3 OR cp10k <= 0.1 * top	True	False		33
+SMC	Epithelial cells	PTPRC	should_be_absent	6	0.01767245992	T cells	5.491186474	marker_rank >= 3 OR cp10k <= 0.1 * top	True	False		33
+SMC	Epithelial cells	COL1A1	should_be_absent	4	0.1076932519	Stromal cells	52.71515503	marker_rank >= 3 OR cp10k <= 0.1 * top	True	False		19

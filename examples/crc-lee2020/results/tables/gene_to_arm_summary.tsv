@@ -1,0 +1,12 @@
+item	n
+gene_info rows	194230
+dropped: empty	123240
+dropped: ambiguous	203
+dropped: multi_arm	47
+dropped: no_arm_in_location	2
+dropped: duplicated symbol among single-arm rows	15
+kept: unique symbol with one arm	70723
+SMC: matrix gene symbols	33694
+SMC: matrix symbols with an arm	20727
+KUL3: matrix gene symbols	33694
+KUL3: matrix symbols with an arm	20727

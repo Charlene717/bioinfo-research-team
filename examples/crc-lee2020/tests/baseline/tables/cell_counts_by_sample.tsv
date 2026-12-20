@@ -1,0 +1,2011 @@
+cohort	patient	sample	class	cell_type	cell_subtype	n_cells
+SMC	SMC01	SMC01-N	Normal	B cells	CD19+CD20+ B	135
+SMC	SMC01	SMC01-N	Normal	B cells	IgA+ Plasma	633
+SMC	SMC01	SMC01-N	Normal	B cells	IgG+ Plasma	11
+SMC	SMC01	SMC01-N	Normal	B cells	Unknown	9
+SMC	SMC01	SMC01-N	Normal	Epithelial cells	CMS1	0
+SMC	SMC01	SMC01-N	Normal	Epithelial cells	CMS2	0
+SMC	SMC01	SMC01-N	Normal	Epithelial cells	CMS3	0
+SMC	SMC01	SMC01-N	Normal	Epithelial cells	CMS4	0
+SMC	SMC01	SMC01-N	Normal	Epithelial cells	Goblet cells	24
+SMC	SMC01	SMC01-N	Normal	Epithelial cells	Intermediate	33
+SMC	SMC01	SMC01-N	Normal	Epithelial cells	Mature Enterocytes type 1	4
+SMC	SMC01	SMC01-N	Normal	Epithelial cells	Mature Enterocytes type 2	8
+SMC	SMC01	SMC01-N	Normal	Epithelial cells	Stem-like/TA	90
+SMC	SMC01	SMC01-N	Normal	Mast cells	Mast cells	82
+SMC	SMC01	SMC01-N	Normal	Myeloids	Pro-inflammatory	9
+SMC	SMC01	SMC01-N	Normal	Myeloids	Proliferating	1
+SMC	SMC01	SMC01-N	Normal	Myeloids	SPP1+	35
+SMC	SMC01	SMC01-N	Normal	Myeloids	Unknown	0
+SMC	SMC01	SMC01-N	Normal	Myeloids	cDC	22
+SMC	SMC01	SMC01-N	Normal	Stromal cells	Enteric glial cells	54
+SMC	SMC01	SMC01-N	Normal	Stromal cells	Lymphatic ECs	11
+SMC	SMC01	SMC01-N	Normal	Stromal cells	Myofibroblasts	1
+SMC	SMC01	SMC01-N	Normal	Stromal cells	Pericytes	22
+SMC	SMC01	SMC01-N	Normal	Stromal cells	Proliferative ECs	0
+SMC	SMC01	SMC01-N	Normal	Stromal cells	Smooth muscle cells	19
+SMC	SMC01	SMC01-N	Normal	Stromal cells	Stalk-like ECs	22
+SMC	SMC01	SMC01-N	Normal	Stromal cells	Stromal 1	146
+SMC	SMC01	SMC01-N	Normal	Stromal cells	Stromal 2	26
+SMC	SMC01	SMC01-N	Normal	Stromal cells	Stromal 3	81
+SMC	SMC01	SMC01-N	Normal	Stromal cells	Tip-like ECs	58
+SMC	SMC01	SMC01-N	Normal	T cells	CD4+ T cells	514
+SMC	SMC01	SMC01-N	Normal	T cells	CD8+ T cells	230
+SMC	SMC01	SMC01-N	Normal	T cells	NK cells	22
+SMC	SMC01	SMC01-N	Normal	T cells	Regulatory T cells	20
+SMC	SMC01	SMC01-N	Normal	T cells	T follicular helper cells	9
+SMC	SMC01	SMC01-N	Normal	T cells	T helper 17 cells	1
+SMC	SMC01	SMC01-N	Normal	T cells	Unknown	33
+SMC	SMC01	SMC01-N	Normal	T cells	gamma delta T cells	70
+SMC	SMC01	SMC01-T	Tumor	B cells	CD19+CD20+ B	64
+SMC	SMC01	SMC01-T	Tumor	B cells	IgA+ Plasma	7
+SMC	SMC01	SMC01-T	Tumor	B cells	IgG+ Plasma	56
+SMC	SMC01	SMC01-T	Tumor	B cells	Unknown	2
+SMC	SMC01	SMC01-T	Tumor	Epithelial cells	CMS1	3
+SMC	SMC01	SMC01-T	Tumor	Epithelial cells	CMS2	1004
+SMC	SMC01	SMC01-T	Tumor	Epithelial cells	CMS3	86
+SMC	SMC01	SMC01-T	Tumor	Epithelial cells	CMS4	0
+SMC	SMC01	SMC01-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC01	SMC01-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC01	SMC01-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC01	SMC01-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC01	SMC01-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC01	SMC01-T	Tumor	Mast cells	Mast cells	0
+SMC	SMC01	SMC01-T	Tumor	Myeloids	Pro-inflammatory	62
+SMC	SMC01	SMC01-T	Tumor	Myeloids	Proliferating	3
+SMC	SMC01	SMC01-T	Tumor	Myeloids	SPP1+	64
+SMC	SMC01	SMC01-T	Tumor	Myeloids	Unknown	33
+SMC	SMC01	SMC01-T	Tumor	Myeloids	cDC	9
+SMC	SMC01	SMC01-T	Tumor	Stromal cells	Enteric glial cells	0
+SMC	SMC01	SMC01-T	Tumor	Stromal cells	Lymphatic ECs	2
+SMC	SMC01	SMC01-T	Tumor	Stromal cells	Myofibroblasts	69
+SMC	SMC01	SMC01-T	Tumor	Stromal cells	Pericytes	19
+SMC	SMC01	SMC01-T	Tumor	Stromal cells	Proliferative ECs	3
+SMC	SMC01	SMC01-T	Tumor	Stromal cells	Smooth muscle cells	0
+SMC	SMC01	SMC01-T	Tumor	Stromal cells	Stalk-like ECs	19
+SMC	SMC01	SMC01-T	Tumor	Stromal cells	Stromal 1	5
+SMC	SMC01	SMC01-T	Tumor	Stromal cells	Stromal 2	19
+SMC	SMC01	SMC01-T	Tumor	Stromal cells	Stromal 3	0
+SMC	SMC01	SMC01-T	Tumor	Stromal cells	Tip-like ECs	18
+SMC	SMC01	SMC01-T	Tumor	T cells	CD4+ T cells	150
+SMC	SMC01	SMC01-T	Tumor	T cells	CD8+ T cells	451
+SMC	SMC01	SMC01-T	Tumor	T cells	NK cells	55
+SMC	SMC01	SMC01-T	Tumor	T cells	Regulatory T cells	239
+SMC	SMC01	SMC01-T	Tumor	T cells	T follicular helper cells	50
+SMC	SMC01	SMC01-T	Tumor	T cells	T helper 17 cells	117
+SMC	SMC01	SMC01-T	Tumor	T cells	Unknown	165
+SMC	SMC01	SMC01-T	Tumor	T cells	gamma delta T cells	17
+SMC	SMC02	SMC02-N	Normal	B cells	CD19+CD20+ B	102
+SMC	SMC02	SMC02-N	Normal	B cells	IgA+ Plasma	381
+SMC	SMC02	SMC02-N	Normal	B cells	IgG+ Plasma	5
+SMC	SMC02	SMC02-N	Normal	B cells	Unknown	12
+SMC	SMC02	SMC02-N	Normal	Epithelial cells	CMS1	0
+SMC	SMC02	SMC02-N	Normal	Epithelial cells	CMS2	0
+SMC	SMC02	SMC02-N	Normal	Epithelial cells	CMS3	0
+SMC	SMC02	SMC02-N	Normal	Epithelial cells	CMS4	0
+SMC	SMC02	SMC02-N	Normal	Epithelial cells	Goblet cells	20
+SMC	SMC02	SMC02-N	Normal	Epithelial cells	Intermediate	28
+SMC	SMC02	SMC02-N	Normal	Epithelial cells	Mature Enterocytes type 1	4
+SMC	SMC02	SMC02-N	Normal	Epithelial cells	Mature Enterocytes type 2	14
+SMC	SMC02	SMC02-N	Normal	Epithelial cells	Stem-like/TA	53
+SMC	SMC02	SMC02-N	Normal	Mast cells	Mast cells	5
+SMC	SMC02	SMC02-N	Normal	Myeloids	Pro-inflammatory	5
+SMC	SMC02	SMC02-N	Normal	Myeloids	Proliferating	1
+SMC	SMC02	SMC02-N	Normal	Myeloids	SPP1+	10
+SMC	SMC02	SMC02-N	Normal	Myeloids	Unknown	0
+SMC	SMC02	SMC02-N	Normal	Myeloids	cDC	5
+SMC	SMC02	SMC02-N	Normal	Stromal cells	Enteric glial cells	38
+SMC	SMC02	SMC02-N	Normal	Stromal cells	Lymphatic ECs	10
+SMC	SMC02	SMC02-N	Normal	Stromal cells	Myofibroblasts	1
+SMC	SMC02	SMC02-N	Normal	Stromal cells	Pericytes	10
+SMC	SMC02	SMC02-N	Normal	Stromal cells	Proliferative ECs	0
+SMC	SMC02	SMC02-N	Normal	Stromal cells	Smooth muscle cells	16
+SMC	SMC02	SMC02-N	Normal	Stromal cells	Stalk-like ECs	17
+SMC	SMC02	SMC02-N	Normal	Stromal cells	Stromal 1	43
+SMC	SMC02	SMC02-N	Normal	Stromal cells	Stromal 2	29
+SMC	SMC02	SMC02-N	Normal	Stromal cells	Stromal 3	43
+SMC	SMC02	SMC02-N	Normal	Stromal cells	Tip-like ECs	58
+SMC	SMC02	SMC02-N	Normal	T cells	CD4+ T cells	203
+SMC	SMC02	SMC02-N	Normal	T cells	CD8+ T cells	61
+SMC	SMC02	SMC02-N	Normal	T cells	NK cells	5
+SMC	SMC02	SMC02-N	Normal	T cells	Regulatory T cells	13
+SMC	SMC02	SMC02-N	Normal	T cells	T follicular helper cells	2
+SMC	SMC02	SMC02-N	Normal	T cells	T helper 17 cells	0
+SMC	SMC02	SMC02-N	Normal	T cells	Unknown	7
+SMC	SMC02	SMC02-N	Normal	T cells	gamma delta T cells	115
+SMC	SMC02	SMC02-T	Tumor	B cells	CD19+CD20+ B	70
+SMC	SMC02	SMC02-T	Tumor	B cells	IgA+ Plasma	0
+SMC	SMC02	SMC02-T	Tumor	B cells	IgG+ Plasma	18
+SMC	SMC02	SMC02-T	Tumor	B cells	Unknown	2
+SMC	SMC02	SMC02-T	Tumor	Epithelial cells	CMS1	5
+SMC	SMC02	SMC02-T	Tumor	Epithelial cells	CMS2	342
+SMC	SMC02	SMC02-T	Tumor	Epithelial cells	CMS3	4
+SMC	SMC02	SMC02-T	Tumor	Epithelial cells	CMS4	1
+SMC	SMC02	SMC02-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC02	SMC02-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC02	SMC02-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC02	SMC02-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC02	SMC02-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC02	SMC02-T	Tumor	Mast cells	Mast cells	0
+SMC	SMC02	SMC02-T	Tumor	Myeloids	Pro-inflammatory	249
+SMC	SMC02	SMC02-T	Tumor	Myeloids	Proliferating	6
+SMC	SMC02	SMC02-T	Tumor	Myeloids	SPP1+	293
+SMC	SMC02	SMC02-T	Tumor	Myeloids	Unknown	36
+SMC	SMC02	SMC02-T	Tumor	Myeloids	cDC	31
+SMC	SMC02	SMC02-T	Tumor	Stromal cells	Enteric glial cells	0
+SMC	SMC02	SMC02-T	Tumor	Stromal cells	Lymphatic ECs	3
+SMC	SMC02	SMC02-T	Tumor	Stromal cells	Myofibroblasts	42
+SMC	SMC02	SMC02-T	Tumor	Stromal cells	Pericytes	5
+SMC	SMC02	SMC02-T	Tumor	Stromal cells	Proliferative ECs	2
+SMC	SMC02	SMC02-T	Tumor	Stromal cells	Smooth muscle cells	1
+SMC	SMC02	SMC02-T	Tumor	Stromal cells	Stalk-like ECs	15
+SMC	SMC02	SMC02-T	Tumor	Stromal cells	Stromal 1	3
+SMC	SMC02	SMC02-T	Tumor	Stromal cells	Stromal 2	17
+SMC	SMC02	SMC02-T	Tumor	Stromal cells	Stromal 3	2
+SMC	SMC02	SMC02-T	Tumor	Stromal cells	Tip-like ECs	15
+SMC	SMC02	SMC02-T	Tumor	T cells	CD4+ T cells	82
+SMC	SMC02	SMC02-T	Tumor	T cells	CD8+ T cells	140
+SMC	SMC02	SMC02-T	Tumor	T cells	NK cells	29
+SMC	SMC02	SMC02-T	Tumor	T cells	Regulatory T cells	140
+SMC	SMC02	SMC02-T	Tumor	T cells	T follicular helper cells	9
+SMC	SMC02	SMC02-T	Tumor	T cells	T helper 17 cells	64
+SMC	SMC02	SMC02-T	Tumor	T cells	Unknown	63
+SMC	SMC02	SMC02-T	Tumor	T cells	gamma delta T cells	0
+SMC	SMC03	SMC03-N	Normal	B cells	CD19+CD20+ B	337
+SMC	SMC03	SMC03-N	Normal	B cells	IgA+ Plasma	355
+SMC	SMC03	SMC03-N	Normal	B cells	IgG+ Plasma	2
+SMC	SMC03	SMC03-N	Normal	B cells	Unknown	3
+SMC	SMC03	SMC03-N	Normal	Epithelial cells	CMS1	0
+SMC	SMC03	SMC03-N	Normal	Epithelial cells	CMS2	0
+SMC	SMC03	SMC03-N	Normal	Epithelial cells	CMS3	0
+SMC	SMC03	SMC03-N	Normal	Epithelial cells	CMS4	0
+SMC	SMC03	SMC03-N	Normal	Epithelial cells	Goblet cells	1
+SMC	SMC03	SMC03-N	Normal	Epithelial cells	Intermediate	18
+SMC	SMC03	SMC03-N	Normal	Epithelial cells	Mature Enterocytes type 1	4
+SMC	SMC03	SMC03-N	Normal	Epithelial cells	Mature Enterocytes type 2	2
+SMC	SMC03	SMC03-N	Normal	Epithelial cells	Stem-like/TA	40
+SMC	SMC03	SMC03-N	Normal	Mast cells	Mast cells	2
+SMC	SMC03	SMC03-N	Normal	Myeloids	Pro-inflammatory	1
+SMC	SMC03	SMC03-N	Normal	Myeloids	Proliferating	0
+SMC	SMC03	SMC03-N	Normal	Myeloids	SPP1+	0
+SMC	SMC03	SMC03-N	Normal	Myeloids	Unknown	0
+SMC	SMC03	SMC03-N	Normal	Myeloids	cDC	2
+SMC	SMC03	SMC03-N	Normal	Stromal cells	Enteric glial cells	1
+SMC	SMC03	SMC03-N	Normal	Stromal cells	Lymphatic ECs	0
+SMC	SMC03	SMC03-N	Normal	Stromal cells	Myofibroblasts	0
+SMC	SMC03	SMC03-N	Normal	Stromal cells	Pericytes	2
+SMC	SMC03	SMC03-N	Normal	Stromal cells	Proliferative ECs	0
+SMC	SMC03	SMC03-N	Normal	Stromal cells	Smooth muscle cells	5
+SMC	SMC03	SMC03-N	Normal	Stromal cells	Stalk-like ECs	0
+SMC	SMC03	SMC03-N	Normal	Stromal cells	Stromal 1	1
+SMC	SMC03	SMC03-N	Normal	Stromal cells	Stromal 2	1
+SMC	SMC03	SMC03-N	Normal	Stromal cells	Stromal 3	2
+SMC	SMC03	SMC03-N	Normal	Stromal cells	Tip-like ECs	13
+SMC	SMC03	SMC03-N	Normal	T cells	CD4+ T cells	307
+SMC	SMC03	SMC03-N	Normal	T cells	CD8+ T cells	72
+SMC	SMC03	SMC03-N	Normal	T cells	NK cells	0
+SMC	SMC03	SMC03-N	Normal	T cells	Regulatory T cells	6
+SMC	SMC03	SMC03-N	Normal	T cells	T follicular helper cells	2
+SMC	SMC03	SMC03-N	Normal	T cells	T helper 17 cells	1
+SMC	SMC03	SMC03-N	Normal	T cells	Unknown	19
+SMC	SMC03	SMC03-N	Normal	T cells	gamma delta T cells	63
+SMC	SMC03	SMC03-T	Tumor	B cells	CD19+CD20+ B	159
+SMC	SMC03	SMC03-T	Tumor	B cells	IgA+ Plasma	0
+SMC	SMC03	SMC03-T	Tumor	B cells	IgG+ Plasma	139
+SMC	SMC03	SMC03-T	Tumor	B cells	Unknown	2
+SMC	SMC03	SMC03-T	Tumor	Epithelial cells	CMS1	722
+SMC	SMC03	SMC03-T	Tumor	Epithelial cells	CMS2	1
+SMC	SMC03	SMC03-T	Tumor	Epithelial cells	CMS3	73
+SMC	SMC03	SMC03-T	Tumor	Epithelial cells	CMS4	0
+SMC	SMC03	SMC03-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC03	SMC03-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC03	SMC03-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC03	SMC03-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC03	SMC03-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC03	SMC03-T	Tumor	Mast cells	Mast cells	0
+SMC	SMC03	SMC03-T	Tumor	Myeloids	Pro-inflammatory	108
+SMC	SMC03	SMC03-T	Tumor	Myeloids	Proliferating	5
+SMC	SMC03	SMC03-T	Tumor	Myeloids	SPP1+	188
+SMC	SMC03	SMC03-T	Tumor	Myeloids	Unknown	8
+SMC	SMC03	SMC03-T	Tumor	Myeloids	cDC	7
+SMC	SMC03	SMC03-T	Tumor	Stromal cells	Enteric glial cells	0
+SMC	SMC03	SMC03-T	Tumor	Stromal cells	Lymphatic ECs	0
+SMC	SMC03	SMC03-T	Tumor	Stromal cells	Myofibroblasts	78
+SMC	SMC03	SMC03-T	Tumor	Stromal cells	Pericytes	6
+SMC	SMC03	SMC03-T	Tumor	Stromal cells	Proliferative ECs	1
+SMC	SMC03	SMC03-T	Tumor	Stromal cells	Smooth muscle cells	0
+SMC	SMC03	SMC03-T	Tumor	Stromal cells	Stalk-like ECs	25
+SMC	SMC03	SMC03-T	Tumor	Stromal cells	Stromal 1	1
+SMC	SMC03	SMC03-T	Tumor	Stromal cells	Stromal 2	0
+SMC	SMC03	SMC03-T	Tumor	Stromal cells	Stromal 3	101
+SMC	SMC03	SMC03-T	Tumor	Stromal cells	Tip-like ECs	6
+SMC	SMC03	SMC03-T	Tumor	T cells	CD4+ T cells	126
+SMC	SMC03	SMC03-T	Tumor	T cells	CD8+ T cells	100
+SMC	SMC03	SMC03-T	Tumor	T cells	NK cells	74
+SMC	SMC03	SMC03-T	Tumor	T cells	Regulatory T cells	70
+SMC	SMC03	SMC03-T	Tumor	T cells	T follicular helper cells	11
+SMC	SMC03	SMC03-T	Tumor	T cells	T helper 17 cells	2
+SMC	SMC03	SMC03-T	Tumor	T cells	Unknown	110
+SMC	SMC03	SMC03-T	Tumor	T cells	gamma delta T cells	0
+SMC	SMC04	SMC04-N	Normal	B cells	CD19+CD20+ B	111
+SMC	SMC04	SMC04-N	Normal	B cells	IgA+ Plasma	454
+SMC	SMC04	SMC04-N	Normal	B cells	IgG+ Plasma	1
+SMC	SMC04	SMC04-N	Normal	B cells	Unknown	3
+SMC	SMC04	SMC04-N	Normal	Epithelial cells	CMS1	0
+SMC	SMC04	SMC04-N	Normal	Epithelial cells	CMS2	0
+SMC	SMC04	SMC04-N	Normal	Epithelial cells	CMS3	0
+SMC	SMC04	SMC04-N	Normal	Epithelial cells	CMS4	0
+SMC	SMC04	SMC04-N	Normal	Epithelial cells	Goblet cells	15
+SMC	SMC04	SMC04-N	Normal	Epithelial cells	Intermediate	22
+SMC	SMC04	SMC04-N	Normal	Epithelial cells	Mature Enterocytes type 1	76
+SMC	SMC04	SMC04-N	Normal	Epithelial cells	Mature Enterocytes type 2	8
+SMC	SMC04	SMC04-N	Normal	Epithelial cells	Stem-like/TA	48
+SMC	SMC04	SMC04-N	Normal	Mast cells	Mast cells	9
+SMC	SMC04	SMC04-N	Normal	Myeloids	Pro-inflammatory	5
+SMC	SMC04	SMC04-N	Normal	Myeloids	Proliferating	3
+SMC	SMC04	SMC04-N	Normal	Myeloids	SPP1+	28
+SMC	SMC04	SMC04-N	Normal	Myeloids	Unknown	1
+SMC	SMC04	SMC04-N	Normal	Myeloids	cDC	29
+SMC	SMC04	SMC04-N	Normal	Stromal cells	Enteric glial cells	19
+SMC	SMC04	SMC04-N	Normal	Stromal cells	Lymphatic ECs	14
+SMC	SMC04	SMC04-N	Normal	Stromal cells	Myofibroblasts	0
+SMC	SMC04	SMC04-N	Normal	Stromal cells	Pericytes	17
+SMC	SMC04	SMC04-N	Normal	Stromal cells	Proliferative ECs	0
+SMC	SMC04	SMC04-N	Normal	Stromal cells	Smooth muscle cells	17
+SMC	SMC04	SMC04-N	Normal	Stromal cells	Stalk-like ECs	10
+SMC	SMC04	SMC04-N	Normal	Stromal cells	Stromal 1	149
+SMC	SMC04	SMC04-N	Normal	Stromal cells	Stromal 2	27
+SMC	SMC04	SMC04-N	Normal	Stromal cells	Stromal 3	136
+SMC	SMC04	SMC04-N	Normal	Stromal cells	Tip-like ECs	50
+SMC	SMC04	SMC04-N	Normal	T cells	CD4+ T cells	294
+SMC	SMC04	SMC04-N	Normal	T cells	CD8+ T cells	161
+SMC	SMC04	SMC04-N	Normal	T cells	NK cells	15
+SMC	SMC04	SMC04-N	Normal	T cells	Regulatory T cells	6
+SMC	SMC04	SMC04-N	Normal	T cells	T follicular helper cells	4
+SMC	SMC04	SMC04-N	Normal	T cells	T helper 17 cells	1
+SMC	SMC04	SMC04-N	Normal	T cells	Unknown	7
+SMC	SMC04	SMC04-N	Normal	T cells	gamma delta T cells	48
+SMC	SMC04	SMC04-T	Tumor	B cells	CD19+CD20+ B	91
+SMC	SMC04	SMC04-T	Tumor	B cells	IgA+ Plasma	1
+SMC	SMC04	SMC04-T	Tumor	B cells	IgG+ Plasma	10
+SMC	SMC04	SMC04-T	Tumor	B cells	Unknown	1
+SMC	SMC04	SMC04-T	Tumor	Epithelial cells	CMS1	0
+SMC	SMC04	SMC04-T	Tumor	Epithelial cells	CMS2	285
+SMC	SMC04	SMC04-T	Tumor	Epithelial cells	CMS3	21
+SMC	SMC04	SMC04-T	Tumor	Epithelial cells	CMS4	1
+SMC	SMC04	SMC04-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC04	SMC04-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC04	SMC04-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC04	SMC04-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC04	SMC04-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC04	SMC04-T	Tumor	Mast cells	Mast cells	0
+SMC	SMC04	SMC04-T	Tumor	Myeloids	Pro-inflammatory	400
+SMC	SMC04	SMC04-T	Tumor	Myeloids	Proliferating	13
+SMC	SMC04	SMC04-T	Tumor	Myeloids	SPP1+	345
+SMC	SMC04	SMC04-T	Tumor	Myeloids	Unknown	35
+SMC	SMC04	SMC04-T	Tumor	Myeloids	cDC	30
+SMC	SMC04	SMC04-T	Tumor	Stromal cells	Enteric glial cells	5
+SMC	SMC04	SMC04-T	Tumor	Stromal cells	Lymphatic ECs	5
+SMC	SMC04	SMC04-T	Tumor	Stromal cells	Myofibroblasts	32
+SMC	SMC04	SMC04-T	Tumor	Stromal cells	Pericytes	19
+SMC	SMC04	SMC04-T	Tumor	Stromal cells	Proliferative ECs	5
+SMC	SMC04	SMC04-T	Tumor	Stromal cells	Smooth muscle cells	5
+SMC	SMC04	SMC04-T	Tumor	Stromal cells	Stalk-like ECs	50
+SMC	SMC04	SMC04-T	Tumor	Stromal cells	Stromal 1	1
+SMC	SMC04	SMC04-T	Tumor	Stromal cells	Stromal 2	5
+SMC	SMC04	SMC04-T	Tumor	Stromal cells	Stromal 3	1
+SMC	SMC04	SMC04-T	Tumor	Stromal cells	Tip-like ECs	21
+SMC	SMC04	SMC04-T	Tumor	T cells	CD4+ T cells	192
+SMC	SMC04	SMC04-T	Tumor	T cells	CD8+ T cells	79
+SMC	SMC04	SMC04-T	Tumor	T cells	NK cells	21
+SMC	SMC04	SMC04-T	Tumor	T cells	Regulatory T cells	131
+SMC	SMC04	SMC04-T	Tumor	T cells	T follicular helper cells	6
+SMC	SMC04	SMC04-T	Tumor	T cells	T helper 17 cells	23
+SMC	SMC04	SMC04-T	Tumor	T cells	Unknown	7
+SMC	SMC04	SMC04-T	Tumor	T cells	gamma delta T cells	0
+SMC	SMC05	SMC05-N	Normal	B cells	CD19+CD20+ B	53
+SMC	SMC05	SMC05-N	Normal	B cells	IgA+ Plasma	204
+SMC	SMC05	SMC05-N	Normal	B cells	IgG+ Plasma	1
+SMC	SMC05	SMC05-N	Normal	B cells	Unknown	4
+SMC	SMC05	SMC05-N	Normal	Epithelial cells	CMS1	0
+SMC	SMC05	SMC05-N	Normal	Epithelial cells	CMS2	0
+SMC	SMC05	SMC05-N	Normal	Epithelial cells	CMS3	0
+SMC	SMC05	SMC05-N	Normal	Epithelial cells	CMS4	0
+SMC	SMC05	SMC05-N	Normal	Epithelial cells	Goblet cells	6
+SMC	SMC05	SMC05-N	Normal	Epithelial cells	Intermediate	16
+SMC	SMC05	SMC05-N	Normal	Epithelial cells	Mature Enterocytes type 1	3
+SMC	SMC05	SMC05-N	Normal	Epithelial cells	Mature Enterocytes type 2	23
+SMC	SMC05	SMC05-N	Normal	Epithelial cells	Stem-like/TA	27
+SMC	SMC05	SMC05-N	Normal	Mast cells	Mast cells	7
+SMC	SMC05	SMC05-N	Normal	Myeloids	Pro-inflammatory	5
+SMC	SMC05	SMC05-N	Normal	Myeloids	Proliferating	0
+SMC	SMC05	SMC05-N	Normal	Myeloids	SPP1+	7
+SMC	SMC05	SMC05-N	Normal	Myeloids	Unknown	0
+SMC	SMC05	SMC05-N	Normal	Myeloids	cDC	9
+SMC	SMC05	SMC05-N	Normal	Stromal cells	Enteric glial cells	31
+SMC	SMC05	SMC05-N	Normal	Stromal cells	Lymphatic ECs	4
+SMC	SMC05	SMC05-N	Normal	Stromal cells	Myofibroblasts	1
+SMC	SMC05	SMC05-N	Normal	Stromal cells	Pericytes	4
+SMC	SMC05	SMC05-N	Normal	Stromal cells	Proliferative ECs	0
+SMC	SMC05	SMC05-N	Normal	Stromal cells	Smooth muscle cells	2
+SMC	SMC05	SMC05-N	Normal	Stromal cells	Stalk-like ECs	4
+SMC	SMC05	SMC05-N	Normal	Stromal cells	Stromal 1	67
+SMC	SMC05	SMC05-N	Normal	Stromal cells	Stromal 2	16
+SMC	SMC05	SMC05-N	Normal	Stromal cells	Stromal 3	39
+SMC	SMC05	SMC05-N	Normal	Stromal cells	Tip-like ECs	96
+SMC	SMC05	SMC05-N	Normal	T cells	CD4+ T cells	186
+SMC	SMC05	SMC05-N	Normal	T cells	CD8+ T cells	187
+SMC	SMC05	SMC05-N	Normal	T cells	NK cells	15
+SMC	SMC05	SMC05-N	Normal	T cells	Regulatory T cells	9
+SMC	SMC05	SMC05-N	Normal	T cells	T follicular helper cells	2
+SMC	SMC05	SMC05-N	Normal	T cells	T helper 17 cells	0
+SMC	SMC05	SMC05-N	Normal	T cells	Unknown	2
+SMC	SMC05	SMC05-N	Normal	T cells	gamma delta T cells	84
+SMC	SMC05	SMC05-T	Tumor	B cells	CD19+CD20+ B	77
+SMC	SMC05	SMC05-T	Tumor	B cells	IgA+ Plasma	8
+SMC	SMC05	SMC05-T	Tumor	B cells	IgG+ Plasma	20
+SMC	SMC05	SMC05-T	Tumor	B cells	Unknown	1
+SMC	SMC05	SMC05-T	Tumor	Epithelial cells	CMS1	3
+SMC	SMC05	SMC05-T	Tumor	Epithelial cells	CMS2	2
+SMC	SMC05	SMC05-T	Tumor	Epithelial cells	CMS3	8
+SMC	SMC05	SMC05-T	Tumor	Epithelial cells	CMS4	0
+SMC	SMC05	SMC05-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC05	SMC05-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC05	SMC05-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC05	SMC05-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC05	SMC05-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC05	SMC05-T	Tumor	Mast cells	Mast cells	0
+SMC	SMC05	SMC05-T	Tumor	Myeloids	Pro-inflammatory	4
+SMC	SMC05	SMC05-T	Tumor	Myeloids	Proliferating	0
+SMC	SMC05	SMC05-T	Tumor	Myeloids	SPP1+	11
+SMC	SMC05	SMC05-T	Tumor	Myeloids	Unknown	4
+SMC	SMC05	SMC05-T	Tumor	Myeloids	cDC	1
+SMC	SMC05	SMC05-T	Tumor	Stromal cells	Enteric glial cells	0
+SMC	SMC05	SMC05-T	Tumor	Stromal cells	Lymphatic ECs	1
+SMC	SMC05	SMC05-T	Tumor	Stromal cells	Myofibroblasts	5
+SMC	SMC05	SMC05-T	Tumor	Stromal cells	Pericytes	4
+SMC	SMC05	SMC05-T	Tumor	Stromal cells	Proliferative ECs	0
+SMC	SMC05	SMC05-T	Tumor	Stromal cells	Smooth muscle cells	1
+SMC	SMC05	SMC05-T	Tumor	Stromal cells	Stalk-like ECs	2
+SMC	SMC05	SMC05-T	Tumor	Stromal cells	Stromal 1	0
+SMC	SMC05	SMC05-T	Tumor	Stromal cells	Stromal 2	0
+SMC	SMC05	SMC05-T	Tumor	Stromal cells	Stromal 3	3
+SMC	SMC05	SMC05-T	Tumor	Stromal cells	Tip-like ECs	0
+SMC	SMC05	SMC05-T	Tumor	T cells	CD4+ T cells	127
+SMC	SMC05	SMC05-T	Tumor	T cells	CD8+ T cells	259
+SMC	SMC05	SMC05-T	Tumor	T cells	NK cells	19
+SMC	SMC05	SMC05-T	Tumor	T cells	Regulatory T cells	54
+SMC	SMC05	SMC05-T	Tumor	T cells	T follicular helper cells	37
+SMC	SMC05	SMC05-T	Tumor	T cells	T helper 17 cells	9
+SMC	SMC05	SMC05-T	Tumor	T cells	Unknown	0
+SMC	SMC05	SMC05-T	Tumor	T cells	gamma delta T cells	0
+SMC	SMC06	SMC06-N	Normal	B cells	CD19+CD20+ B	132
+SMC	SMC06	SMC06-N	Normal	B cells	IgA+ Plasma	282
+SMC	SMC06	SMC06-N	Normal	B cells	IgG+ Plasma	49
+SMC	SMC06	SMC06-N	Normal	B cells	Unknown	12
+SMC	SMC06	SMC06-N	Normal	Epithelial cells	CMS1	0
+SMC	SMC06	SMC06-N	Normal	Epithelial cells	CMS2	0
+SMC	SMC06	SMC06-N	Normal	Epithelial cells	CMS3	0
+SMC	SMC06	SMC06-N	Normal	Epithelial cells	CMS4	0
+SMC	SMC06	SMC06-N	Normal	Epithelial cells	Goblet cells	1
+SMC	SMC06	SMC06-N	Normal	Epithelial cells	Intermediate	11
+SMC	SMC06	SMC06-N	Normal	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC06	SMC06-N	Normal	Epithelial cells	Mature Enterocytes type 2	4
+SMC	SMC06	SMC06-N	Normal	Epithelial cells	Stem-like/TA	7
+SMC	SMC06	SMC06-N	Normal	Mast cells	Mast cells	1
+SMC	SMC06	SMC06-N	Normal	Myeloids	Pro-inflammatory	4
+SMC	SMC06	SMC06-N	Normal	Myeloids	Proliferating	1
+SMC	SMC06	SMC06-N	Normal	Myeloids	SPP1+	2
+SMC	SMC06	SMC06-N	Normal	Myeloids	Unknown	1
+SMC	SMC06	SMC06-N	Normal	Myeloids	cDC	19
+SMC	SMC06	SMC06-N	Normal	Stromal cells	Enteric glial cells	4
+SMC	SMC06	SMC06-N	Normal	Stromal cells	Lymphatic ECs	0
+SMC	SMC06	SMC06-N	Normal	Stromal cells	Myofibroblasts	0
+SMC	SMC06	SMC06-N	Normal	Stromal cells	Pericytes	5
+SMC	SMC06	SMC06-N	Normal	Stromal cells	Proliferative ECs	0
+SMC	SMC06	SMC06-N	Normal	Stromal cells	Smooth muscle cells	0
+SMC	SMC06	SMC06-N	Normal	Stromal cells	Stalk-like ECs	4
+SMC	SMC06	SMC06-N	Normal	Stromal cells	Stromal 1	32
+SMC	SMC06	SMC06-N	Normal	Stromal cells	Stromal 2	5
+SMC	SMC06	SMC06-N	Normal	Stromal cells	Stromal 3	15
+SMC	SMC06	SMC06-N	Normal	Stromal cells	Tip-like ECs	22
+SMC	SMC06	SMC06-N	Normal	T cells	CD4+ T cells	540
+SMC	SMC06	SMC06-N	Normal	T cells	CD8+ T cells	209
+SMC	SMC06	SMC06-N	Normal	T cells	NK cells	26
+SMC	SMC06	SMC06-N	Normal	T cells	Regulatory T cells	30
+SMC	SMC06	SMC06-N	Normal	T cells	T follicular helper cells	5
+SMC	SMC06	SMC06-N	Normal	T cells	T helper 17 cells	3
+SMC	SMC06	SMC06-N	Normal	T cells	Unknown	9
+SMC	SMC06	SMC06-N	Normal	T cells	gamma delta T cells	79
+SMC	SMC06	SMC06-T	Tumor	B cells	CD19+CD20+ B	30
+SMC	SMC06	SMC06-T	Tumor	B cells	IgA+ Plasma	0
+SMC	SMC06	SMC06-T	Tumor	B cells	IgG+ Plasma	70
+SMC	SMC06	SMC06-T	Tumor	B cells	Unknown	4
+SMC	SMC06	SMC06-T	Tumor	Epithelial cells	CMS1	85
+SMC	SMC06	SMC06-T	Tumor	Epithelial cells	CMS2	24
+SMC	SMC06	SMC06-T	Tumor	Epithelial cells	CMS3	80
+SMC	SMC06	SMC06-T	Tumor	Epithelial cells	CMS4	0
+SMC	SMC06	SMC06-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC06	SMC06-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC06	SMC06-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC06	SMC06-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC06	SMC06-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC06	SMC06-T	Tumor	Mast cells	Mast cells	1
+SMC	SMC06	SMC06-T	Tumor	Myeloids	Pro-inflammatory	77
+SMC	SMC06	SMC06-T	Tumor	Myeloids	Proliferating	5
+SMC	SMC06	SMC06-T	Tumor	Myeloids	SPP1+	122
+SMC	SMC06	SMC06-T	Tumor	Myeloids	Unknown	6
+SMC	SMC06	SMC06-T	Tumor	Myeloids	cDC	5
+SMC	SMC06	SMC06-T	Tumor	Stromal cells	Enteric glial cells	0
+SMC	SMC06	SMC06-T	Tumor	Stromal cells	Lymphatic ECs	2
+SMC	SMC06	SMC06-T	Tumor	Stromal cells	Myofibroblasts	65
+SMC	SMC06	SMC06-T	Tumor	Stromal cells	Pericytes	10
+SMC	SMC06	SMC06-T	Tumor	Stromal cells	Proliferative ECs	0
+SMC	SMC06	SMC06-T	Tumor	Stromal cells	Smooth muscle cells	1
+SMC	SMC06	SMC06-T	Tumor	Stromal cells	Stalk-like ECs	1
+SMC	SMC06	SMC06-T	Tumor	Stromal cells	Stromal 1	1
+SMC	SMC06	SMC06-T	Tumor	Stromal cells	Stromal 2	0
+SMC	SMC06	SMC06-T	Tumor	Stromal cells	Stromal 3	1
+SMC	SMC06	SMC06-T	Tumor	Stromal cells	Tip-like ECs	2
+SMC	SMC06	SMC06-T	Tumor	T cells	CD4+ T cells	12
+SMC	SMC06	SMC06-T	Tumor	T cells	CD8+ T cells	20
+SMC	SMC06	SMC06-T	Tumor	T cells	NK cells	62
+SMC	SMC06	SMC06-T	Tumor	T cells	Regulatory T cells	439
+SMC	SMC06	SMC06-T	Tumor	T cells	T follicular helper cells	5
+SMC	SMC06	SMC06-T	Tumor	T cells	T helper 17 cells	3
+SMC	SMC06	SMC06-T	Tumor	T cells	Unknown	408
+SMC	SMC06	SMC06-T	Tumor	T cells	gamma delta T cells	0
+SMC	SMC07	SMC07-N	Normal	B cells	CD19+CD20+ B	289
+SMC	SMC07	SMC07-N	Normal	B cells	IgA+ Plasma	213
+SMC	SMC07	SMC07-N	Normal	B cells	IgG+ Plasma	4
+SMC	SMC07	SMC07-N	Normal	B cells	Unknown	1
+SMC	SMC07	SMC07-N	Normal	Epithelial cells	CMS1	0
+SMC	SMC07	SMC07-N	Normal	Epithelial cells	CMS2	0
+SMC	SMC07	SMC07-N	Normal	Epithelial cells	CMS3	0
+SMC	SMC07	SMC07-N	Normal	Epithelial cells	CMS4	0
+SMC	SMC07	SMC07-N	Normal	Epithelial cells	Goblet cells	21
+SMC	SMC07	SMC07-N	Normal	Epithelial cells	Intermediate	19
+SMC	SMC07	SMC07-N	Normal	Epithelial cells	Mature Enterocytes type 1	11
+SMC	SMC07	SMC07-N	Normal	Epithelial cells	Mature Enterocytes type 2	27
+SMC	SMC07	SMC07-N	Normal	Epithelial cells	Stem-like/TA	50
+SMC	SMC07	SMC07-N	Normal	Mast cells	Mast cells	3
+SMC	SMC07	SMC07-N	Normal	Myeloids	Pro-inflammatory	7
+SMC	SMC07	SMC07-N	Normal	Myeloids	Proliferating	0
+SMC	SMC07	SMC07-N	Normal	Myeloids	SPP1+	17
+SMC	SMC07	SMC07-N	Normal	Myeloids	Unknown	0
+SMC	SMC07	SMC07-N	Normal	Myeloids	cDC	4
+SMC	SMC07	SMC07-N	Normal	Stromal cells	Enteric glial cells	63
+SMC	SMC07	SMC07-N	Normal	Stromal cells	Lymphatic ECs	24
+SMC	SMC07	SMC07-N	Normal	Stromal cells	Myofibroblasts	1
+SMC	SMC07	SMC07-N	Normal	Stromal cells	Pericytes	6
+SMC	SMC07	SMC07-N	Normal	Stromal cells	Proliferative ECs	0
+SMC	SMC07	SMC07-N	Normal	Stromal cells	Smooth muscle cells	30
+SMC	SMC07	SMC07-N	Normal	Stromal cells	Stalk-like ECs	14
+SMC	SMC07	SMC07-N	Normal	Stromal cells	Stromal 1	167
+SMC	SMC07	SMC07-N	Normal	Stromal cells	Stromal 2	31
+SMC	SMC07	SMC07-N	Normal	Stromal cells	Stromal 3	118
+SMC	SMC07	SMC07-N	Normal	Stromal cells	Tip-like ECs	124
+SMC	SMC07	SMC07-N	Normal	T cells	CD4+ T cells	537
+SMC	SMC07	SMC07-N	Normal	T cells	CD8+ T cells	208
+SMC	SMC07	SMC07-N	Normal	T cells	NK cells	21
+SMC	SMC07	SMC07-N	Normal	T cells	Regulatory T cells	22
+SMC	SMC07	SMC07-N	Normal	T cells	T follicular helper cells	20
+SMC	SMC07	SMC07-N	Normal	T cells	T helper 17 cells	2
+SMC	SMC07	SMC07-N	Normal	T cells	Unknown	13
+SMC	SMC07	SMC07-N	Normal	T cells	gamma delta T cells	147
+SMC	SMC07	SMC07-T	Tumor	B cells	CD19+CD20+ B	282
+SMC	SMC07	SMC07-T	Tumor	B cells	IgA+ Plasma	106
+SMC	SMC07	SMC07-T	Tumor	B cells	IgG+ Plasma	415
+SMC	SMC07	SMC07-T	Tumor	B cells	Unknown	11
+SMC	SMC07	SMC07-T	Tumor	Epithelial cells	CMS1	8
+SMC	SMC07	SMC07-T	Tumor	Epithelial cells	CMS2	493
+SMC	SMC07	SMC07-T	Tumor	Epithelial cells	CMS3	40
+SMC	SMC07	SMC07-T	Tumor	Epithelial cells	CMS4	1
+SMC	SMC07	SMC07-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC07	SMC07-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC07	SMC07-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC07	SMC07-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC07	SMC07-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC07	SMC07-T	Tumor	Mast cells	Mast cells	2
+SMC	SMC07	SMC07-T	Tumor	Myeloids	Pro-inflammatory	72
+SMC	SMC07	SMC07-T	Tumor	Myeloids	Proliferating	32
+SMC	SMC07	SMC07-T	Tumor	Myeloids	SPP1+	140
+SMC	SMC07	SMC07-T	Tumor	Myeloids	Unknown	56
+SMC	SMC07	SMC07-T	Tumor	Myeloids	cDC	32
+SMC	SMC07	SMC07-T	Tumor	Stromal cells	Enteric glial cells	1
+SMC	SMC07	SMC07-T	Tumor	Stromal cells	Lymphatic ECs	1
+SMC	SMC07	SMC07-T	Tumor	Stromal cells	Myofibroblasts	26
+SMC	SMC07	SMC07-T	Tumor	Stromal cells	Pericytes	40
+SMC	SMC07	SMC07-T	Tumor	Stromal cells	Proliferative ECs	9
+SMC	SMC07	SMC07-T	Tumor	Stromal cells	Smooth muscle cells	6
+SMC	SMC07	SMC07-T	Tumor	Stromal cells	Stalk-like ECs	37
+SMC	SMC07	SMC07-T	Tumor	Stromal cells	Stromal 1	11
+SMC	SMC07	SMC07-T	Tumor	Stromal cells	Stromal 2	27
+SMC	SMC07	SMC07-T	Tumor	Stromal cells	Stromal 3	2
+SMC	SMC07	SMC07-T	Tumor	Stromal cells	Tip-like ECs	49
+SMC	SMC07	SMC07-T	Tumor	T cells	CD4+ T cells	934
+SMC	SMC07	SMC07-T	Tumor	T cells	CD8+ T cells	486
+SMC	SMC07	SMC07-T	Tumor	T cells	NK cells	89
+SMC	SMC07	SMC07-T	Tumor	T cells	Regulatory T cells	264
+SMC	SMC07	SMC07-T	Tumor	T cells	T follicular helper cells	80
+SMC	SMC07	SMC07-T	Tumor	T cells	T helper 17 cells	146
+SMC	SMC07	SMC07-T	Tumor	T cells	Unknown	12
+SMC	SMC07	SMC07-T	Tumor	T cells	gamma delta T cells	160
+SMC	SMC08	SMC08-N	Normal	B cells	CD19+CD20+ B	432
+SMC	SMC08	SMC08-N	Normal	B cells	IgA+ Plasma	129
+SMC	SMC08	SMC08-N	Normal	B cells	IgG+ Plasma	19
+SMC	SMC08	SMC08-N	Normal	B cells	Unknown	11
+SMC	SMC08	SMC08-N	Normal	Epithelial cells	CMS1	0
+SMC	SMC08	SMC08-N	Normal	Epithelial cells	CMS2	0
+SMC	SMC08	SMC08-N	Normal	Epithelial cells	CMS3	0
+SMC	SMC08	SMC08-N	Normal	Epithelial cells	CMS4	0
+SMC	SMC08	SMC08-N	Normal	Epithelial cells	Goblet cells	3
+SMC	SMC08	SMC08-N	Normal	Epithelial cells	Intermediate	9
+SMC	SMC08	SMC08-N	Normal	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC08	SMC08-N	Normal	Epithelial cells	Mature Enterocytes type 2	1
+SMC	SMC08	SMC08-N	Normal	Epithelial cells	Stem-like/TA	5
+SMC	SMC08	SMC08-N	Normal	Mast cells	Mast cells	41
+SMC	SMC08	SMC08-N	Normal	Myeloids	Pro-inflammatory	19
+SMC	SMC08	SMC08-N	Normal	Myeloids	Proliferating	0
+SMC	SMC08	SMC08-N	Normal	Myeloids	SPP1+	8
+SMC	SMC08	SMC08-N	Normal	Myeloids	Unknown	0
+SMC	SMC08	SMC08-N	Normal	Myeloids	cDC	7
+SMC	SMC08	SMC08-N	Normal	Stromal cells	Enteric glial cells	17
+SMC	SMC08	SMC08-N	Normal	Stromal cells	Lymphatic ECs	2
+SMC	SMC08	SMC08-N	Normal	Stromal cells	Myofibroblasts	4
+SMC	SMC08	SMC08-N	Normal	Stromal cells	Pericytes	8
+SMC	SMC08	SMC08-N	Normal	Stromal cells	Proliferative ECs	0
+SMC	SMC08	SMC08-N	Normal	Stromal cells	Smooth muscle cells	5
+SMC	SMC08	SMC08-N	Normal	Stromal cells	Stalk-like ECs	19
+SMC	SMC08	SMC08-N	Normal	Stromal cells	Stromal 1	66
+SMC	SMC08	SMC08-N	Normal	Stromal cells	Stromal 2	20
+SMC	SMC08	SMC08-N	Normal	Stromal cells	Stromal 3	42
+SMC	SMC08	SMC08-N	Normal	Stromal cells	Tip-like ECs	50
+SMC	SMC08	SMC08-N	Normal	T cells	CD4+ T cells	241
+SMC	SMC08	SMC08-N	Normal	T cells	CD8+ T cells	294
+SMC	SMC08	SMC08-N	Normal	T cells	NK cells	30
+SMC	SMC08	SMC08-N	Normal	T cells	Regulatory T cells	18
+SMC	SMC08	SMC08-N	Normal	T cells	T follicular helper cells	26
+SMC	SMC08	SMC08-N	Normal	T cells	T helper 17 cells	8
+SMC	SMC08	SMC08-N	Normal	T cells	Unknown	6
+SMC	SMC08	SMC08-N	Normal	T cells	gamma delta T cells	80
+SMC	SMC08	SMC08-T	Tumor	B cells	CD19+CD20+ B	163
+SMC	SMC08	SMC08-T	Tumor	B cells	IgA+ Plasma	0
+SMC	SMC08	SMC08-T	Tumor	B cells	IgG+ Plasma	129
+SMC	SMC08	SMC08-T	Tumor	B cells	Unknown	12
+SMC	SMC08	SMC08-T	Tumor	Epithelial cells	CMS1	1
+SMC	SMC08	SMC08-T	Tumor	Epithelial cells	CMS2	316
+SMC	SMC08	SMC08-T	Tumor	Epithelial cells	CMS3	3
+SMC	SMC08	SMC08-T	Tumor	Epithelial cells	CMS4	0
+SMC	SMC08	SMC08-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC08	SMC08-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC08	SMC08-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC08	SMC08-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC08	SMC08-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC08	SMC08-T	Tumor	Mast cells	Mast cells	0
+SMC	SMC08	SMC08-T	Tumor	Myeloids	Pro-inflammatory	126
+SMC	SMC08	SMC08-T	Tumor	Myeloids	Proliferating	1
+SMC	SMC08	SMC08-T	Tumor	Myeloids	SPP1+	150
+SMC	SMC08	SMC08-T	Tumor	Myeloids	Unknown	21
+SMC	SMC08	SMC08-T	Tumor	Myeloids	cDC	12
+SMC	SMC08	SMC08-T	Tumor	Stromal cells	Enteric glial cells	0
+SMC	SMC08	SMC08-T	Tumor	Stromal cells	Lymphatic ECs	0
+SMC	SMC08	SMC08-T	Tumor	Stromal cells	Myofibroblasts	120
+SMC	SMC08	SMC08-T	Tumor	Stromal cells	Pericytes	7
+SMC	SMC08	SMC08-T	Tumor	Stromal cells	Proliferative ECs	2
+SMC	SMC08	SMC08-T	Tumor	Stromal cells	Smooth muscle cells	1
+SMC	SMC08	SMC08-T	Tumor	Stromal cells	Stalk-like ECs	17
+SMC	SMC08	SMC08-T	Tumor	Stromal cells	Stromal 1	4
+SMC	SMC08	SMC08-T	Tumor	Stromal cells	Stromal 2	2
+SMC	SMC08	SMC08-T	Tumor	Stromal cells	Stromal 3	0
+SMC	SMC08	SMC08-T	Tumor	Stromal cells	Tip-like ECs	5
+SMC	SMC08	SMC08-T	Tumor	T cells	CD4+ T cells	147
+SMC	SMC08	SMC08-T	Tumor	T cells	CD8+ T cells	264
+SMC	SMC08	SMC08-T	Tumor	T cells	NK cells	38
+SMC	SMC08	SMC08-T	Tumor	T cells	Regulatory T cells	84
+SMC	SMC08	SMC08-T	Tumor	T cells	T follicular helper cells	51
+SMC	SMC08	SMC08-T	Tumor	T cells	T helper 17 cells	219
+SMC	SMC08	SMC08-T	Tumor	T cells	Unknown	194
+SMC	SMC08	SMC08-T	Tumor	T cells	gamma delta T cells	0
+SMC	SMC09	SMC09-N	Normal	B cells	CD19+CD20+ B	26
+SMC	SMC09	SMC09-N	Normal	B cells	IgA+ Plasma	351
+SMC	SMC09	SMC09-N	Normal	B cells	IgG+ Plasma	1
+SMC	SMC09	SMC09-N	Normal	B cells	Unknown	4
+SMC	SMC09	SMC09-N	Normal	Epithelial cells	CMS1	0
+SMC	SMC09	SMC09-N	Normal	Epithelial cells	CMS2	0
+SMC	SMC09	SMC09-N	Normal	Epithelial cells	CMS3	0
+SMC	SMC09	SMC09-N	Normal	Epithelial cells	CMS4	0
+SMC	SMC09	SMC09-N	Normal	Epithelial cells	Goblet cells	30
+SMC	SMC09	SMC09-N	Normal	Epithelial cells	Intermediate	17
+SMC	SMC09	SMC09-N	Normal	Epithelial cells	Mature Enterocytes type 1	96
+SMC	SMC09	SMC09-N	Normal	Epithelial cells	Mature Enterocytes type 2	13
+SMC	SMC09	SMC09-N	Normal	Epithelial cells	Stem-like/TA	33
+SMC	SMC09	SMC09-N	Normal	Mast cells	Mast cells	6
+SMC	SMC09	SMC09-N	Normal	Myeloids	Pro-inflammatory	2
+SMC	SMC09	SMC09-N	Normal	Myeloids	Proliferating	0
+SMC	SMC09	SMC09-N	Normal	Myeloids	SPP1+	19
+SMC	SMC09	SMC09-N	Normal	Myeloids	Unknown	2
+SMC	SMC09	SMC09-N	Normal	Myeloids	cDC	12
+SMC	SMC09	SMC09-N	Normal	Stromal cells	Enteric glial cells	4
+SMC	SMC09	SMC09-N	Normal	Stromal cells	Lymphatic ECs	2
+SMC	SMC09	SMC09-N	Normal	Stromal cells	Myofibroblasts	1
+SMC	SMC09	SMC09-N	Normal	Stromal cells	Pericytes	1
+SMC	SMC09	SMC09-N	Normal	Stromal cells	Proliferative ECs	0
+SMC	SMC09	SMC09-N	Normal	Stromal cells	Smooth muscle cells	9
+SMC	SMC09	SMC09-N	Normal	Stromal cells	Stalk-like ECs	3
+SMC	SMC09	SMC09-N	Normal	Stromal cells	Stromal 1	61
+SMC	SMC09	SMC09-N	Normal	Stromal cells	Stromal 2	16
+SMC	SMC09	SMC09-N	Normal	Stromal cells	Stromal 3	32
+SMC	SMC09	SMC09-N	Normal	Stromal cells	Tip-like ECs	7
+SMC	SMC09	SMC09-N	Normal	T cells	CD4+ T cells	218
+SMC	SMC09	SMC09-N	Normal	T cells	CD8+ T cells	101
+SMC	SMC09	SMC09-N	Normal	T cells	NK cells	8
+SMC	SMC09	SMC09-N	Normal	T cells	Regulatory T cells	16
+SMC	SMC09	SMC09-N	Normal	T cells	T follicular helper cells	1
+SMC	SMC09	SMC09-N	Normal	T cells	T helper 17 cells	1
+SMC	SMC09	SMC09-N	Normal	T cells	Unknown	10
+SMC	SMC09	SMC09-N	Normal	T cells	gamma delta T cells	51
+SMC	SMC09	SMC09-T	Tumor	B cells	CD19+CD20+ B	9
+SMC	SMC09	SMC09-T	Tumor	B cells	IgA+ Plasma	1
+SMC	SMC09	SMC09-T	Tumor	B cells	IgG+ Plasma	11
+SMC	SMC09	SMC09-T	Tumor	B cells	Unknown	0
+SMC	SMC09	SMC09-T	Tumor	Epithelial cells	CMS1	3
+SMC	SMC09	SMC09-T	Tumor	Epithelial cells	CMS2	1841
+SMC	SMC09	SMC09-T	Tumor	Epithelial cells	CMS3	43
+SMC	SMC09	SMC09-T	Tumor	Epithelial cells	CMS4	0
+SMC	SMC09	SMC09-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC09	SMC09-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC09	SMC09-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC09	SMC09-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC09	SMC09-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC09	SMC09-T	Tumor	Mast cells	Mast cells	0
+SMC	SMC09	SMC09-T	Tumor	Myeloids	Pro-inflammatory	138
+SMC	SMC09	SMC09-T	Tumor	Myeloids	Proliferating	10
+SMC	SMC09	SMC09-T	Tumor	Myeloids	SPP1+	204
+SMC	SMC09	SMC09-T	Tumor	Myeloids	Unknown	33
+SMC	SMC09	SMC09-T	Tumor	Myeloids	cDC	16
+SMC	SMC09	SMC09-T	Tumor	Stromal cells	Enteric glial cells	0
+SMC	SMC09	SMC09-T	Tumor	Stromal cells	Lymphatic ECs	1
+SMC	SMC09	SMC09-T	Tumor	Stromal cells	Myofibroblasts	12
+SMC	SMC09	SMC09-T	Tumor	Stromal cells	Pericytes	9
+SMC	SMC09	SMC09-T	Tumor	Stromal cells	Proliferative ECs	1
+SMC	SMC09	SMC09-T	Tumor	Stromal cells	Smooth muscle cells	2
+SMC	SMC09	SMC09-T	Tumor	Stromal cells	Stalk-like ECs	9
+SMC	SMC09	SMC09-T	Tumor	Stromal cells	Stromal 1	1
+SMC	SMC09	SMC09-T	Tumor	Stromal cells	Stromal 2	1
+SMC	SMC09	SMC09-T	Tumor	Stromal cells	Stromal 3	0
+SMC	SMC09	SMC09-T	Tumor	Stromal cells	Tip-like ECs	9
+SMC	SMC09	SMC09-T	Tumor	T cells	CD4+ T cells	118
+SMC	SMC09	SMC09-T	Tumor	T cells	CD8+ T cells	1017
+SMC	SMC09	SMC09-T	Tumor	T cells	NK cells	26
+SMC	SMC09	SMC09-T	Tumor	T cells	Regulatory T cells	218
+SMC	SMC09	SMC09-T	Tumor	T cells	T follicular helper cells	23
+SMC	SMC09	SMC09-T	Tumor	T cells	T helper 17 cells	27
+SMC	SMC09	SMC09-T	Tumor	T cells	Unknown	2
+SMC	SMC09	SMC09-T	Tumor	T cells	gamma delta T cells	4
+SMC	SMC10	SMC10-N	Normal	B cells	CD19+CD20+ B	67
+SMC	SMC10	SMC10-N	Normal	B cells	IgA+ Plasma	364
+SMC	SMC10	SMC10-N	Normal	B cells	IgG+ Plasma	1
+SMC	SMC10	SMC10-N	Normal	B cells	Unknown	5
+SMC	SMC10	SMC10-N	Normal	Epithelial cells	CMS1	0
+SMC	SMC10	SMC10-N	Normal	Epithelial cells	CMS2	0
+SMC	SMC10	SMC10-N	Normal	Epithelial cells	CMS3	0
+SMC	SMC10	SMC10-N	Normal	Epithelial cells	CMS4	0
+SMC	SMC10	SMC10-N	Normal	Epithelial cells	Goblet cells	18
+SMC	SMC10	SMC10-N	Normal	Epithelial cells	Intermediate	8
+SMC	SMC10	SMC10-N	Normal	Epithelial cells	Mature Enterocytes type 1	15
+SMC	SMC10	SMC10-N	Normal	Epithelial cells	Mature Enterocytes type 2	31
+SMC	SMC10	SMC10-N	Normal	Epithelial cells	Stem-like/TA	53
+SMC	SMC10	SMC10-N	Normal	Mast cells	Mast cells	28
+SMC	SMC10	SMC10-N	Normal	Myeloids	Pro-inflammatory	17
+SMC	SMC10	SMC10-N	Normal	Myeloids	Proliferating	0
+SMC	SMC10	SMC10-N	Normal	Myeloids	SPP1+	30
+SMC	SMC10	SMC10-N	Normal	Myeloids	Unknown	0
+SMC	SMC10	SMC10-N	Normal	Myeloids	cDC	20
+SMC	SMC10	SMC10-N	Normal	Stromal cells	Enteric glial cells	51
+SMC	SMC10	SMC10-N	Normal	Stromal cells	Lymphatic ECs	13
+SMC	SMC10	SMC10-N	Normal	Stromal cells	Myofibroblasts	0
+SMC	SMC10	SMC10-N	Normal	Stromal cells	Pericytes	17
+SMC	SMC10	SMC10-N	Normal	Stromal cells	Proliferative ECs	0
+SMC	SMC10	SMC10-N	Normal	Stromal cells	Smooth muscle cells	20
+SMC	SMC10	SMC10-N	Normal	Stromal cells	Stalk-like ECs	3
+SMC	SMC10	SMC10-N	Normal	Stromal cells	Stromal 1	240
+SMC	SMC10	SMC10-N	Normal	Stromal cells	Stromal 2	65
+SMC	SMC10	SMC10-N	Normal	Stromal cells	Stromal 3	236
+SMC	SMC10	SMC10-N	Normal	Stromal cells	Tip-like ECs	85
+SMC	SMC10	SMC10-N	Normal	T cells	CD4+ T cells	285
+SMC	SMC10	SMC10-N	Normal	T cells	CD8+ T cells	234
+SMC	SMC10	SMC10-N	Normal	T cells	NK cells	21
+SMC	SMC10	SMC10-N	Normal	T cells	Regulatory T cells	14
+SMC	SMC10	SMC10-N	Normal	T cells	T follicular helper cells	1
+SMC	SMC10	SMC10-N	Normal	T cells	T helper 17 cells	0
+SMC	SMC10	SMC10-N	Normal	T cells	Unknown	5
+SMC	SMC10	SMC10-N	Normal	T cells	gamma delta T cells	40
+SMC	SMC10	SMC10-T	Tumor	B cells	CD19+CD20+ B	22
+SMC	SMC10	SMC10-T	Tumor	B cells	IgA+ Plasma	0
+SMC	SMC10	SMC10-T	Tumor	B cells	IgG+ Plasma	90
+SMC	SMC10	SMC10-T	Tumor	B cells	Unknown	1
+SMC	SMC10	SMC10-T	Tumor	Epithelial cells	CMS1	79
+SMC	SMC10	SMC10-T	Tumor	Epithelial cells	CMS2	40
+SMC	SMC10	SMC10-T	Tumor	Epithelial cells	CMS3	392
+SMC	SMC10	SMC10-T	Tumor	Epithelial cells	CMS4	0
+SMC	SMC10	SMC10-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC10	SMC10-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC10	SMC10-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC10	SMC10-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC10	SMC10-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC10	SMC10-T	Tumor	Mast cells	Mast cells	0
+SMC	SMC10	SMC10-T	Tumor	Myeloids	Pro-inflammatory	128
+SMC	SMC10	SMC10-T	Tumor	Myeloids	Proliferating	42
+SMC	SMC10	SMC10-T	Tumor	Myeloids	SPP1+	398
+SMC	SMC10	SMC10-T	Tumor	Myeloids	Unknown	84
+SMC	SMC10	SMC10-T	Tumor	Myeloids	cDC	19
+SMC	SMC10	SMC10-T	Tumor	Stromal cells	Enteric glial cells	1
+SMC	SMC10	SMC10-T	Tumor	Stromal cells	Lymphatic ECs	1
+SMC	SMC10	SMC10-T	Tumor	Stromal cells	Myofibroblasts	64
+SMC	SMC10	SMC10-T	Tumor	Stromal cells	Pericytes	16
+SMC	SMC10	SMC10-T	Tumor	Stromal cells	Proliferative ECs	4
+SMC	SMC10	SMC10-T	Tumor	Stromal cells	Smooth muscle cells	8
+SMC	SMC10	SMC10-T	Tumor	Stromal cells	Stalk-like ECs	13
+SMC	SMC10	SMC10-T	Tumor	Stromal cells	Stromal 1	19
+SMC	SMC10	SMC10-T	Tumor	Stromal cells	Stromal 2	7
+SMC	SMC10	SMC10-T	Tumor	Stromal cells	Stromal 3	3
+SMC	SMC10	SMC10-T	Tumor	Stromal cells	Tip-like ECs	22
+SMC	SMC10	SMC10-T	Tumor	T cells	CD4+ T cells	134
+SMC	SMC10	SMC10-T	Tumor	T cells	CD8+ T cells	273
+SMC	SMC10	SMC10-T	Tumor	T cells	NK cells	26
+SMC	SMC10	SMC10-T	Tumor	T cells	Regulatory T cells	260
+SMC	SMC10	SMC10-T	Tumor	T cells	T follicular helper cells	11
+SMC	SMC10	SMC10-T	Tumor	T cells	T helper 17 cells	39
+SMC	SMC10	SMC10-T	Tumor	T cells	Unknown	3
+SMC	SMC10	SMC10-T	Tumor	T cells	gamma delta T cells	1
+SMC	SMC11	SMC11-T	Tumor	B cells	CD19+CD20+ B	61
+SMC	SMC11	SMC11-T	Tumor	B cells	IgA+ Plasma	3
+SMC	SMC11	SMC11-T	Tumor	B cells	IgG+ Plasma	186
+SMC	SMC11	SMC11-T	Tumor	B cells	Unknown	4
+SMC	SMC11	SMC11-T	Tumor	Epithelial cells	CMS1	2
+SMC	SMC11	SMC11-T	Tumor	Epithelial cells	CMS2	321
+SMC	SMC11	SMC11-T	Tumor	Epithelial cells	CMS3	3
+SMC	SMC11	SMC11-T	Tumor	Epithelial cells	CMS4	0
+SMC	SMC11	SMC11-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC11	SMC11-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC11	SMC11-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC11	SMC11-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC11	SMC11-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC11	SMC11-T	Tumor	Mast cells	Mast cells	0
+SMC	SMC11	SMC11-T	Tumor	Myeloids	Pro-inflammatory	18
+SMC	SMC11	SMC11-T	Tumor	Myeloids	Proliferating	3
+SMC	SMC11	SMC11-T	Tumor	Myeloids	SPP1+	39
+SMC	SMC11	SMC11-T	Tumor	Myeloids	Unknown	8
+SMC	SMC11	SMC11-T	Tumor	Myeloids	cDC	8
+SMC	SMC11	SMC11-T	Tumor	Stromal cells	Enteric glial cells	0
+SMC	SMC11	SMC11-T	Tumor	Stromal cells	Lymphatic ECs	0
+SMC	SMC11	SMC11-T	Tumor	Stromal cells	Myofibroblasts	9
+SMC	SMC11	SMC11-T	Tumor	Stromal cells	Pericytes	10
+SMC	SMC11	SMC11-T	Tumor	Stromal cells	Proliferative ECs	0
+SMC	SMC11	SMC11-T	Tumor	Stromal cells	Smooth muscle cells	0
+SMC	SMC11	SMC11-T	Tumor	Stromal cells	Stalk-like ECs	6
+SMC	SMC11	SMC11-T	Tumor	Stromal cells	Stromal 1	2
+SMC	SMC11	SMC11-T	Tumor	Stromal cells	Stromal 2	11
+SMC	SMC11	SMC11-T	Tumor	Stromal cells	Stromal 3	0
+SMC	SMC11	SMC11-T	Tumor	Stromal cells	Tip-like ECs	15
+SMC	SMC11	SMC11-T	Tumor	T cells	CD4+ T cells	137
+SMC	SMC11	SMC11-T	Tumor	T cells	CD8+ T cells	189
+SMC	SMC11	SMC11-T	Tumor	T cells	NK cells	138
+SMC	SMC11	SMC11-T	Tumor	T cells	Regulatory T cells	106
+SMC	SMC11	SMC11-T	Tumor	T cells	T follicular helper cells	88
+SMC	SMC11	SMC11-T	Tumor	T cells	T helper 17 cells	318
+SMC	SMC11	SMC11-T	Tumor	T cells	Unknown	3
+SMC	SMC11	SMC11-T	Tumor	T cells	gamma delta T cells	10
+SMC	SMC14	SMC14-T	Tumor	B cells	CD19+CD20+ B	37
+SMC	SMC14	SMC14-T	Tumor	B cells	IgA+ Plasma	1
+SMC	SMC14	SMC14-T	Tumor	B cells	IgG+ Plasma	20
+SMC	SMC14	SMC14-T	Tumor	B cells	Unknown	0
+SMC	SMC14	SMC14-T	Tumor	Epithelial cells	CMS1	12
+SMC	SMC14	SMC14-T	Tumor	Epithelial cells	CMS2	104
+SMC	SMC14	SMC14-T	Tumor	Epithelial cells	CMS3	48
+SMC	SMC14	SMC14-T	Tumor	Epithelial cells	CMS4	2
+SMC	SMC14	SMC14-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC14	SMC14-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC14	SMC14-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC14	SMC14-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC14	SMC14-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC14	SMC14-T	Tumor	Mast cells	Mast cells	0
+SMC	SMC14	SMC14-T	Tumor	Myeloids	Pro-inflammatory	244
+SMC	SMC14	SMC14-T	Tumor	Myeloids	Proliferating	4
+SMC	SMC14	SMC14-T	Tumor	Myeloids	SPP1+	276
+SMC	SMC14	SMC14-T	Tumor	Myeloids	Unknown	30
+SMC	SMC14	SMC14-T	Tumor	Myeloids	cDC	39
+SMC	SMC14	SMC14-T	Tumor	Stromal cells	Enteric glial cells	4
+SMC	SMC14	SMC14-T	Tumor	Stromal cells	Lymphatic ECs	4
+SMC	SMC14	SMC14-T	Tumor	Stromal cells	Myofibroblasts	133
+SMC	SMC14	SMC14-T	Tumor	Stromal cells	Pericytes	23
+SMC	SMC14	SMC14-T	Tumor	Stromal cells	Proliferative ECs	4
+SMC	SMC14	SMC14-T	Tumor	Stromal cells	Smooth muscle cells	37
+SMC	SMC14	SMC14-T	Tumor	Stromal cells	Stalk-like ECs	57
+SMC	SMC14	SMC14-T	Tumor	Stromal cells	Stromal 1	2
+SMC	SMC14	SMC14-T	Tumor	Stromal cells	Stromal 2	2
+SMC	SMC14	SMC14-T	Tumor	Stromal cells	Stromal 3	0
+SMC	SMC14	SMC14-T	Tumor	Stromal cells	Tip-like ECs	31
+SMC	SMC14	SMC14-T	Tumor	T cells	CD4+ T cells	179
+SMC	SMC14	SMC14-T	Tumor	T cells	CD8+ T cells	243
+SMC	SMC14	SMC14-T	Tumor	T cells	NK cells	54
+SMC	SMC14	SMC14-T	Tumor	T cells	Regulatory T cells	102
+SMC	SMC14	SMC14-T	Tumor	T cells	T follicular helper cells	5
+SMC	SMC14	SMC14-T	Tumor	T cells	T helper 17 cells	35
+SMC	SMC14	SMC14-T	Tumor	T cells	Unknown	17
+SMC	SMC14	SMC14-T	Tumor	T cells	gamma delta T cells	0
+SMC	SMC15	SMC15-T	Tumor	B cells	CD19+CD20+ B	272
+SMC	SMC15	SMC15-T	Tumor	B cells	IgA+ Plasma	4
+SMC	SMC15	SMC15-T	Tumor	B cells	IgG+ Plasma	102
+SMC	SMC15	SMC15-T	Tumor	B cells	Unknown	2
+SMC	SMC15	SMC15-T	Tumor	Epithelial cells	CMS1	1
+SMC	SMC15	SMC15-T	Tumor	Epithelial cells	CMS2	267
+SMC	SMC15	SMC15-T	Tumor	Epithelial cells	CMS3	50
+SMC	SMC15	SMC15-T	Tumor	Epithelial cells	CMS4	1
+SMC	SMC15	SMC15-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC15	SMC15-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC15	SMC15-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC15	SMC15-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC15	SMC15-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC15	SMC15-T	Tumor	Mast cells	Mast cells	0
+SMC	SMC15	SMC15-T	Tumor	Myeloids	Pro-inflammatory	53
+SMC	SMC15	SMC15-T	Tumor	Myeloids	Proliferating	4
+SMC	SMC15	SMC15-T	Tumor	Myeloids	SPP1+	63
+SMC	SMC15	SMC15-T	Tumor	Myeloids	Unknown	9
+SMC	SMC15	SMC15-T	Tumor	Myeloids	cDC	19
+SMC	SMC15	SMC15-T	Tumor	Stromal cells	Enteric glial cells	10
+SMC	SMC15	SMC15-T	Tumor	Stromal cells	Lymphatic ECs	5
+SMC	SMC15	SMC15-T	Tumor	Stromal cells	Myofibroblasts	81
+SMC	SMC15	SMC15-T	Tumor	Stromal cells	Pericytes	71
+SMC	SMC15	SMC15-T	Tumor	Stromal cells	Proliferative ECs	2
+SMC	SMC15	SMC15-T	Tumor	Stromal cells	Smooth muscle cells	11
+SMC	SMC15	SMC15-T	Tumor	Stromal cells	Stalk-like ECs	21
+SMC	SMC15	SMC15-T	Tumor	Stromal cells	Stromal 1	9
+SMC	SMC15	SMC15-T	Tumor	Stromal cells	Stromal 2	16
+SMC	SMC15	SMC15-T	Tumor	Stromal cells	Stromal 3	9
+SMC	SMC15	SMC15-T	Tumor	Stromal cells	Tip-like ECs	71
+SMC	SMC15	SMC15-T	Tumor	T cells	CD4+ T cells	119
+SMC	SMC15	SMC15-T	Tumor	T cells	CD8+ T cells	113
+SMC	SMC15	SMC15-T	Tumor	T cells	NK cells	23
+SMC	SMC15	SMC15-T	Tumor	T cells	Regulatory T cells	162
+SMC	SMC15	SMC15-T	Tumor	T cells	T follicular helper cells	38
+SMC	SMC15	SMC15-T	Tumor	T cells	T helper 17 cells	157
+SMC	SMC15	SMC15-T	Tumor	T cells	Unknown	258
+SMC	SMC15	SMC15-T	Tumor	T cells	gamma delta T cells	4
+SMC	SMC16	SMC16-T	Tumor	B cells	CD19+CD20+ B	8
+SMC	SMC16	SMC16-T	Tumor	B cells	IgA+ Plasma	1
+SMC	SMC16	SMC16-T	Tumor	B cells	IgG+ Plasma	3
+SMC	SMC16	SMC16-T	Tumor	B cells	Unknown	0
+SMC	SMC16	SMC16-T	Tumor	Epithelial cells	CMS1	102
+SMC	SMC16	SMC16-T	Tumor	Epithelial cells	CMS2	4
+SMC	SMC16	SMC16-T	Tumor	Epithelial cells	CMS3	2614
+SMC	SMC16	SMC16-T	Tumor	Epithelial cells	CMS4	0
+SMC	SMC16	SMC16-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC16	SMC16-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC16	SMC16-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC16	SMC16-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC16	SMC16-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC16	SMC16-T	Tumor	Mast cells	Mast cells	0
+SMC	SMC16	SMC16-T	Tumor	Myeloids	Pro-inflammatory	18
+SMC	SMC16	SMC16-T	Tumor	Myeloids	Proliferating	2
+SMC	SMC16	SMC16-T	Tumor	Myeloids	SPP1+	21
+SMC	SMC16	SMC16-T	Tumor	Myeloids	Unknown	4
+SMC	SMC16	SMC16-T	Tumor	Myeloids	cDC	1
+SMC	SMC16	SMC16-T	Tumor	Stromal cells	Enteric glial cells	0
+SMC	SMC16	SMC16-T	Tumor	Stromal cells	Lymphatic ECs	2
+SMC	SMC16	SMC16-T	Tumor	Stromal cells	Myofibroblasts	3
+SMC	SMC16	SMC16-T	Tumor	Stromal cells	Pericytes	2
+SMC	SMC16	SMC16-T	Tumor	Stromal cells	Proliferative ECs	0
+SMC	SMC16	SMC16-T	Tumor	Stromal cells	Smooth muscle cells	2
+SMC	SMC16	SMC16-T	Tumor	Stromal cells	Stalk-like ECs	2
+SMC	SMC16	SMC16-T	Tumor	Stromal cells	Stromal 1	0
+SMC	SMC16	SMC16-T	Tumor	Stromal cells	Stromal 2	13
+SMC	SMC16	SMC16-T	Tumor	Stromal cells	Stromal 3	0
+SMC	SMC16	SMC16-T	Tumor	Stromal cells	Tip-like ECs	5
+SMC	SMC16	SMC16-T	Tumor	T cells	CD4+ T cells	47
+SMC	SMC16	SMC16-T	Tumor	T cells	CD8+ T cells	35
+SMC	SMC16	SMC16-T	Tumor	T cells	NK cells	10
+SMC	SMC16	SMC16-T	Tumor	T cells	Regulatory T cells	29
+SMC	SMC16	SMC16-T	Tumor	T cells	T follicular helper cells	0
+SMC	SMC16	SMC16-T	Tumor	T cells	T helper 17 cells	26
+SMC	SMC16	SMC16-T	Tumor	T cells	Unknown	0
+SMC	SMC16	SMC16-T	Tumor	T cells	gamma delta T cells	2
+SMC	SMC17	SMC17-T	Tumor	B cells	CD19+CD20+ B	11
+SMC	SMC17	SMC17-T	Tumor	B cells	IgA+ Plasma	0
+SMC	SMC17	SMC17-T	Tumor	B cells	IgG+ Plasma	32
+SMC	SMC17	SMC17-T	Tumor	B cells	Unknown	1
+SMC	SMC17	SMC17-T	Tumor	Epithelial cells	CMS1	18
+SMC	SMC17	SMC17-T	Tumor	Epithelial cells	CMS2	0
+SMC	SMC17	SMC17-T	Tumor	Epithelial cells	CMS3	486
+SMC	SMC17	SMC17-T	Tumor	Epithelial cells	CMS4	1
+SMC	SMC17	SMC17-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC17	SMC17-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC17	SMC17-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC17	SMC17-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC17	SMC17-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC17	SMC17-T	Tumor	Mast cells	Mast cells	0
+SMC	SMC17	SMC17-T	Tumor	Myeloids	Pro-inflammatory	162
+SMC	SMC17	SMC17-T	Tumor	Myeloids	Proliferating	8
+SMC	SMC17	SMC17-T	Tumor	Myeloids	SPP1+	160
+SMC	SMC17	SMC17-T	Tumor	Myeloids	Unknown	15
+SMC	SMC17	SMC17-T	Tumor	Myeloids	cDC	17
+SMC	SMC17	SMC17-T	Tumor	Stromal cells	Enteric glial cells	1
+SMC	SMC17	SMC17-T	Tumor	Stromal cells	Lymphatic ECs	0
+SMC	SMC17	SMC17-T	Tumor	Stromal cells	Myofibroblasts	74
+SMC	SMC17	SMC17-T	Tumor	Stromal cells	Pericytes	54
+SMC	SMC17	SMC17-T	Tumor	Stromal cells	Proliferative ECs	6
+SMC	SMC17	SMC17-T	Tumor	Stromal cells	Smooth muscle cells	4
+SMC	SMC17	SMC17-T	Tumor	Stromal cells	Stalk-like ECs	23
+SMC	SMC17	SMC17-T	Tumor	Stromal cells	Stromal 1	0
+SMC	SMC17	SMC17-T	Tumor	Stromal cells	Stromal 2	2
+SMC	SMC17	SMC17-T	Tumor	Stromal cells	Stromal 3	0
+SMC	SMC17	SMC17-T	Tumor	Stromal cells	Tip-like ECs	39
+SMC	SMC17	SMC17-T	Tumor	T cells	CD4+ T cells	70
+SMC	SMC17	SMC17-T	Tumor	T cells	CD8+ T cells	54
+SMC	SMC17	SMC17-T	Tumor	T cells	NK cells	20
+SMC	SMC17	SMC17-T	Tumor	T cells	Regulatory T cells	46
+SMC	SMC17	SMC17-T	Tumor	T cells	T follicular helper cells	3
+SMC	SMC17	SMC17-T	Tumor	T cells	T helper 17 cells	29
+SMC	SMC17	SMC17-T	Tumor	T cells	Unknown	7
+SMC	SMC17	SMC17-T	Tumor	T cells	gamma delta T cells	0
+SMC	SMC18	SMC18-T	Tumor	B cells	CD19+CD20+ B	36
+SMC	SMC18	SMC18-T	Tumor	B cells	IgA+ Plasma	4
+SMC	SMC18	SMC18-T	Tumor	B cells	IgG+ Plasma	21
+SMC	SMC18	SMC18-T	Tumor	B cells	Unknown	0
+SMC	SMC18	SMC18-T	Tumor	Epithelial cells	CMS1	2
+SMC	SMC18	SMC18-T	Tumor	Epithelial cells	CMS2	1458
+SMC	SMC18	SMC18-T	Tumor	Epithelial cells	CMS3	56
+SMC	SMC18	SMC18-T	Tumor	Epithelial cells	CMS4	0
+SMC	SMC18	SMC18-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC18	SMC18-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC18	SMC18-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC18	SMC18-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC18	SMC18-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC18	SMC18-T	Tumor	Mast cells	Mast cells	0
+SMC	SMC18	SMC18-T	Tumor	Myeloids	Pro-inflammatory	28
+SMC	SMC18	SMC18-T	Tumor	Myeloids	Proliferating	2
+SMC	SMC18	SMC18-T	Tumor	Myeloids	SPP1+	37
+SMC	SMC18	SMC18-T	Tumor	Myeloids	Unknown	3
+SMC	SMC18	SMC18-T	Tumor	Myeloids	cDC	9
+SMC	SMC18	SMC18-T	Tumor	Stromal cells	Enteric glial cells	0
+SMC	SMC18	SMC18-T	Tumor	Stromal cells	Lymphatic ECs	0
+SMC	SMC18	SMC18-T	Tumor	Stromal cells	Myofibroblasts	1
+SMC	SMC18	SMC18-T	Tumor	Stromal cells	Pericytes	0
+SMC	SMC18	SMC18-T	Tumor	Stromal cells	Proliferative ECs	0
+SMC	SMC18	SMC18-T	Tumor	Stromal cells	Smooth muscle cells	0
+SMC	SMC18	SMC18-T	Tumor	Stromal cells	Stalk-like ECs	4
+SMC	SMC18	SMC18-T	Tumor	Stromal cells	Stromal 1	0
+SMC	SMC18	SMC18-T	Tumor	Stromal cells	Stromal 2	0
+SMC	SMC18	SMC18-T	Tumor	Stromal cells	Stromal 3	1
+SMC	SMC18	SMC18-T	Tumor	Stromal cells	Tip-like ECs	1
+SMC	SMC18	SMC18-T	Tumor	T cells	CD4+ T cells	78
+SMC	SMC18	SMC18-T	Tumor	T cells	CD8+ T cells	61
+SMC	SMC18	SMC18-T	Tumor	T cells	NK cells	16
+SMC	SMC18	SMC18-T	Tumor	T cells	Regulatory T cells	49
+SMC	SMC18	SMC18-T	Tumor	T cells	T follicular helper cells	4
+SMC	SMC18	SMC18-T	Tumor	T cells	T helper 17 cells	56
+SMC	SMC18	SMC18-T	Tumor	T cells	Unknown	0
+SMC	SMC18	SMC18-T	Tumor	T cells	gamma delta T cells	9
+SMC	SMC19	SMC19-T	Tumor	B cells	CD19+CD20+ B	233
+SMC	SMC19	SMC19-T	Tumor	B cells	IgA+ Plasma	40
+SMC	SMC19	SMC19-T	Tumor	B cells	IgG+ Plasma	56
+SMC	SMC19	SMC19-T	Tumor	B cells	Unknown	1
+SMC	SMC19	SMC19-T	Tumor	Epithelial cells	CMS1	2
+SMC	SMC19	SMC19-T	Tumor	Epithelial cells	CMS2	27
+SMC	SMC19	SMC19-T	Tumor	Epithelial cells	CMS3	353
+SMC	SMC19	SMC19-T	Tumor	Epithelial cells	CMS4	0
+SMC	SMC19	SMC19-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC19	SMC19-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC19	SMC19-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC19	SMC19-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC19	SMC19-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC19	SMC19-T	Tumor	Mast cells	Mast cells	0
+SMC	SMC19	SMC19-T	Tumor	Myeloids	Pro-inflammatory	7
+SMC	SMC19	SMC19-T	Tumor	Myeloids	Proliferating	0
+SMC	SMC19	SMC19-T	Tumor	Myeloids	SPP1+	14
+SMC	SMC19	SMC19-T	Tumor	Myeloids	Unknown	3
+SMC	SMC19	SMC19-T	Tumor	Myeloids	cDC	6
+SMC	SMC19	SMC19-T	Tumor	Stromal cells	Enteric glial cells	0
+SMC	SMC19	SMC19-T	Tumor	Stromal cells	Lymphatic ECs	0
+SMC	SMC19	SMC19-T	Tumor	Stromal cells	Myofibroblasts	2
+SMC	SMC19	SMC19-T	Tumor	Stromal cells	Pericytes	3
+SMC	SMC19	SMC19-T	Tumor	Stromal cells	Proliferative ECs	0
+SMC	SMC19	SMC19-T	Tumor	Stromal cells	Smooth muscle cells	4
+SMC	SMC19	SMC19-T	Tumor	Stromal cells	Stalk-like ECs	4
+SMC	SMC19	SMC19-T	Tumor	Stromal cells	Stromal 1	5
+SMC	SMC19	SMC19-T	Tumor	Stromal cells	Stromal 2	17
+SMC	SMC19	SMC19-T	Tumor	Stromal cells	Stromal 3	0
+SMC	SMC19	SMC19-T	Tumor	Stromal cells	Tip-like ECs	2
+SMC	SMC19	SMC19-T	Tumor	T cells	CD4+ T cells	514
+SMC	SMC19	SMC19-T	Tumor	T cells	CD8+ T cells	118
+SMC	SMC19	SMC19-T	Tumor	T cells	NK cells	12
+SMC	SMC19	SMC19-T	Tumor	T cells	Regulatory T cells	46
+SMC	SMC19	SMC19-T	Tumor	T cells	T follicular helper cells	4
+SMC	SMC19	SMC19-T	Tumor	T cells	T helper 17 cells	61
+SMC	SMC19	SMC19-T	Tumor	T cells	Unknown	6
+SMC	SMC19	SMC19-T	Tumor	T cells	gamma delta T cells	0
+SMC	SMC20	SMC20-T	Tumor	B cells	CD19+CD20+ B	35
+SMC	SMC20	SMC20-T	Tumor	B cells	IgA+ Plasma	0
+SMC	SMC20	SMC20-T	Tumor	B cells	IgG+ Plasma	54
+SMC	SMC20	SMC20-T	Tumor	B cells	Unknown	0
+SMC	SMC20	SMC20-T	Tumor	Epithelial cells	CMS1	1
+SMC	SMC20	SMC20-T	Tumor	Epithelial cells	CMS2	0
+SMC	SMC20	SMC20-T	Tumor	Epithelial cells	CMS3	522
+SMC	SMC20	SMC20-T	Tumor	Epithelial cells	CMS4	1
+SMC	SMC20	SMC20-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC20	SMC20-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC20	SMC20-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC20	SMC20-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC20	SMC20-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC20	SMC20-T	Tumor	Mast cells	Mast cells	0
+SMC	SMC20	SMC20-T	Tumor	Myeloids	Pro-inflammatory	83
+SMC	SMC20	SMC20-T	Tumor	Myeloids	Proliferating	5
+SMC	SMC20	SMC20-T	Tumor	Myeloids	SPP1+	208
+SMC	SMC20	SMC20-T	Tumor	Myeloids	Unknown	28
+SMC	SMC20	SMC20-T	Tumor	Myeloids	cDC	23
+SMC	SMC20	SMC20-T	Tumor	Stromal cells	Enteric glial cells	0
+SMC	SMC20	SMC20-T	Tumor	Stromal cells	Lymphatic ECs	0
+SMC	SMC20	SMC20-T	Tumor	Stromal cells	Myofibroblasts	299
+SMC	SMC20	SMC20-T	Tumor	Stromal cells	Pericytes	39
+SMC	SMC20	SMC20-T	Tumor	Stromal cells	Proliferative ECs	0
+SMC	SMC20	SMC20-T	Tumor	Stromal cells	Smooth muscle cells	7
+SMC	SMC20	SMC20-T	Tumor	Stromal cells	Stalk-like ECs	10
+SMC	SMC20	SMC20-T	Tumor	Stromal cells	Stromal 1	2
+SMC	SMC20	SMC20-T	Tumor	Stromal cells	Stromal 2	4
+SMC	SMC20	SMC20-T	Tumor	Stromal cells	Stromal 3	0
+SMC	SMC20	SMC20-T	Tumor	Stromal cells	Tip-like ECs	13
+SMC	SMC20	SMC20-T	Tumor	T cells	CD4+ T cells	23
+SMC	SMC20	SMC20-T	Tumor	T cells	CD8+ T cells	35
+SMC	SMC20	SMC20-T	Tumor	T cells	NK cells	31
+SMC	SMC20	SMC20-T	Tumor	T cells	Regulatory T cells	65
+SMC	SMC20	SMC20-T	Tumor	T cells	T follicular helper cells	0
+SMC	SMC20	SMC20-T	Tumor	T cells	T helper 17 cells	1
+SMC	SMC20	SMC20-T	Tumor	T cells	Unknown	191
+SMC	SMC20	SMC20-T	Tumor	T cells	gamma delta T cells	1
+SMC	SMC21	SMC21-T	Tumor	B cells	CD19+CD20+ B	51
+SMC	SMC21	SMC21-T	Tumor	B cells	IgA+ Plasma	1
+SMC	SMC21	SMC21-T	Tumor	B cells	IgG+ Plasma	15
+SMC	SMC21	SMC21-T	Tumor	B cells	Unknown	0
+SMC	SMC21	SMC21-T	Tumor	Epithelial cells	CMS1	3
+SMC	SMC21	SMC21-T	Tumor	Epithelial cells	CMS2	1673
+SMC	SMC21	SMC21-T	Tumor	Epithelial cells	CMS3	51
+SMC	SMC21	SMC21-T	Tumor	Epithelial cells	CMS4	0
+SMC	SMC21	SMC21-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC21	SMC21-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC21	SMC21-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC21	SMC21-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC21	SMC21-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC21	SMC21-T	Tumor	Mast cells	Mast cells	0
+SMC	SMC21	SMC21-T	Tumor	Myeloids	Pro-inflammatory	15
+SMC	SMC21	SMC21-T	Tumor	Myeloids	Proliferating	5
+SMC	SMC21	SMC21-T	Tumor	Myeloids	SPP1+	35
+SMC	SMC21	SMC21-T	Tumor	Myeloids	Unknown	4
+SMC	SMC21	SMC21-T	Tumor	Myeloids	cDC	3
+SMC	SMC21	SMC21-T	Tumor	Stromal cells	Enteric glial cells	0
+SMC	SMC21	SMC21-T	Tumor	Stromal cells	Lymphatic ECs	0
+SMC	SMC21	SMC21-T	Tumor	Stromal cells	Myofibroblasts	2
+SMC	SMC21	SMC21-T	Tumor	Stromal cells	Pericytes	0
+SMC	SMC21	SMC21-T	Tumor	Stromal cells	Proliferative ECs	0
+SMC	SMC21	SMC21-T	Tumor	Stromal cells	Smooth muscle cells	0
+SMC	SMC21	SMC21-T	Tumor	Stromal cells	Stalk-like ECs	0
+SMC	SMC21	SMC21-T	Tumor	Stromal cells	Stromal 1	0
+SMC	SMC21	SMC21-T	Tumor	Stromal cells	Stromal 2	2
+SMC	SMC21	SMC21-T	Tumor	Stromal cells	Stromal 3	0
+SMC	SMC21	SMC21-T	Tumor	Stromal cells	Tip-like ECs	0
+SMC	SMC21	SMC21-T	Tumor	T cells	CD4+ T cells	57
+SMC	SMC21	SMC21-T	Tumor	T cells	CD8+ T cells	93
+SMC	SMC21	SMC21-T	Tumor	T cells	NK cells	27
+SMC	SMC21	SMC21-T	Tumor	T cells	Regulatory T cells	80
+SMC	SMC21	SMC21-T	Tumor	T cells	T follicular helper cells	5
+SMC	SMC21	SMC21-T	Tumor	T cells	T helper 17 cells	220
+SMC	SMC21	SMC21-T	Tumor	T cells	Unknown	5
+SMC	SMC21	SMC21-T	Tumor	T cells	gamma delta T cells	1
+SMC	SMC22	SMC22-T	Tumor	B cells	CD19+CD20+ B	18
+SMC	SMC22	SMC22-T	Tumor	B cells	IgA+ Plasma	0
+SMC	SMC22	SMC22-T	Tumor	B cells	IgG+ Plasma	5
+SMC	SMC22	SMC22-T	Tumor	B cells	Unknown	0
+SMC	SMC22	SMC22-T	Tumor	Epithelial cells	CMS1	3
+SMC	SMC22	SMC22-T	Tumor	Epithelial cells	CMS2	1690
+SMC	SMC22	SMC22-T	Tumor	Epithelial cells	CMS3	209
+SMC	SMC22	SMC22-T	Tumor	Epithelial cells	CMS4	0
+SMC	SMC22	SMC22-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC22	SMC22-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC22	SMC22-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC22	SMC22-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC22	SMC22-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC22	SMC22-T	Tumor	Mast cells	Mast cells	0
+SMC	SMC22	SMC22-T	Tumor	Myeloids	Pro-inflammatory	43
+SMC	SMC22	SMC22-T	Tumor	Myeloids	Proliferating	3
+SMC	SMC22	SMC22-T	Tumor	Myeloids	SPP1+	31
+SMC	SMC22	SMC22-T	Tumor	Myeloids	Unknown	2
+SMC	SMC22	SMC22-T	Tumor	Myeloids	cDC	7
+SMC	SMC22	SMC22-T	Tumor	Stromal cells	Enteric glial cells	0
+SMC	SMC22	SMC22-T	Tumor	Stromal cells	Lymphatic ECs	1
+SMC	SMC22	SMC22-T	Tumor	Stromal cells	Myofibroblasts	1
+SMC	SMC22	SMC22-T	Tumor	Stromal cells	Pericytes	2
+SMC	SMC22	SMC22-T	Tumor	Stromal cells	Proliferative ECs	0
+SMC	SMC22	SMC22-T	Tumor	Stromal cells	Smooth muscle cells	0
+SMC	SMC22	SMC22-T	Tumor	Stromal cells	Stalk-like ECs	5
+SMC	SMC22	SMC22-T	Tumor	Stromal cells	Stromal 1	0
+SMC	SMC22	SMC22-T	Tumor	Stromal cells	Stromal 2	3
+SMC	SMC22	SMC22-T	Tumor	Stromal cells	Stromal 3	0
+SMC	SMC22	SMC22-T	Tumor	Stromal cells	Tip-like ECs	4
+SMC	SMC22	SMC22-T	Tumor	T cells	CD4+ T cells	45
+SMC	SMC22	SMC22-T	Tumor	T cells	CD8+ T cells	91
+SMC	SMC22	SMC22-T	Tumor	T cells	NK cells	12
+SMC	SMC22	SMC22-T	Tumor	T cells	Regulatory T cells	50
+SMC	SMC22	SMC22-T	Tumor	T cells	T follicular helper cells	2
+SMC	SMC22	SMC22-T	Tumor	T cells	T helper 17 cells	122
+SMC	SMC22	SMC22-T	Tumor	T cells	Unknown	14
+SMC	SMC22	SMC22-T	Tumor	T cells	gamma delta T cells	0
+SMC	SMC23	SMC23-T	Tumor	B cells	CD19+CD20+ B	31
+SMC	SMC23	SMC23-T	Tumor	B cells	IgA+ Plasma	2
+SMC	SMC23	SMC23-T	Tumor	B cells	IgG+ Plasma	84
+SMC	SMC23	SMC23-T	Tumor	B cells	Unknown	1
+SMC	SMC23	SMC23-T	Tumor	Epithelial cells	CMS1	4
+SMC	SMC23	SMC23-T	Tumor	Epithelial cells	CMS2	491
+SMC	SMC23	SMC23-T	Tumor	Epithelial cells	CMS3	142
+SMC	SMC23	SMC23-T	Tumor	Epithelial cells	CMS4	2
+SMC	SMC23	SMC23-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC23	SMC23-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC23	SMC23-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC23	SMC23-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC23	SMC23-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC23	SMC23-T	Tumor	Mast cells	Mast cells	0
+SMC	SMC23	SMC23-T	Tumor	Myeloids	Pro-inflammatory	69
+SMC	SMC23	SMC23-T	Tumor	Myeloids	Proliferating	6
+SMC	SMC23	SMC23-T	Tumor	Myeloids	SPP1+	129
+SMC	SMC23	SMC23-T	Tumor	Myeloids	Unknown	15
+SMC	SMC23	SMC23-T	Tumor	Myeloids	cDC	23
+SMC	SMC23	SMC23-T	Tumor	Stromal cells	Enteric glial cells	0
+SMC	SMC23	SMC23-T	Tumor	Stromal cells	Lymphatic ECs	0
+SMC	SMC23	SMC23-T	Tumor	Stromal cells	Myofibroblasts	5
+SMC	SMC23	SMC23-T	Tumor	Stromal cells	Pericytes	5
+SMC	SMC23	SMC23-T	Tumor	Stromal cells	Proliferative ECs	2
+SMC	SMC23	SMC23-T	Tumor	Stromal cells	Smooth muscle cells	1
+SMC	SMC23	SMC23-T	Tumor	Stromal cells	Stalk-like ECs	4
+SMC	SMC23	SMC23-T	Tumor	Stromal cells	Stromal 1	3
+SMC	SMC23	SMC23-T	Tumor	Stromal cells	Stromal 2	6
+SMC	SMC23	SMC23-T	Tumor	Stromal cells	Stromal 3	0
+SMC	SMC23	SMC23-T	Tumor	Stromal cells	Tip-like ECs	7
+SMC	SMC23	SMC23-T	Tumor	T cells	CD4+ T cells	280
+SMC	SMC23	SMC23-T	Tumor	T cells	CD8+ T cells	103
+SMC	SMC23	SMC23-T	Tumor	T cells	NK cells	39
+SMC	SMC23	SMC23-T	Tumor	T cells	Regulatory T cells	90
+SMC	SMC23	SMC23-T	Tumor	T cells	T follicular helper cells	14
+SMC	SMC23	SMC23-T	Tumor	T cells	T helper 17 cells	76
+SMC	SMC23	SMC23-T	Tumor	T cells	Unknown	3
+SMC	SMC23	SMC23-T	Tumor	T cells	gamma delta T cells	2
+SMC	SMC24	SMC24-T	Tumor	B cells	CD19+CD20+ B	125
+SMC	SMC24	SMC24-T	Tumor	B cells	IgA+ Plasma	0
+SMC	SMC24	SMC24-T	Tumor	B cells	IgG+ Plasma	36
+SMC	SMC24	SMC24-T	Tumor	B cells	Unknown	0
+SMC	SMC24	SMC24-T	Tumor	Epithelial cells	CMS1	142
+SMC	SMC24	SMC24-T	Tumor	Epithelial cells	CMS2	2
+SMC	SMC24	SMC24-T	Tumor	Epithelial cells	CMS3	172
+SMC	SMC24	SMC24-T	Tumor	Epithelial cells	CMS4	1
+SMC	SMC24	SMC24-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC24	SMC24-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC24	SMC24-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC24	SMC24-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC24	SMC24-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC24	SMC24-T	Tumor	Mast cells	Mast cells	0
+SMC	SMC24	SMC24-T	Tumor	Myeloids	Pro-inflammatory	190
+SMC	SMC24	SMC24-T	Tumor	Myeloids	Proliferating	4
+SMC	SMC24	SMC24-T	Tumor	Myeloids	SPP1+	142
+SMC	SMC24	SMC24-T	Tumor	Myeloids	Unknown	20
+SMC	SMC24	SMC24-T	Tumor	Myeloids	cDC	23
+SMC	SMC24	SMC24-T	Tumor	Stromal cells	Enteric glial cells	1
+SMC	SMC24	SMC24-T	Tumor	Stromal cells	Lymphatic ECs	0
+SMC	SMC24	SMC24-T	Tumor	Stromal cells	Myofibroblasts	22
+SMC	SMC24	SMC24-T	Tumor	Stromal cells	Pericytes	7
+SMC	SMC24	SMC24-T	Tumor	Stromal cells	Proliferative ECs	2
+SMC	SMC24	SMC24-T	Tumor	Stromal cells	Smooth muscle cells	0
+SMC	SMC24	SMC24-T	Tumor	Stromal cells	Stalk-like ECs	5
+SMC	SMC24	SMC24-T	Tumor	Stromal cells	Stromal 1	4
+SMC	SMC24	SMC24-T	Tumor	Stromal cells	Stromal 2	1
+SMC	SMC24	SMC24-T	Tumor	Stromal cells	Stromal 3	1
+SMC	SMC24	SMC24-T	Tumor	Stromal cells	Tip-like ECs	12
+SMC	SMC24	SMC24-T	Tumor	T cells	CD4+ T cells	138
+SMC	SMC24	SMC24-T	Tumor	T cells	CD8+ T cells	242
+SMC	SMC24	SMC24-T	Tumor	T cells	NK cells	55
+SMC	SMC24	SMC24-T	Tumor	T cells	Regulatory T cells	126
+SMC	SMC24	SMC24-T	Tumor	T cells	T follicular helper cells	71
+SMC	SMC24	SMC24-T	Tumor	T cells	T helper 17 cells	9
+SMC	SMC24	SMC24-T	Tumor	T cells	Unknown	23
+SMC	SMC24	SMC24-T	Tumor	T cells	gamma delta T cells	4
+SMC	SMC25	SMC25-T	Tumor	B cells	CD19+CD20+ B	164
+SMC	SMC25	SMC25-T	Tumor	B cells	IgA+ Plasma	1
+SMC	SMC25	SMC25-T	Tumor	B cells	IgG+ Plasma	89
+SMC	SMC25	SMC25-T	Tumor	B cells	Unknown	3
+SMC	SMC25	SMC25-T	Tumor	Epithelial cells	CMS1	0
+SMC	SMC25	SMC25-T	Tumor	Epithelial cells	CMS2	386
+SMC	SMC25	SMC25-T	Tumor	Epithelial cells	CMS3	30
+SMC	SMC25	SMC25-T	Tumor	Epithelial cells	CMS4	0
+SMC	SMC25	SMC25-T	Tumor	Epithelial cells	Goblet cells	0
+SMC	SMC25	SMC25-T	Tumor	Epithelial cells	Intermediate	0
+SMC	SMC25	SMC25-T	Tumor	Epithelial cells	Mature Enterocytes type 1	0
+SMC	SMC25	SMC25-T	Tumor	Epithelial cells	Mature Enterocytes type 2	0
+SMC	SMC25	SMC25-T	Tumor	Epithelial cells	Stem-like/TA	0
+SMC	SMC25	SMC25-T	Tumor	Mast cells	Mast cells	0
+SMC	SMC25	SMC25-T	Tumor	Myeloids	Pro-inflammatory	31
+SMC	SMC25	SMC25-T	Tumor	Myeloids	Proliferating	2
+SMC	SMC25	SMC25-T	Tumor	Myeloids	SPP1+	26
+SMC	SMC25	SMC25-T	Tumor	Myeloids	Unknown	4
+SMC	SMC25	SMC25-T	Tumor	Myeloids	cDC	13
+SMC	SMC25	SMC25-T	Tumor	Stromal cells	Enteric glial cells	0
+SMC	SMC25	SMC25-T	Tumor	Stromal cells	Lymphatic ECs	0
+SMC	SMC25	SMC25-T	Tumor	Stromal cells	Myofibroblasts	1
+SMC	SMC25	SMC25-T	Tumor	Stromal cells	Pericytes	2
+SMC	SMC25	SMC25-T	Tumor	Stromal cells	Proliferative ECs	1
+SMC	SMC25	SMC25-T	Tumor	Stromal cells	Smooth muscle cells	0
+SMC	SMC25	SMC25-T	Tumor	Stromal cells	Stalk-like ECs	13
+SMC	SMC25	SMC25-T	Tumor	Stromal cells	Stromal 1	0
+SMC	SMC25	SMC25-T	Tumor	Stromal cells	Stromal 2	3
+SMC	SMC25	SMC25-T	Tumor	Stromal cells	Stromal 3	0
+SMC	SMC25	SMC25-T	Tumor	Stromal cells	Tip-like ECs	7
+SMC	SMC25	SMC25-T	Tumor	T cells	CD4+ T cells	271
+SMC	SMC25	SMC25-T	Tumor	T cells	CD8+ T cells	181
+SMC	SMC25	SMC25-T	Tumor	T cells	NK cells	72
+SMC	SMC25	SMC25-T	Tumor	T cells	Regulatory T cells	93
+SMC	SMC25	SMC25-T	Tumor	T cells	T follicular helper cells	31
+SMC	SMC25	SMC25-T	Tumor	T cells	T helper 17 cells	202
+SMC	SMC25	SMC25-T	Tumor	T cells	Unknown	2
+SMC	SMC25	SMC25-T	Tumor	T cells	gamma delta T cells	4
+KUL3	KUL01	KUL01-B	Border	B cells	CD19+CD20+ B	2
+KUL3	KUL01	KUL01-B	Border	B cells	IgA+ Plasma	0
+KUL3	KUL01	KUL01-B	Border	B cells	IgG+ Plasma	2
+KUL3	KUL01	KUL01-B	Border	B cells	Unknown	6
+KUL3	KUL01	KUL01-B	Border	B cells	Unspecified Plasma	1
+KUL3	KUL01	KUL01-B	Border	Epithelial cells	BEST4+ Enterocytes	0
+KUL3	KUL01	KUL01-B	Border	Epithelial cells	CMS1	0
+KUL3	KUL01	KUL01-B	Border	Epithelial cells	CMS2	0
+KUL3	KUL01	KUL01-B	Border	Epithelial cells	CMS3	0
+KUL3	KUL01	KUL01-B	Border	Epithelial cells	CMS4	0
+KUL3	KUL01	KUL01-B	Border	Epithelial cells	Epithelial cells	1102
+KUL3	KUL01	KUL01-B	Border	Epithelial cells	Goblet cells	0
+KUL3	KUL01	KUL01-B	Border	Epithelial cells	Intermediate	0
+KUL3	KUL01	KUL01-B	Border	Epithelial cells	Mature Enterocytes	0
+KUL3	KUL01	KUL01-B	Border	Epithelial cells	Stem-like/TA	0
+KUL3	KUL01	KUL01-B	Border	Epithelial cells	Tuft cells	0
+KUL3	KUL01	KUL01-B	Border	Mast cells	Mast cells	6
+KUL3	KUL01	KUL01-B	Border	Myeloids	Anti-inflammatory	38
+KUL3	KUL01	KUL01-B	Border	Myeloids	Pro-inflammatory	90
+KUL3	KUL01	KUL01-B	Border	Myeloids	Proliferating	25
+KUL3	KUL01	KUL01-B	Border	Myeloids	SPP1+A	36
+KUL3	KUL01	KUL01-B	Border	Myeloids	SPP1+B	147
+KUL3	KUL01	KUL01-B	Border	Myeloids	Unknown	11
+KUL3	KUL01	KUL01-B	Border	Myeloids	cDC	2
+KUL3	KUL01	KUL01-B	Border	Stromal cells	Enteric glial cells	4
+KUL3	KUL01	KUL01-B	Border	Stromal cells	Lymphatic ECs	4
+KUL3	KUL01	KUL01-B	Border	Stromal cells	Myofibroblasts	41
+KUL3	KUL01	KUL01-B	Border	Stromal cells	Pericytes	28
+KUL3	KUL01	KUL01-B	Border	Stromal cells	Smooth muscle cells	32
+KUL3	KUL01	KUL01-B	Border	Stromal cells	Stalk-like ECs	35
+KUL3	KUL01	KUL01-B	Border	Stromal cells	Stromal 1	14
+KUL3	KUL01	KUL01-B	Border	Stromal cells	Stromal 2	0
+KUL3	KUL01	KUL01-B	Border	Stromal cells	Stromal 3	37
+KUL3	KUL01	KUL01-B	Border	Stromal cells	Tip-like ECs	73
+KUL3	KUL01	KUL01-B	Border	T cells	CD4+ T cells	16
+KUL3	KUL01	KUL01-B	Border	T cells	CD8+ T cells	10
+KUL3	KUL01	KUL01-B	Border	T cells	NK cells	48
+KUL3	KUL01	KUL01-B	Border	T cells	Regulatory T cells	179
+KUL3	KUL01	KUL01-B	Border	T cells	T follicular helper cells	4
+KUL3	KUL01	KUL01-B	Border	T cells	T helper 17 cells	0
+KUL3	KUL01	KUL01-B	Border	T cells	Unknown	136
+KUL3	KUL01	KUL01-B	Border	T cells	gamma delta T cells	0
+KUL3	KUL01	KUL01-N	Normal	B cells	CD19+CD20+ B	1
+KUL3	KUL01	KUL01-N	Normal	B cells	IgA+ Plasma	335
+KUL3	KUL01	KUL01-N	Normal	B cells	IgG+ Plasma	1
+KUL3	KUL01	KUL01-N	Normal	B cells	Unknown	0
+KUL3	KUL01	KUL01-N	Normal	B cells	Unspecified Plasma	25
+KUL3	KUL01	KUL01-N	Normal	Epithelial cells	BEST4+ Enterocytes	1
+KUL3	KUL01	KUL01-N	Normal	Epithelial cells	CMS1	0
+KUL3	KUL01	KUL01-N	Normal	Epithelial cells	CMS2	0
+KUL3	KUL01	KUL01-N	Normal	Epithelial cells	CMS3	0
+KUL3	KUL01	KUL01-N	Normal	Epithelial cells	CMS4	0
+KUL3	KUL01	KUL01-N	Normal	Epithelial cells	Epithelial cells	0
+KUL3	KUL01	KUL01-N	Normal	Epithelial cells	Goblet cells	58
+KUL3	KUL01	KUL01-N	Normal	Epithelial cells	Intermediate	26
+KUL3	KUL01	KUL01-N	Normal	Epithelial cells	Mature Enterocytes	25
+KUL3	KUL01	KUL01-N	Normal	Epithelial cells	Stem-like/TA	45
+KUL3	KUL01	KUL01-N	Normal	Epithelial cells	Tuft cells	17
+KUL3	KUL01	KUL01-N	Normal	Mast cells	Mast cells	14
+KUL3	KUL01	KUL01-N	Normal	Myeloids	Anti-inflammatory	201
+KUL3	KUL01	KUL01-N	Normal	Myeloids	Pro-inflammatory	113
+KUL3	KUL01	KUL01-N	Normal	Myeloids	Proliferating	0
+KUL3	KUL01	KUL01-N	Normal	Myeloids	SPP1+A	0
+KUL3	KUL01	KUL01-N	Normal	Myeloids	SPP1+B	1
+KUL3	KUL01	KUL01-N	Normal	Myeloids	Unknown	25
+KUL3	KUL01	KUL01-N	Normal	Myeloids	cDC	7
+KUL3	KUL01	KUL01-N	Normal	Stromal cells	Enteric glial cells	40
+KUL3	KUL01	KUL01-N	Normal	Stromal cells	Lymphatic ECs	18
+KUL3	KUL01	KUL01-N	Normal	Stromal cells	Myofibroblasts	17
+KUL3	KUL01	KUL01-N	Normal	Stromal cells	Pericytes	13
+KUL3	KUL01	KUL01-N	Normal	Stromal cells	Smooth muscle cells	63
+KUL3	KUL01	KUL01-N	Normal	Stromal cells	Stalk-like ECs	11
+KUL3	KUL01	KUL01-N	Normal	Stromal cells	Stromal 1	34
+KUL3	KUL01	KUL01-N	Normal	Stromal cells	Stromal 2	29
+KUL3	KUL01	KUL01-N	Normal	Stromal cells	Stromal 3	621
+KUL3	KUL01	KUL01-N	Normal	Stromal cells	Tip-like ECs	40
+KUL3	KUL01	KUL01-N	Normal	T cells	CD4+ T cells	32
+KUL3	KUL01	KUL01-N	Normal	T cells	CD8+ T cells	69
+KUL3	KUL01	KUL01-N	Normal	T cells	NK cells	35
+KUL3	KUL01	KUL01-N	Normal	T cells	Regulatory T cells	5
+KUL3	KUL01	KUL01-N	Normal	T cells	T follicular helper cells	0
+KUL3	KUL01	KUL01-N	Normal	T cells	T helper 17 cells	84
+KUL3	KUL01	KUL01-N	Normal	T cells	Unknown	0
+KUL3	KUL01	KUL01-N	Normal	T cells	gamma delta T cells	6
+KUL3	KUL01	KUL01-T	Tumor	B cells	CD19+CD20+ B	2
+KUL3	KUL01	KUL01-T	Tumor	B cells	IgA+ Plasma	0
+KUL3	KUL01	KUL01-T	Tumor	B cells	IgG+ Plasma	7
+KUL3	KUL01	KUL01-T	Tumor	B cells	Unknown	3
+KUL3	KUL01	KUL01-T	Tumor	B cells	Unspecified Plasma	3
+KUL3	KUL01	KUL01-T	Tumor	Epithelial cells	BEST4+ Enterocytes	0
+KUL3	KUL01	KUL01-T	Tumor	Epithelial cells	CMS1	286
+KUL3	KUL01	KUL01-T	Tumor	Epithelial cells	CMS2	7
+KUL3	KUL01	KUL01-T	Tumor	Epithelial cells	CMS3	434
+KUL3	KUL01	KUL01-T	Tumor	Epithelial cells	CMS4	3
+KUL3	KUL01	KUL01-T	Tumor	Epithelial cells	Epithelial cells	0
+KUL3	KUL01	KUL01-T	Tumor	Epithelial cells	Goblet cells	0
+KUL3	KUL01	KUL01-T	Tumor	Epithelial cells	Intermediate	0
+KUL3	KUL01	KUL01-T	Tumor	Epithelial cells	Mature Enterocytes	0
+KUL3	KUL01	KUL01-T	Tumor	Epithelial cells	Stem-like/TA	0
+KUL3	KUL01	KUL01-T	Tumor	Epithelial cells	Tuft cells	0
+KUL3	KUL01	KUL01-T	Tumor	Mast cells	Mast cells	8
+KUL3	KUL01	KUL01-T	Tumor	Myeloids	Anti-inflammatory	63
+KUL3	KUL01	KUL01-T	Tumor	Myeloids	Pro-inflammatory	68
+KUL3	KUL01	KUL01-T	Tumor	Myeloids	Proliferating	14
+KUL3	KUL01	KUL01-T	Tumor	Myeloids	SPP1+A	35
+KUL3	KUL01	KUL01-T	Tumor	Myeloids	SPP1+B	143
+KUL3	KUL01	KUL01-T	Tumor	Myeloids	Unknown	17
+KUL3	KUL01	KUL01-T	Tumor	Myeloids	cDC	6
+KUL3	KUL01	KUL01-T	Tumor	Stromal cells	Enteric glial cells	4
+KUL3	KUL01	KUL01-T	Tumor	Stromal cells	Lymphatic ECs	10
+KUL3	KUL01	KUL01-T	Tumor	Stromal cells	Myofibroblasts	168
+KUL3	KUL01	KUL01-T	Tumor	Stromal cells	Pericytes	37
+KUL3	KUL01	KUL01-T	Tumor	Stromal cells	Smooth muscle cells	64
+KUL3	KUL01	KUL01-T	Tumor	Stromal cells	Stalk-like ECs	18
+KUL3	KUL01	KUL01-T	Tumor	Stromal cells	Stromal 1	75
+KUL3	KUL01	KUL01-T	Tumor	Stromal cells	Stromal 2	0
+KUL3	KUL01	KUL01-T	Tumor	Stromal cells	Stromal 3	68
+KUL3	KUL01	KUL01-T	Tumor	Stromal cells	Tip-like ECs	73
+KUL3	KUL01	KUL01-T	Tumor	T cells	CD4+ T cells	9
+KUL3	KUL01	KUL01-T	Tumor	T cells	CD8+ T cells	1
+KUL3	KUL01	KUL01-T	Tumor	T cells	NK cells	32
+KUL3	KUL01	KUL01-T	Tumor	T cells	Regulatory T cells	156
+KUL3	KUL01	KUL01-T	Tumor	T cells	T follicular helper cells	1
+KUL3	KUL01	KUL01-T	Tumor	T cells	T helper 17 cells	0
+KUL3	KUL01	KUL01-T	Tumor	T cells	Unknown	107
+KUL3	KUL01	KUL01-T	Tumor	T cells	gamma delta T cells	0
+KUL3	KUL19	KUL19-B	Border	B cells	CD19+CD20+ B	890
+KUL3	KUL19	KUL19-B	Border	B cells	IgA+ Plasma	73
+KUL3	KUL19	KUL19-B	Border	B cells	IgG+ Plasma	0
+KUL3	KUL19	KUL19-B	Border	B cells	Unknown	6
+KUL3	KUL19	KUL19-B	Border	B cells	Unspecified Plasma	42
+KUL3	KUL19	KUL19-B	Border	Epithelial cells	BEST4+ Enterocytes	0
+KUL3	KUL19	KUL19-B	Border	Epithelial cells	CMS1	0
+KUL3	KUL19	KUL19-B	Border	Epithelial cells	CMS2	0
+KUL3	KUL19	KUL19-B	Border	Epithelial cells	CMS3	0
+KUL3	KUL19	KUL19-B	Border	Epithelial cells	CMS4	0
+KUL3	KUL19	KUL19-B	Border	Epithelial cells	Epithelial cells	218
+KUL3	KUL19	KUL19-B	Border	Epithelial cells	Goblet cells	0
+KUL3	KUL19	KUL19-B	Border	Epithelial cells	Intermediate	0
+KUL3	KUL19	KUL19-B	Border	Epithelial cells	Mature Enterocytes	0
+KUL3	KUL19	KUL19-B	Border	Epithelial cells	Stem-like/TA	0
+KUL3	KUL19	KUL19-B	Border	Epithelial cells	Tuft cells	0
+KUL3	KUL19	KUL19-B	Border	Mast cells	Mast cells	29
+KUL3	KUL19	KUL19-B	Border	Myeloids	Anti-inflammatory	28
+KUL3	KUL19	KUL19-B	Border	Myeloids	Pro-inflammatory	30
+KUL3	KUL19	KUL19-B	Border	Myeloids	Proliferating	23
+KUL3	KUL19	KUL19-B	Border	Myeloids	SPP1+A	0
+KUL3	KUL19	KUL19-B	Border	Myeloids	SPP1+B	17
+KUL3	KUL19	KUL19-B	Border	Myeloids	Unknown	20
+KUL3	KUL19	KUL19-B	Border	Myeloids	cDC	28
+KUL3	KUL19	KUL19-B	Border	Stromal cells	Enteric glial cells	25
+KUL3	KUL19	KUL19-B	Border	Stromal cells	Lymphatic ECs	9
+KUL3	KUL19	KUL19-B	Border	Stromal cells	Myofibroblasts	36
+KUL3	KUL19	KUL19-B	Border	Stromal cells	Pericytes	17
+KUL3	KUL19	KUL19-B	Border	Stromal cells	Smooth muscle cells	53
+KUL3	KUL19	KUL19-B	Border	Stromal cells	Stalk-like ECs	71
+KUL3	KUL19	KUL19-B	Border	Stromal cells	Stromal 1	25
+KUL3	KUL19	KUL19-B	Border	Stromal cells	Stromal 2	6
+KUL3	KUL19	KUL19-B	Border	Stromal cells	Stromal 3	181
+KUL3	KUL19	KUL19-B	Border	Stromal cells	Tip-like ECs	74
+KUL3	KUL19	KUL19-B	Border	T cells	CD4+ T cells	567
+KUL3	KUL19	KUL19-B	Border	T cells	CD8+ T cells	348
+KUL3	KUL19	KUL19-B	Border	T cells	NK cells	28
+KUL3	KUL19	KUL19-B	Border	T cells	Regulatory T cells	251
+KUL3	KUL19	KUL19-B	Border	T cells	T follicular helper cells	144
+KUL3	KUL19	KUL19-B	Border	T cells	T helper 17 cells	14
+KUL3	KUL19	KUL19-B	Border	T cells	Unknown	4
+KUL3	KUL19	KUL19-B	Border	T cells	gamma delta T cells	6
+KUL3	KUL19	KUL19-N	Normal	B cells	CD19+CD20+ B	34
+KUL3	KUL19	KUL19-N	Normal	B cells	IgA+ Plasma	418
+KUL3	KUL19	KUL19-N	Normal	B cells	IgG+ Plasma	0
+KUL3	KUL19	KUL19-N	Normal	B cells	Unknown	0
+KUL3	KUL19	KUL19-N	Normal	B cells	Unspecified Plasma	20
+KUL3	KUL19	KUL19-N	Normal	Epithelial cells	BEST4+ Enterocytes	6
+KUL3	KUL19	KUL19-N	Normal	Epithelial cells	CMS1	0
+KUL3	KUL19	KUL19-N	Normal	Epithelial cells	CMS2	0
+KUL3	KUL19	KUL19-N	Normal	Epithelial cells	CMS3	0
+KUL3	KUL19	KUL19-N	Normal	Epithelial cells	CMS4	0
+KUL3	KUL19	KUL19-N	Normal	Epithelial cells	Epithelial cells	0
+KUL3	KUL19	KUL19-N	Normal	Epithelial cells	Goblet cells	48
+KUL3	KUL19	KUL19-N	Normal	Epithelial cells	Intermediate	42
+KUL3	KUL19	KUL19-N	Normal	Epithelial cells	Mature Enterocytes	54
+KUL3	KUL19	KUL19-N	Normal	Epithelial cells	Stem-like/TA	133
+KUL3	KUL19	KUL19-N	Normal	Epithelial cells	Tuft cells	4
+KUL3	KUL19	KUL19-N	Normal	Mast cells	Mast cells	2
+KUL3	KUL19	KUL19-N	Normal	Myeloids	Anti-inflammatory	121
+KUL3	KUL19	KUL19-N	Normal	Myeloids	Pro-inflammatory	73
+KUL3	KUL19	KUL19-N	Normal	Myeloids	Proliferating	31
+KUL3	KUL19	KUL19-N	Normal	Myeloids	SPP1+A	1
+KUL3	KUL19	KUL19-N	Normal	Myeloids	SPP1+B	6
+KUL3	KUL19	KUL19-N	Normal	Myeloids	Unknown	8
+KUL3	KUL19	KUL19-N	Normal	Myeloids	cDC	21
+KUL3	KUL19	KUL19-N	Normal	Stromal cells	Enteric glial cells	81
+KUL3	KUL19	KUL19-N	Normal	Stromal cells	Lymphatic ECs	10
+KUL3	KUL19	KUL19-N	Normal	Stromal cells	Myofibroblasts	6
+KUL3	KUL19	KUL19-N	Normal	Stromal cells	Pericytes	13
+KUL3	KUL19	KUL19-N	Normal	Stromal cells	Smooth muscle cells	57
+KUL3	KUL19	KUL19-N	Normal	Stromal cells	Stalk-like ECs	13
+KUL3	KUL19	KUL19-N	Normal	Stromal cells	Stromal 1	43
+KUL3	KUL19	KUL19-N	Normal	Stromal cells	Stromal 2	20
+KUL3	KUL19	KUL19-N	Normal	Stromal cells	Stromal 3	381
+KUL3	KUL19	KUL19-N	Normal	Stromal cells	Tip-like ECs	27
+KUL3	KUL19	KUL19-N	Normal	T cells	CD4+ T cells	65
+KUL3	KUL19	KUL19-N	Normal	T cells	CD8+ T cells	74
+KUL3	KUL19	KUL19-N	Normal	T cells	NK cells	13
+KUL3	KUL19	KUL19-N	Normal	T cells	Regulatory T cells	19
+KUL3	KUL19	KUL19-N	Normal	T cells	T follicular helper cells	2
+KUL3	KUL19	KUL19-N	Normal	T cells	T helper 17 cells	15
+KUL3	KUL19	KUL19-N	Normal	T cells	Unknown	2
+KUL3	KUL19	KUL19-N	Normal	T cells	gamma delta T cells	12
+KUL3	KUL19	KUL19-T	Tumor	B cells	CD19+CD20+ B	445
+KUL3	KUL19	KUL19-T	Tumor	B cells	IgA+ Plasma	48
+KUL3	KUL19	KUL19-T	Tumor	B cells	IgG+ Plasma	1
+KUL3	KUL19	KUL19-T	Tumor	B cells	Unknown	7
+KUL3	KUL19	KUL19-T	Tumor	B cells	Unspecified Plasma	36
+KUL3	KUL19	KUL19-T	Tumor	Epithelial cells	BEST4+ Enterocytes	0
+KUL3	KUL19	KUL19-T	Tumor	Epithelial cells	CMS1	13
+KUL3	KUL19	KUL19-T	Tumor	Epithelial cells	CMS2	488
+KUL3	KUL19	KUL19-T	Tumor	Epithelial cells	CMS3	67
+KUL3	KUL19	KUL19-T	Tumor	Epithelial cells	CMS4	6
+KUL3	KUL19	KUL19-T	Tumor	Epithelial cells	Epithelial cells	0
+KUL3	KUL19	KUL19-T	Tumor	Epithelial cells	Goblet cells	0
+KUL3	KUL19	KUL19-T	Tumor	Epithelial cells	Intermediate	0
+KUL3	KUL19	KUL19-T	Tumor	Epithelial cells	Mature Enterocytes	0
+KUL3	KUL19	KUL19-T	Tumor	Epithelial cells	Stem-like/TA	0
+KUL3	KUL19	KUL19-T	Tumor	Epithelial cells	Tuft cells	0
+KUL3	KUL19	KUL19-T	Tumor	Mast cells	Mast cells	31
+KUL3	KUL19	KUL19-T	Tumor	Myeloids	Anti-inflammatory	7
+KUL3	KUL19	KUL19-T	Tumor	Myeloids	Pro-inflammatory	35
+KUL3	KUL19	KUL19-T	Tumor	Myeloids	Proliferating	69
+KUL3	KUL19	KUL19-T	Tumor	Myeloids	SPP1+A	4
+KUL3	KUL19	KUL19-T	Tumor	Myeloids	SPP1+B	41
+KUL3	KUL19	KUL19-T	Tumor	Myeloids	Unknown	25
+KUL3	KUL19	KUL19-T	Tumor	Myeloids	cDC	27
+KUL3	KUL19	KUL19-T	Tumor	Stromal cells	Enteric glial cells	12
+KUL3	KUL19	KUL19-T	Tumor	Stromal cells	Lymphatic ECs	8
+KUL3	KUL19	KUL19-T	Tumor	Stromal cells	Myofibroblasts	99
+KUL3	KUL19	KUL19-T	Tumor	Stromal cells	Pericytes	28
+KUL3	KUL19	KUL19-T	Tumor	Stromal cells	Smooth muscle cells	64
+KUL3	KUL19	KUL19-T	Tumor	Stromal cells	Stalk-like ECs	47
+KUL3	KUL19	KUL19-T	Tumor	Stromal cells	Stromal 1	8
+KUL3	KUL19	KUL19-T	Tumor	Stromal cells	Stromal 2	0
+KUL3	KUL19	KUL19-T	Tumor	Stromal cells	Stromal 3	82
+KUL3	KUL19	KUL19-T	Tumor	Stromal cells	Tip-like ECs	121
+KUL3	KUL19	KUL19-T	Tumor	T cells	CD4+ T cells	457
+KUL3	KUL19	KUL19-T	Tumor	T cells	CD8+ T cells	351
+KUL3	KUL19	KUL19-T	Tumor	T cells	NK cells	30
+KUL3	KUL19	KUL19-T	Tumor	T cells	Regulatory T cells	361
+KUL3	KUL19	KUL19-T	Tumor	T cells	T follicular helper cells	82
+KUL3	KUL19	KUL19-T	Tumor	T cells	T helper 17 cells	18
+KUL3	KUL19	KUL19-T	Tumor	T cells	Unknown	8
+KUL3	KUL19	KUL19-T	Tumor	T cells	gamma delta T cells	2
+KUL3	KUL21	KUL21-B	Border	B cells	CD19+CD20+ B	6
+KUL3	KUL21	KUL21-B	Border	B cells	IgA+ Plasma	1
+KUL3	KUL21	KUL21-B	Border	B cells	IgG+ Plasma	7
+KUL3	KUL21	KUL21-B	Border	B cells	Unknown	0
+KUL3	KUL21	KUL21-B	Border	B cells	Unspecified Plasma	1
+KUL3	KUL21	KUL21-B	Border	Epithelial cells	BEST4+ Enterocytes	0
+KUL3	KUL21	KUL21-B	Border	Epithelial cells	CMS1	0
+KUL3	KUL21	KUL21-B	Border	Epithelial cells	CMS2	0
+KUL3	KUL21	KUL21-B	Border	Epithelial cells	CMS3	0
+KUL3	KUL21	KUL21-B	Border	Epithelial cells	CMS4	0
+KUL3	KUL21	KUL21-B	Border	Epithelial cells	Epithelial cells	740
+KUL3	KUL21	KUL21-B	Border	Epithelial cells	Goblet cells	0
+KUL3	KUL21	KUL21-B	Border	Epithelial cells	Intermediate	0
+KUL3	KUL21	KUL21-B	Border	Epithelial cells	Mature Enterocytes	0
+KUL3	KUL21	KUL21-B	Border	Epithelial cells	Stem-like/TA	0
+KUL3	KUL21	KUL21-B	Border	Epithelial cells	Tuft cells	0
+KUL3	KUL21	KUL21-B	Border	Mast cells	Mast cells	44
+KUL3	KUL21	KUL21-B	Border	Myeloids	Anti-inflammatory	45
+KUL3	KUL21	KUL21-B	Border	Myeloids	Pro-inflammatory	57
+KUL3	KUL21	KUL21-B	Border	Myeloids	Proliferating	24
+KUL3	KUL21	KUL21-B	Border	Myeloids	SPP1+A	0
+KUL3	KUL21	KUL21-B	Border	Myeloids	SPP1+B	108
+KUL3	KUL21	KUL21-B	Border	Myeloids	Unknown	6
+KUL3	KUL21	KUL21-B	Border	Myeloids	cDC	6
+KUL3	KUL21	KUL21-B	Border	Stromal cells	Enteric glial cells	0
+KUL3	KUL21	KUL21-B	Border	Stromal cells	Lymphatic ECs	2
+KUL3	KUL21	KUL21-B	Border	Stromal cells	Myofibroblasts	214
+KUL3	KUL21	KUL21-B	Border	Stromal cells	Pericytes	48
+KUL3	KUL21	KUL21-B	Border	Stromal cells	Smooth muscle cells	25
+KUL3	KUL21	KUL21-B	Border	Stromal cells	Stalk-like ECs	6
+KUL3	KUL21	KUL21-B	Border	Stromal cells	Stromal 1	25
+KUL3	KUL21	KUL21-B	Border	Stromal cells	Stromal 2	0
+KUL3	KUL21	KUL21-B	Border	Stromal cells	Stromal 3	110
+KUL3	KUL21	KUL21-B	Border	Stromal cells	Tip-like ECs	45
+KUL3	KUL21	KUL21-B	Border	T cells	CD4+ T cells	156
+KUL3	KUL21	KUL21-B	Border	T cells	CD8+ T cells	22
+KUL3	KUL21	KUL21-B	Border	T cells	NK cells	7
+KUL3	KUL21	KUL21-B	Border	T cells	Regulatory T cells	21
+KUL3	KUL21	KUL21-B	Border	T cells	T follicular helper cells	0
+KUL3	KUL21	KUL21-B	Border	T cells	T helper 17 cells	4
+KUL3	KUL21	KUL21-B	Border	T cells	Unknown	9
+KUL3	KUL21	KUL21-B	Border	T cells	gamma delta T cells	2
+KUL3	KUL21	KUL21-N	Normal	B cells	CD19+CD20+ B	71
+KUL3	KUL21	KUL21-N	Normal	B cells	IgA+ Plasma	229
+KUL3	KUL21	KUL21-N	Normal	B cells	IgG+ Plasma	1
+KUL3	KUL21	KUL21-N	Normal	B cells	Unknown	0
+KUL3	KUL21	KUL21-N	Normal	B cells	Unspecified Plasma	28
+KUL3	KUL21	KUL21-N	Normal	Epithelial cells	BEST4+ Enterocytes	5
+KUL3	KUL21	KUL21-N	Normal	Epithelial cells	CMS1	0
+KUL3	KUL21	KUL21-N	Normal	Epithelial cells	CMS2	0
+KUL3	KUL21	KUL21-N	Normal	Epithelial cells	CMS3	0
+KUL3	KUL21	KUL21-N	Normal	Epithelial cells	CMS4	0
+KUL3	KUL21	KUL21-N	Normal	Epithelial cells	Epithelial cells	0
+KUL3	KUL21	KUL21-N	Normal	Epithelial cells	Goblet cells	45
+KUL3	KUL21	KUL21-N	Normal	Epithelial cells	Intermediate	98
+KUL3	KUL21	KUL21-N	Normal	Epithelial cells	Mature Enterocytes	37
+KUL3	KUL21	KUL21-N	Normal	Epithelial cells	Stem-like/TA	61
+KUL3	KUL21	KUL21-N	Normal	Epithelial cells	Tuft cells	3
+KUL3	KUL21	KUL21-N	Normal	Mast cells	Mast cells	2
+KUL3	KUL21	KUL21-N	Normal	Myeloids	Anti-inflammatory	37
+KUL3	KUL21	KUL21-N	Normal	Myeloids	Pro-inflammatory	31
+KUL3	KUL21	KUL21-N	Normal	Myeloids	Proliferating	2
+KUL3	KUL21	KUL21-N	Normal	Myeloids	SPP1+A	0
+KUL3	KUL21	KUL21-N	Normal	Myeloids	SPP1+B	0
+KUL3	KUL21	KUL21-N	Normal	Myeloids	Unknown	8
+KUL3	KUL21	KUL21-N	Normal	Myeloids	cDC	15
+KUL3	KUL21	KUL21-N	Normal	Stromal cells	Enteric glial cells	5
+KUL3	KUL21	KUL21-N	Normal	Stromal cells	Lymphatic ECs	2
+KUL3	KUL21	KUL21-N	Normal	Stromal cells	Myofibroblasts	3
+KUL3	KUL21	KUL21-N	Normal	Stromal cells	Pericytes	7
+KUL3	KUL21	KUL21-N	Normal	Stromal cells	Smooth muscle cells	13
+KUL3	KUL21	KUL21-N	Normal	Stromal cells	Stalk-like ECs	3
+KUL3	KUL21	KUL21-N	Normal	Stromal cells	Stromal 1	18
+KUL3	KUL21	KUL21-N	Normal	Stromal cells	Stromal 2	9
+KUL3	KUL21	KUL21-N	Normal	Stromal cells	Stromal 3	93
+KUL3	KUL21	KUL21-N	Normal	Stromal cells	Tip-like ECs	7
+KUL3	KUL21	KUL21-N	Normal	T cells	CD4+ T cells	301
+KUL3	KUL21	KUL21-N	Normal	T cells	CD8+ T cells	95
+KUL3	KUL21	KUL21-N	Normal	T cells	NK cells	17
+KUL3	KUL21	KUL21-N	Normal	T cells	Regulatory T cells	4
+KUL3	KUL21	KUL21-N	Normal	T cells	T follicular helper cells	9
+KUL3	KUL21	KUL21-N	Normal	T cells	T helper 17 cells	7
+KUL3	KUL21	KUL21-N	Normal	T cells	Unknown	0
+KUL3	KUL21	KUL21-N	Normal	T cells	gamma delta T cells	74
+KUL3	KUL21	KUL21-T	Tumor	B cells	CD19+CD20+ B	18
+KUL3	KUL21	KUL21-T	Tumor	B cells	IgA+ Plasma	0
+KUL3	KUL21	KUL21-T	Tumor	B cells	IgG+ Plasma	76
+KUL3	KUL21	KUL21-T	Tumor	B cells	Unknown	1
+KUL3	KUL21	KUL21-T	Tumor	B cells	Unspecified Plasma	9
+KUL3	KUL21	KUL21-T	Tumor	Epithelial cells	BEST4+ Enterocytes	0
+KUL3	KUL21	KUL21-T	Tumor	Epithelial cells	CMS1	458
+KUL3	KUL21	KUL21-T	Tumor	Epithelial cells	CMS2	7
+KUL3	KUL21	KUL21-T	Tumor	Epithelial cells	CMS3	273
+KUL3	KUL21	KUL21-T	Tumor	Epithelial cells	CMS4	21
+KUL3	KUL21	KUL21-T	Tumor	Epithelial cells	Epithelial cells	0
+KUL3	KUL21	KUL21-T	Tumor	Epithelial cells	Goblet cells	0
+KUL3	KUL21	KUL21-T	Tumor	Epithelial cells	Intermediate	0
+KUL3	KUL21	KUL21-T	Tumor	Epithelial cells	Mature Enterocytes	0
+KUL3	KUL21	KUL21-T	Tumor	Epithelial cells	Stem-like/TA	0
+KUL3	KUL21	KUL21-T	Tumor	Epithelial cells	Tuft cells	0
+KUL3	KUL21	KUL21-T	Tumor	Mast cells	Mast cells	27
+KUL3	KUL21	KUL21-T	Tumor	Myeloids	Anti-inflammatory	34
+KUL3	KUL21	KUL21-T	Tumor	Myeloids	Pro-inflammatory	86
+KUL3	KUL21	KUL21-T	Tumor	Myeloids	Proliferating	19
+KUL3	KUL21	KUL21-T	Tumor	Myeloids	SPP1+A	1
+KUL3	KUL21	KUL21-T	Tumor	Myeloids	SPP1+B	88
+KUL3	KUL21	KUL21-T	Tumor	Myeloids	Unknown	6
+KUL3	KUL21	KUL21-T	Tumor	Myeloids	cDC	10
+KUL3	KUL21	KUL21-T	Tumor	Stromal cells	Enteric glial cells	0
+KUL3	KUL21	KUL21-T	Tumor	Stromal cells	Lymphatic ECs	5
+KUL3	KUL21	KUL21-T	Tumor	Stromal cells	Myofibroblasts	418
+KUL3	KUL21	KUL21-T	Tumor	Stromal cells	Pericytes	51
+KUL3	KUL21	KUL21-T	Tumor	Stromal cells	Smooth muscle cells	26
+KUL3	KUL21	KUL21-T	Tumor	Stromal cells	Stalk-like ECs	38
+KUL3	KUL21	KUL21-T	Tumor	Stromal cells	Stromal 1	47
+KUL3	KUL21	KUL21-T	Tumor	Stromal cells	Stromal 2	0
+KUL3	KUL21	KUL21-T	Tumor	Stromal cells	Stromal 3	148
+KUL3	KUL21	KUL21-T	Tumor	Stromal cells	Tip-like ECs	56
+KUL3	KUL21	KUL21-T	Tumor	T cells	CD4+ T cells	156
+KUL3	KUL21	KUL21-T	Tumor	T cells	CD8+ T cells	23
+KUL3	KUL21	KUL21-T	Tumor	T cells	NK cells	13
+KUL3	KUL21	KUL21-T	Tumor	T cells	Regulatory T cells	25
+KUL3	KUL21	KUL21-T	Tumor	T cells	T follicular helper cells	2
+KUL3	KUL21	KUL21-T	Tumor	T cells	T helper 17 cells	0
+KUL3	KUL21	KUL21-T	Tumor	T cells	Unknown	5
+KUL3	KUL21	KUL21-T	Tumor	T cells	gamma delta T cells	2
+KUL3	KUL28	KUL28-B	Border	B cells	CD19+CD20+ B	2
+KUL3	KUL28	KUL28-B	Border	B cells	IgA+ Plasma	116
+KUL3	KUL28	KUL28-B	Border	B cells	IgG+ Plasma	1
+KUL3	KUL28	KUL28-B	Border	B cells	Unknown	0
+KUL3	KUL28	KUL28-B	Border	B cells	Unspecified Plasma	2
+KUL3	KUL28	KUL28-B	Border	Epithelial cells	BEST4+ Enterocytes	0
+KUL3	KUL28	KUL28-B	Border	Epithelial cells	CMS1	0
+KUL3	KUL28	KUL28-B	Border	Epithelial cells	CMS2	0
+KUL3	KUL28	KUL28-B	Border	Epithelial cells	CMS3	0
+KUL3	KUL28	KUL28-B	Border	Epithelial cells	CMS4	0
+KUL3	KUL28	KUL28-B	Border	Epithelial cells	Epithelial cells	17
+KUL3	KUL28	KUL28-B	Border	Epithelial cells	Goblet cells	0
+KUL3	KUL28	KUL28-B	Border	Epithelial cells	Intermediate	0
+KUL3	KUL28	KUL28-B	Border	Epithelial cells	Mature Enterocytes	0
+KUL3	KUL28	KUL28-B	Border	Epithelial cells	Stem-like/TA	0
+KUL3	KUL28	KUL28-B	Border	Epithelial cells	Tuft cells	0
+KUL3	KUL28	KUL28-B	Border	Mast cells	Mast cells	12
+KUL3	KUL28	KUL28-B	Border	Myeloids	Anti-inflammatory	5
+KUL3	KUL28	KUL28-B	Border	Myeloids	Pro-inflammatory	10
+KUL3	KUL28	KUL28-B	Border	Myeloids	Proliferating	11
+KUL3	KUL28	KUL28-B	Border	Myeloids	SPP1+A	0
+KUL3	KUL28	KUL28-B	Border	Myeloids	SPP1+B	8
+KUL3	KUL28	KUL28-B	Border	Myeloids	Unknown	0
+KUL3	KUL28	KUL28-B	Border	Myeloids	cDC	0
+KUL3	KUL28	KUL28-B	Border	Stromal cells	Enteric glial cells	3
+KUL3	KUL28	KUL28-B	Border	Stromal cells	Lymphatic ECs	0
+KUL3	KUL28	KUL28-B	Border	Stromal cells	Myofibroblasts	37
+KUL3	KUL28	KUL28-B	Border	Stromal cells	Pericytes	53
+KUL3	KUL28	KUL28-B	Border	Stromal cells	Smooth muscle cells	2
+KUL3	KUL28	KUL28-B	Border	Stromal cells	Stalk-like ECs	12
+KUL3	KUL28	KUL28-B	Border	Stromal cells	Stromal 1	19
+KUL3	KUL28	KUL28-B	Border	Stromal cells	Stromal 2	5
+KUL3	KUL28	KUL28-B	Border	Stromal cells	Stromal 3	14
+KUL3	KUL28	KUL28-B	Border	Stromal cells	Tip-like ECs	58
+KUL3	KUL28	KUL28-B	Border	T cells	CD4+ T cells	10
+KUL3	KUL28	KUL28-B	Border	T cells	CD8+ T cells	3
+KUL3	KUL28	KUL28-B	Border	T cells	NK cells	0
+KUL3	KUL28	KUL28-B	Border	T cells	Regulatory T cells	1
+KUL3	KUL28	KUL28-B	Border	T cells	T follicular helper cells	0
+KUL3	KUL28	KUL28-B	Border	T cells	T helper 17 cells	0
+KUL3	KUL28	KUL28-B	Border	T cells	Unknown	0
+KUL3	KUL28	KUL28-B	Border	T cells	gamma delta T cells	5
+KUL3	KUL28	KUL28-N	Normal	B cells	CD19+CD20+ B	77
+KUL3	KUL28	KUL28-N	Normal	B cells	IgA+ Plasma	190
+KUL3	KUL28	KUL28-N	Normal	B cells	IgG+ Plasma	0
+KUL3	KUL28	KUL28-N	Normal	B cells	Unknown	0
+KUL3	KUL28	KUL28-N	Normal	B cells	Unspecified Plasma	4
+KUL3	KUL28	KUL28-N	Normal	Epithelial cells	BEST4+ Enterocytes	2
+KUL3	KUL28	KUL28-N	Normal	Epithelial cells	CMS1	0
+KUL3	KUL28	KUL28-N	Normal	Epithelial cells	CMS2	0
+KUL3	KUL28	KUL28-N	Normal	Epithelial cells	CMS3	0
+KUL3	KUL28	KUL28-N	Normal	Epithelial cells	CMS4	0
+KUL3	KUL28	KUL28-N	Normal	Epithelial cells	Epithelial cells	0
+KUL3	KUL28	KUL28-N	Normal	Epithelial cells	Goblet cells	1
+KUL3	KUL28	KUL28-N	Normal	Epithelial cells	Intermediate	13
+KUL3	KUL28	KUL28-N	Normal	Epithelial cells	Mature Enterocytes	0
+KUL3	KUL28	KUL28-N	Normal	Epithelial cells	Stem-like/TA	4
+KUL3	KUL28	KUL28-N	Normal	Epithelial cells	Tuft cells	0
+KUL3	KUL28	KUL28-N	Normal	Mast cells	Mast cells	19
+KUL3	KUL28	KUL28-N	Normal	Myeloids	Anti-inflammatory	6
+KUL3	KUL28	KUL28-N	Normal	Myeloids	Pro-inflammatory	4
+KUL3	KUL28	KUL28-N	Normal	Myeloids	Proliferating	3
+KUL3	KUL28	KUL28-N	Normal	Myeloids	SPP1+A	0
+KUL3	KUL28	KUL28-N	Normal	Myeloids	SPP1+B	0
+KUL3	KUL28	KUL28-N	Normal	Myeloids	Unknown	1
+KUL3	KUL28	KUL28-N	Normal	Myeloids	cDC	2
+KUL3	KUL28	KUL28-N	Normal	Stromal cells	Enteric glial cells	78
+KUL3	KUL28	KUL28-N	Normal	Stromal cells	Lymphatic ECs	10
+KUL3	KUL28	KUL28-N	Normal	Stromal cells	Myofibroblasts	0
+KUL3	KUL28	KUL28-N	Normal	Stromal cells	Pericytes	15
+KUL3	KUL28	KUL28-N	Normal	Stromal cells	Smooth muscle cells	26
+KUL3	KUL28	KUL28-N	Normal	Stromal cells	Stalk-like ECs	19
+KUL3	KUL28	KUL28-N	Normal	Stromal cells	Stromal 1	94
+KUL3	KUL28	KUL28-N	Normal	Stromal cells	Stromal 2	9
+KUL3	KUL28	KUL28-N	Normal	Stromal cells	Stromal 3	181
+KUL3	KUL28	KUL28-N	Normal	Stromal cells	Tip-like ECs	26
+KUL3	KUL28	KUL28-N	Normal	T cells	CD4+ T cells	31
+KUL3	KUL28	KUL28-N	Normal	T cells	CD8+ T cells	48
+KUL3	KUL28	KUL28-N	Normal	T cells	NK cells	8
+KUL3	KUL28	KUL28-N	Normal	T cells	Regulatory T cells	3
+KUL3	KUL28	KUL28-N	Normal	T cells	T follicular helper cells	1
+KUL3	KUL28	KUL28-N	Normal	T cells	T helper 17 cells	0
+KUL3	KUL28	KUL28-N	Normal	T cells	Unknown	0
+KUL3	KUL28	KUL28-N	Normal	T cells	gamma delta T cells	33
+KUL3	KUL28	KUL28-T	Tumor	B cells	CD19+CD20+ B	3
+KUL3	KUL28	KUL28-T	Tumor	B cells	IgA+ Plasma	0
+KUL3	KUL28	KUL28-T	Tumor	B cells	IgG+ Plasma	0
+KUL3	KUL28	KUL28-T	Tumor	B cells	Unknown	1
+KUL3	KUL28	KUL28-T	Tumor	B cells	Unspecified Plasma	0
+KUL3	KUL28	KUL28-T	Tumor	Epithelial cells	BEST4+ Enterocytes	0
+KUL3	KUL28	KUL28-T	Tumor	Epithelial cells	CMS1	0
+KUL3	KUL28	KUL28-T	Tumor	Epithelial cells	CMS2	39
+KUL3	KUL28	KUL28-T	Tumor	Epithelial cells	CMS3	1
+KUL3	KUL28	KUL28-T	Tumor	Epithelial cells	CMS4	0
+KUL3	KUL28	KUL28-T	Tumor	Epithelial cells	Epithelial cells	0
+KUL3	KUL28	KUL28-T	Tumor	Epithelial cells	Goblet cells	0
+KUL3	KUL28	KUL28-T	Tumor	Epithelial cells	Intermediate	0
+KUL3	KUL28	KUL28-T	Tumor	Epithelial cells	Mature Enterocytes	0
+KUL3	KUL28	KUL28-T	Tumor	Epithelial cells	Stem-like/TA	0
+KUL3	KUL28	KUL28-T	Tumor	Epithelial cells	Tuft cells	0
+KUL3	KUL28	KUL28-T	Tumor	Mast cells	Mast cells	10
+KUL3	KUL28	KUL28-T	Tumor	Myeloids	Anti-inflammatory	11
+KUL3	KUL28	KUL28-T	Tumor	Myeloids	Pro-inflammatory	14
+KUL3	KUL28	KUL28-T	Tumor	Myeloids	Proliferating	3
+KUL3	KUL28	KUL28-T	Tumor	Myeloids	SPP1+A	11
+KUL3	KUL28	KUL28-T	Tumor	Myeloids	SPP1+B	12
+KUL3	KUL28	KUL28-T	Tumor	Myeloids	Unknown	5
+KUL3	KUL28	KUL28-T	Tumor	Myeloids	cDC	3
+KUL3	KUL28	KUL28-T	Tumor	Stromal cells	Enteric glial cells	14
+KUL3	KUL28	KUL28-T	Tumor	Stromal cells	Lymphatic ECs	10
+KUL3	KUL28	KUL28-T	Tumor	Stromal cells	Myofibroblasts	10
+KUL3	KUL28	KUL28-T	Tumor	Stromal cells	Pericytes	56
+KUL3	KUL28	KUL28-T	Tumor	Stromal cells	Smooth muscle cells	8
+KUL3	KUL28	KUL28-T	Tumor	Stromal cells	Stalk-like ECs	92
+KUL3	KUL28	KUL28-T	Tumor	Stromal cells	Stromal 1	1
+KUL3	KUL28	KUL28-T	Tumor	Stromal cells	Stromal 2	0
+KUL3	KUL28	KUL28-T	Tumor	Stromal cells	Stromal 3	32
+KUL3	KUL28	KUL28-T	Tumor	Stromal cells	Tip-like ECs	25
+KUL3	KUL28	KUL28-T	Tumor	T cells	CD4+ T cells	29
+KUL3	KUL28	KUL28-T	Tumor	T cells	CD8+ T cells	5
+KUL3	KUL28	KUL28-T	Tumor	T cells	NK cells	3
+KUL3	KUL28	KUL28-T	Tumor	T cells	Regulatory T cells	30
+KUL3	KUL28	KUL28-T	Tumor	T cells	T follicular helper cells	0
+KUL3	KUL28	KUL28-T	Tumor	T cells	T helper 17 cells	0
+KUL3	KUL28	KUL28-T	Tumor	T cells	Unknown	0
+KUL3	KUL28	KUL28-T	Tumor	T cells	gamma delta T cells	0
+KUL3	KUL30	KUL30-B	Border	B cells	CD19+CD20+ B	5
+KUL3	KUL30	KUL30-B	Border	B cells	IgA+ Plasma	248
+KUL3	KUL30	KUL30-B	Border	B cells	IgG+ Plasma	2
+KUL3	KUL30	KUL30-B	Border	B cells	Unknown	0
+KUL3	KUL30	KUL30-B	Border	B cells	Unspecified Plasma	3
+KUL3	KUL30	KUL30-B	Border	Epithelial cells	BEST4+ Enterocytes	0
+KUL3	KUL30	KUL30-B	Border	Epithelial cells	CMS1	0
+KUL3	KUL30	KUL30-B	Border	Epithelial cells	CMS2	0
+KUL3	KUL30	KUL30-B	Border	Epithelial cells	CMS3	0
+KUL3	KUL30	KUL30-B	Border	Epithelial cells	CMS4	0
+KUL3	KUL30	KUL30-B	Border	Epithelial cells	Epithelial cells	190
+KUL3	KUL30	KUL30-B	Border	Epithelial cells	Goblet cells	0
+KUL3	KUL30	KUL30-B	Border	Epithelial cells	Intermediate	0
+KUL3	KUL30	KUL30-B	Border	Epithelial cells	Mature Enterocytes	0
+KUL3	KUL30	KUL30-B	Border	Epithelial cells	Stem-like/TA	0
+KUL3	KUL30	KUL30-B	Border	Epithelial cells	Tuft cells	0
+KUL3	KUL30	KUL30-B	Border	Mast cells	Mast cells	7
+KUL3	KUL30	KUL30-B	Border	Myeloids	Anti-inflammatory	8
+KUL3	KUL30	KUL30-B	Border	Myeloids	Pro-inflammatory	14
+KUL3	KUL30	KUL30-B	Border	Myeloids	Proliferating	13
+KUL3	KUL30	KUL30-B	Border	Myeloids	SPP1+A	6
+KUL3	KUL30	KUL30-B	Border	Myeloids	SPP1+B	32
+KUL3	KUL30	KUL30-B	Border	Myeloids	Unknown	1
+KUL3	KUL30	KUL30-B	Border	Myeloids	cDC	2
+KUL3	KUL30	KUL30-B	Border	Stromal cells	Enteric glial cells	7
+KUL3	KUL30	KUL30-B	Border	Stromal cells	Lymphatic ECs	5
+KUL3	KUL30	KUL30-B	Border	Stromal cells	Myofibroblasts	40
+KUL3	KUL30	KUL30-B	Border	Stromal cells	Pericytes	9
+KUL3	KUL30	KUL30-B	Border	Stromal cells	Smooth muscle cells	10
+KUL3	KUL30	KUL30-B	Border	Stromal cells	Stalk-like ECs	26
+KUL3	KUL30	KUL30-B	Border	Stromal cells	Stromal 1	26
+KUL3	KUL30	KUL30-B	Border	Stromal cells	Stromal 2	25
+KUL3	KUL30	KUL30-B	Border	Stromal cells	Stromal 3	22
+KUL3	KUL30	KUL30-B	Border	Stromal cells	Tip-like ECs	32
+KUL3	KUL30	KUL30-B	Border	T cells	CD4+ T cells	13
+KUL3	KUL30	KUL30-B	Border	T cells	CD8+ T cells	7
+KUL3	KUL30	KUL30-B	Border	T cells	NK cells	1
+KUL3	KUL30	KUL30-B	Border	T cells	Regulatory T cells	7
+KUL3	KUL30	KUL30-B	Border	T cells	T follicular helper cells	0
+KUL3	KUL30	KUL30-B	Border	T cells	T helper 17 cells	2
+KUL3	KUL30	KUL30-B	Border	T cells	Unknown	1
+KUL3	KUL30	KUL30-B	Border	T cells	gamma delta T cells	2
+KUL3	KUL30	KUL30-N	Normal	B cells	CD19+CD20+ B	7
+KUL3	KUL30	KUL30-N	Normal	B cells	IgA+ Plasma	679
+KUL3	KUL30	KUL30-N	Normal	B cells	IgG+ Plasma	2
+KUL3	KUL30	KUL30-N	Normal	B cells	Unknown	0
+KUL3	KUL30	KUL30-N	Normal	B cells	Unspecified Plasma	4
+KUL3	KUL30	KUL30-N	Normal	Epithelial cells	BEST4+ Enterocytes	4
+KUL3	KUL30	KUL30-N	Normal	Epithelial cells	CMS1	0
+KUL3	KUL30	KUL30-N	Normal	Epithelial cells	CMS2	0
+KUL3	KUL30	KUL30-N	Normal	Epithelial cells	CMS3	0
+KUL3	KUL30	KUL30-N	Normal	Epithelial cells	CMS4	0
+KUL3	KUL30	KUL30-N	Normal	Epithelial cells	Epithelial cells	0
+KUL3	KUL30	KUL30-N	Normal	Epithelial cells	Goblet cells	2
+KUL3	KUL30	KUL30-N	Normal	Epithelial cells	Intermediate	13
+KUL3	KUL30	KUL30-N	Normal	Epithelial cells	Mature Enterocytes	4
+KUL3	KUL30	KUL30-N	Normal	Epithelial cells	Stem-like/TA	127
+KUL3	KUL30	KUL30-N	Normal	Epithelial cells	Tuft cells	0
+KUL3	KUL30	KUL30-N	Normal	Mast cells	Mast cells	18
+KUL3	KUL30	KUL30-N	Normal	Myeloids	Anti-inflammatory	30
+KUL3	KUL30	KUL30-N	Normal	Myeloids	Pro-inflammatory	28
+KUL3	KUL30	KUL30-N	Normal	Myeloids	Proliferating	2
+KUL3	KUL30	KUL30-N	Normal	Myeloids	SPP1+A	0
+KUL3	KUL30	KUL30-N	Normal	Myeloids	SPP1+B	0
+KUL3	KUL30	KUL30-N	Normal	Myeloids	Unknown	2
+KUL3	KUL30	KUL30-N	Normal	Myeloids	cDC	8
+KUL3	KUL30	KUL30-N	Normal	Stromal cells	Enteric glial cells	170
+KUL3	KUL30	KUL30-N	Normal	Stromal cells	Lymphatic ECs	20
+KUL3	KUL30	KUL30-N	Normal	Stromal cells	Myofibroblasts	0
+KUL3	KUL30	KUL30-N	Normal	Stromal cells	Pericytes	18
+KUL3	KUL30	KUL30-N	Normal	Stromal cells	Smooth muscle cells	105
+KUL3	KUL30	KUL30-N	Normal	Stromal cells	Stalk-like ECs	86
+KUL3	KUL30	KUL30-N	Normal	Stromal cells	Stromal 1	136
+KUL3	KUL30	KUL30-N	Normal	Stromal cells	Stromal 2	64
+KUL3	KUL30	KUL30-N	Normal	Stromal cells	Stromal 3	395
+KUL3	KUL30	KUL30-N	Normal	Stromal cells	Tip-like ECs	140
+KUL3	KUL30	KUL30-N	Normal	T cells	CD4+ T cells	15
+KUL3	KUL30	KUL30-N	Normal	T cells	CD8+ T cells	12
+KUL3	KUL30	KUL30-N	Normal	T cells	NK cells	1
+KUL3	KUL30	KUL30-N	Normal	T cells	Regulatory T cells	0
+KUL3	KUL30	KUL30-N	Normal	T cells	T follicular helper cells	0
+KUL3	KUL30	KUL30-N	Normal	T cells	T helper 17 cells	0
+KUL3	KUL30	KUL30-N	Normal	T cells	Unknown	0
+KUL3	KUL30	KUL30-N	Normal	T cells	gamma delta T cells	0
+KUL3	KUL30	KUL30-T	Tumor	B cells	CD19+CD20+ B	1
+KUL3	KUL30	KUL30-T	Tumor	B cells	IgA+ Plasma	105
+KUL3	KUL30	KUL30-T	Tumor	B cells	IgG+ Plasma	0
+KUL3	KUL30	KUL30-T	Tumor	B cells	Unknown	0
+KUL3	KUL30	KUL30-T	Tumor	B cells	Unspecified Plasma	2
+KUL3	KUL30	KUL30-T	Tumor	Epithelial cells	BEST4+ Enterocytes	0
+KUL3	KUL30	KUL30-T	Tumor	Epithelial cells	CMS1	1
+KUL3	KUL30	KUL30-T	Tumor	Epithelial cells	CMS2	51
+KUL3	KUL30	KUL30-T	Tumor	Epithelial cells	CMS3	16
+KUL3	KUL30	KUL30-T	Tumor	Epithelial cells	CMS4	0
+KUL3	KUL30	KUL30-T	Tumor	Epithelial cells	Epithelial cells	0
+KUL3	KUL30	KUL30-T	Tumor	Epithelial cells	Goblet cells	0
+KUL3	KUL30	KUL30-T	Tumor	Epithelial cells	Intermediate	0
+KUL3	KUL30	KUL30-T	Tumor	Epithelial cells	Mature Enterocytes	0
+KUL3	KUL30	KUL30-T	Tumor	Epithelial cells	Stem-like/TA	0
+KUL3	KUL30	KUL30-T	Tumor	Epithelial cells	Tuft cells	0
+KUL3	KUL30	KUL30-T	Tumor	Mast cells	Mast cells	1
+KUL3	KUL30	KUL30-T	Tumor	Myeloids	Anti-inflammatory	6
+KUL3	KUL30	KUL30-T	Tumor	Myeloids	Pro-inflammatory	26
+KUL3	KUL30	KUL30-T	Tumor	Myeloids	Proliferating	12
+KUL3	KUL30	KUL30-T	Tumor	Myeloids	SPP1+A	3
+KUL3	KUL30	KUL30-T	Tumor	Myeloids	SPP1+B	13
+KUL3	KUL30	KUL30-T	Tumor	Myeloids	Unknown	2
+KUL3	KUL30	KUL30-T	Tumor	Myeloids	cDC	5
+KUL3	KUL30	KUL30-T	Tumor	Stromal cells	Enteric glial cells	1
+KUL3	KUL30	KUL30-T	Tumor	Stromal cells	Lymphatic ECs	4
+KUL3	KUL30	KUL30-T	Tumor	Stromal cells	Myofibroblasts	83
+KUL3	KUL30	KUL30-T	Tumor	Stromal cells	Pericytes	29
+KUL3	KUL30	KUL30-T	Tumor	Stromal cells	Smooth muscle cells	30
+KUL3	KUL30	KUL30-T	Tumor	Stromal cells	Stalk-like ECs	30
+KUL3	KUL30	KUL30-T	Tumor	Stromal cells	Stromal 1	28
+KUL3	KUL30	KUL30-T	Tumor	Stromal cells	Stromal 2	9
+KUL3	KUL30	KUL30-T	Tumor	Stromal cells	Stromal 3	6
+KUL3	KUL30	KUL30-T	Tumor	Stromal cells	Tip-like ECs	77
+KUL3	KUL30	KUL30-T	Tumor	T cells	CD4+ T cells	2
+KUL3	KUL30	KUL30-T	Tumor	T cells	CD8+ T cells	2
+KUL3	KUL30	KUL30-T	Tumor	T cells	NK cells	1
+KUL3	KUL30	KUL30-T	Tumor	T cells	Regulatory T cells	4
+KUL3	KUL30	KUL30-T	Tumor	T cells	T follicular helper cells	0
+KUL3	KUL30	KUL30-T	Tumor	T cells	T helper 17 cells	0
+KUL3	KUL30	KUL30-T	Tumor	T cells	Unknown	0
+KUL3	KUL30	KUL30-T	Tumor	T cells	gamma delta T cells	2
+KUL3	KUL31	KUL31-B	Border	B cells	CD19+CD20+ B	29
+KUL3	KUL31	KUL31-B	Border	B cells	IgA+ Plasma	71
+KUL3	KUL31	KUL31-B	Border	B cells	IgG+ Plasma	5
+KUL3	KUL31	KUL31-B	Border	B cells	Unknown	0
+KUL3	KUL31	KUL31-B	Border	B cells	Unspecified Plasma	0
+KUL3	KUL31	KUL31-B	Border	Epithelial cells	BEST4+ Enterocytes	0
+KUL3	KUL31	KUL31-B	Border	Epithelial cells	CMS1	0
+KUL3	KUL31	KUL31-B	Border	Epithelial cells	CMS2	0
+KUL3	KUL31	KUL31-B	Border	Epithelial cells	CMS3	0
+KUL3	KUL31	KUL31-B	Border	Epithelial cells	CMS4	0
+KUL3	KUL31	KUL31-B	Border	Epithelial cells	Epithelial cells	545
+KUL3	KUL31	KUL31-B	Border	Epithelial cells	Goblet cells	0
+KUL3	KUL31	KUL31-B	Border	Epithelial cells	Intermediate	0
+KUL3	KUL31	KUL31-B	Border	Epithelial cells	Mature Enterocytes	0
+KUL3	KUL31	KUL31-B	Border	Epithelial cells	Stem-like/TA	0
+KUL3	KUL31	KUL31-B	Border	Epithelial cells	Tuft cells	0
+KUL3	KUL31	KUL31-B	Border	Mast cells	Mast cells	10
+KUL3	KUL31	KUL31-B	Border	Myeloids	Anti-inflammatory	4
+KUL3	KUL31	KUL31-B	Border	Myeloids	Pro-inflammatory	8
+KUL3	KUL31	KUL31-B	Border	Myeloids	Proliferating	20
+KUL3	KUL31	KUL31-B	Border	Myeloids	SPP1+A	6
+KUL3	KUL31	KUL31-B	Border	Myeloids	SPP1+B	17
+KUL3	KUL31	KUL31-B	Border	Myeloids	Unknown	5
+KUL3	KUL31	KUL31-B	Border	Myeloids	cDC	13
+KUL3	KUL31	KUL31-B	Border	Stromal cells	Enteric glial cells	2
+KUL3	KUL31	KUL31-B	Border	Stromal cells	Lymphatic ECs	0
+KUL3	KUL31	KUL31-B	Border	Stromal cells	Myofibroblasts	54
+KUL3	KUL31	KUL31-B	Border	Stromal cells	Pericytes	10
+KUL3	KUL31	KUL31-B	Border	Stromal cells	Smooth muscle cells	4
+KUL3	KUL31	KUL31-B	Border	Stromal cells	Stalk-like ECs	9
+KUL3	KUL31	KUL31-B	Border	Stromal cells	Stromal 1	7
+KUL3	KUL31	KUL31-B	Border	Stromal cells	Stromal 2	1
+KUL3	KUL31	KUL31-B	Border	Stromal cells	Stromal 3	4
+KUL3	KUL31	KUL31-B	Border	Stromal cells	Tip-like ECs	29
+KUL3	KUL31	KUL31-B	Border	T cells	CD4+ T cells	36
+KUL3	KUL31	KUL31-B	Border	T cells	CD8+ T cells	49
+KUL3	KUL31	KUL31-B	Border	T cells	NK cells	2
+KUL3	KUL31	KUL31-B	Border	T cells	Regulatory T cells	29
+KUL3	KUL31	KUL31-B	Border	T cells	T follicular helper cells	5
+KUL3	KUL31	KUL31-B	Border	T cells	T helper 17 cells	145
+KUL3	KUL31	KUL31-B	Border	T cells	Unknown	0
+KUL3	KUL31	KUL31-B	Border	T cells	gamma delta T cells	0
+KUL3	KUL31	KUL31-N	Normal	B cells	CD19+CD20+ B	251
+KUL3	KUL31	KUL31-N	Normal	B cells	IgA+ Plasma	198
+KUL3	KUL31	KUL31-N	Normal	B cells	IgG+ Plasma	0
+KUL3	KUL31	KUL31-N	Normal	B cells	Unknown	0
+KUL3	KUL31	KUL31-N	Normal	B cells	Unspecified Plasma	29
+KUL3	KUL31	KUL31-N	Normal	Epithelial cells	BEST4+ Enterocytes	34
+KUL3	KUL31	KUL31-N	Normal	Epithelial cells	CMS1	0
+KUL3	KUL31	KUL31-N	Normal	Epithelial cells	CMS2	0
+KUL3	KUL31	KUL31-N	Normal	Epithelial cells	CMS3	0
+KUL3	KUL31	KUL31-N	Normal	Epithelial cells	CMS4	0
+KUL3	KUL31	KUL31-N	Normal	Epithelial cells	Epithelial cells	0
+KUL3	KUL31	KUL31-N	Normal	Epithelial cells	Goblet cells	11
+KUL3	KUL31	KUL31-N	Normal	Epithelial cells	Intermediate	61
+KUL3	KUL31	KUL31-N	Normal	Epithelial cells	Mature Enterocytes	33
+KUL3	KUL31	KUL31-N	Normal	Epithelial cells	Stem-like/TA	125
+KUL3	KUL31	KUL31-N	Normal	Epithelial cells	Tuft cells	2
+KUL3	KUL31	KUL31-N	Normal	Mast cells	Mast cells	7
+KUL3	KUL31	KUL31-N	Normal	Myeloids	Anti-inflammatory	11
+KUL3	KUL31	KUL31-N	Normal	Myeloids	Pro-inflammatory	16
+KUL3	KUL31	KUL31-N	Normal	Myeloids	Proliferating	1
+KUL3	KUL31	KUL31-N	Normal	Myeloids	SPP1+A	0
+KUL3	KUL31	KUL31-N	Normal	Myeloids	SPP1+B	0
+KUL3	KUL31	KUL31-N	Normal	Myeloids	Unknown	1
+KUL3	KUL31	KUL31-N	Normal	Myeloids	cDC	7
+KUL3	KUL31	KUL31-N	Normal	Stromal cells	Enteric glial cells	17
+KUL3	KUL31	KUL31-N	Normal	Stromal cells	Lymphatic ECs	6
+KUL3	KUL31	KUL31-N	Normal	Stromal cells	Myofibroblasts	0
+KUL3	KUL31	KUL31-N	Normal	Stromal cells	Pericytes	6
+KUL3	KUL31	KUL31-N	Normal	Stromal cells	Smooth muscle cells	9
+KUL3	KUL31	KUL31-N	Normal	Stromal cells	Stalk-like ECs	7
+KUL3	KUL31	KUL31-N	Normal	Stromal cells	Stromal 1	92
+KUL3	KUL31	KUL31-N	Normal	Stromal cells	Stromal 2	20
+KUL3	KUL31	KUL31-N	Normal	Stromal cells	Stromal 3	92
+KUL3	KUL31	KUL31-N	Normal	Stromal cells	Tip-like ECs	26
+KUL3	KUL31	KUL31-N	Normal	T cells	CD4+ T cells	165
+KUL3	KUL31	KUL31-N	Normal	T cells	CD8+ T cells	205
+KUL3	KUL31	KUL31-N	Normal	T cells	NK cells	30
+KUL3	KUL31	KUL31-N	Normal	T cells	Regulatory T cells	15
+KUL3	KUL31	KUL31-N	Normal	T cells	T follicular helper cells	9
+KUL3	KUL31	KUL31-N	Normal	T cells	T helper 17 cells	10
+KUL3	KUL31	KUL31-N	Normal	T cells	Unknown	0
+KUL3	KUL31	KUL31-N	Normal	T cells	gamma delta T cells	13
+KUL3	KUL31	KUL31-T	Tumor	B cells	CD19+CD20+ B	1
+KUL3	KUL31	KUL31-T	Tumor	B cells	IgA+ Plasma	6
+KUL3	KUL31	KUL31-T	Tumor	B cells	IgG+ Plasma	0
+KUL3	KUL31	KUL31-T	Tumor	B cells	Unknown	0
+KUL3	KUL31	KUL31-T	Tumor	B cells	Unspecified Plasma	2
+KUL3	KUL31	KUL31-T	Tumor	Epithelial cells	BEST4+ Enterocytes	0
+KUL3	KUL31	KUL31-T	Tumor	Epithelial cells	CMS1	0
+KUL3	KUL31	KUL31-T	Tumor	Epithelial cells	CMS2	28
+KUL3	KUL31	KUL31-T	Tumor	Epithelial cells	CMS3	13
+KUL3	KUL31	KUL31-T	Tumor	Epithelial cells	CMS4	0
+KUL3	KUL31	KUL31-T	Tumor	Epithelial cells	Epithelial cells	0
+KUL3	KUL31	KUL31-T	Tumor	Epithelial cells	Goblet cells	0
+KUL3	KUL31	KUL31-T	Tumor	Epithelial cells	Intermediate	0
+KUL3	KUL31	KUL31-T	Tumor	Epithelial cells	Mature Enterocytes	0
+KUL3	KUL31	KUL31-T	Tumor	Epithelial cells	Stem-like/TA	0
+KUL3	KUL31	KUL31-T	Tumor	Epithelial cells	Tuft cells	0
+KUL3	KUL31	KUL31-T	Tumor	Mast cells	Mast cells	1
+KUL3	KUL31	KUL31-T	Tumor	Myeloids	Anti-inflammatory	1
+KUL3	KUL31	KUL31-T	Tumor	Myeloids	Pro-inflammatory	1
+KUL3	KUL31	KUL31-T	Tumor	Myeloids	Proliferating	2
+KUL3	KUL31	KUL31-T	Tumor	Myeloids	SPP1+A	0
+KUL3	KUL31	KUL31-T	Tumor	Myeloids	SPP1+B	1
+KUL3	KUL31	KUL31-T	Tumor	Myeloids	Unknown	0
+KUL3	KUL31	KUL31-T	Tumor	Myeloids	cDC	0
+KUL3	KUL31	KUL31-T	Tumor	Stromal cells	Enteric glial cells	0
+KUL3	KUL31	KUL31-T	Tumor	Stromal cells	Lymphatic ECs	0
+KUL3	KUL31	KUL31-T	Tumor	Stromal cells	Myofibroblasts	0
+KUL3	KUL31	KUL31-T	Tumor	Stromal cells	Pericytes	0
+KUL3	KUL31	KUL31-T	Tumor	Stromal cells	Smooth muscle cells	0
+KUL3	KUL31	KUL31-T	Tumor	Stromal cells	Stalk-like ECs	0
+KUL3	KUL31	KUL31-T	Tumor	Stromal cells	Stromal 1	0
+KUL3	KUL31	KUL31-T	Tumor	Stromal cells	Stromal 2	0
+KUL3	KUL31	KUL31-T	Tumor	Stromal cells	Stromal 3	0
+KUL3	KUL31	KUL31-T	Tumor	Stromal cells	Tip-like ECs	1
+KUL3	KUL31	KUL31-T	Tumor	T cells	CD4+ T cells	1
+KUL3	KUL31	KUL31-T	Tumor	T cells	CD8+ T cells	2
+KUL3	KUL31	KUL31-T	Tumor	T cells	NK cells	1
+KUL3	KUL31	KUL31-T	Tumor	T cells	Regulatory T cells	1
+KUL3	KUL31	KUL31-T	Tumor	T cells	T follicular helper cells	0
+KUL3	KUL31	KUL31-T	Tumor	T cells	T helper 17 cells	13
+KUL3	KUL31	KUL31-T	Tumor	T cells	Unknown	0
+KUL3	KUL31	KUL31-T	Tumor	T cells	gamma delta T cells	0

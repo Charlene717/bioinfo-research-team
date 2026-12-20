@@ -1,0 +1,24 @@
+cohort	sample	class	population	n_cells	total_umi	mean_umi_per_cell	deviation
+KUL3	KUL01-B	Border	SPP1+A	36	215210	5978.055556	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	KUL01-B	Border	SPP1+B	147	1354625	9215.136054	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	KUL01-N	Normal	SPP1+B	1	6440	6440	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	KUL01-T	Tumor	SPP1+A	35	231169	6604.828571	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	KUL01-T	Tumor	SPP1+B	143	1194365	8352.202797	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	KUL19-B	Border	SPP1+B	17	206002	12117.76471	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	KUL19-N	Normal	SPP1+A	1	7372	7372	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	KUL19-N	Normal	SPP1+B	6	86845	14474.16667	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	KUL19-T	Tumor	SPP1+A	4	30266	7566.5	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	KUL19-T	Tumor	SPP1+B	41	422414	10302.78049	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	KUL21-B	Border	SPP1+B	108	506136	4686.444444	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	KUL21-T	Tumor	SPP1+A	1	1322	1322	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	KUL21-T	Tumor	SPP1+B	88	393695	4473.806818	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	KUL28-B	Border	SPP1+B	8	44060	5507.5	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	KUL28-T	Tumor	SPP1+A	11	22705	2064.090909	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	KUL28-T	Tumor	SPP1+B	12	68153	5679.416667	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	KUL30-B	Border	SPP1+A	6	22330	3721.666667	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	KUL30-B	Border	SPP1+B	32	144667	4520.84375	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	KUL30-T	Tumor	SPP1+A	3	8124	2708	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	KUL30-T	Tumor	SPP1+B	13	74749	5749.923077	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	KUL31-B	Border	SPP1+A	6	40045	6674.166667	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	KUL31-B	Border	SPP1+B	17	136458	8026.941176	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen
+KUL3	KUL31-T	Tumor	SPP1+B	1	2881	2881	post-data amendment 3 to STOP control C6 (usability bar), made after C6 and partial R1 numerators were seen

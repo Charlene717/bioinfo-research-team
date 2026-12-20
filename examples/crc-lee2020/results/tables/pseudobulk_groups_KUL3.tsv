@@ -1,0 +1,693 @@
+group_id	cohort	sample	patient	class	level	parent_cell_type	population	definition	n_cells	total_umi	passes_min20	passes_min50
+KUL01-B::all::ALL	KUL3	KUL01-B	KUL01	Border	all	ALL	ALL	all cells of the sample	2129	23587064	True	True
+KUL01-B::Cell_type::B cells	KUL3	KUL01-B	KUL01	Border	Cell_type	B cells	B cells	Cell_type == B cells	11	67556	False	False
+KUL01-B::Cell_type::Epithelial cells	KUL3	KUL01-B	KUL01	Border	Cell_type	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells	1102	16572085	True	True
+KUL01-B::Cell_type::Mast cells	KUL3	KUL01-B	KUL01	Border	Cell_type	Mast cells	Mast cells	Cell_type == Mast cells	6	20558	False	False
+KUL01-B::Cell_type::Myeloids	KUL3	KUL01-B	KUL01	Border	Cell_type	Myeloids	Myeloids	Cell_type == Myeloids	349	2723599	True	True
+KUL01-B::Cell_type::Stromal cells	KUL3	KUL01-B	KUL01	Border	Cell_type	Stromal cells	Stromal cells	Cell_type == Stromal cells	268	2865704	True	True
+KUL01-B::Cell_type::T cells	KUL3	KUL01-B	KUL01	Border	Cell_type	T cells	T cells	Cell_type == T cells	393	1337562	True	True
+KUL01-B::Cell_subtype::CD19+CD20+ B	KUL3	KUL01-B	KUL01	Border	Cell_subtype	B cells	CD19+CD20+ B	Cell_type == B cells & Cell_subtype == CD19+CD20+ B	2	10038	False	False
+KUL01-B::Cell_subtype::IgG+ Plasma	KUL3	KUL01-B	KUL01	Border	Cell_subtype	B cells	IgG+ Plasma	Cell_type == B cells & Cell_subtype == IgG+ Plasma	2	22361	False	False
+KUL01-B::Cell_subtype::Unknown	KUL3	KUL01-B	KUL01	Border	Cell_subtype	B cells	Unknown	Cell_type == B cells & Cell_subtype == Unknown	6	33822	False	False
+KUL01-B::Cell_subtype::Unspecified Plasma	KUL3	KUL01-B	KUL01	Border	Cell_subtype	B cells	Unspecified Plasma	Cell_type == B cells & Cell_subtype == Unspecified Plasma	1	1335	False	False
+KUL01-B::Cell_subtype::Epithelial cells	KUL3	KUL01-B	KUL01	Border	Cell_subtype	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells & Cell_subtype == Epithelial cells	1102	16572085	True	True
+KUL01-B::Cell_subtype::Mast cells	KUL3	KUL01-B	KUL01	Border	Cell_subtype	Mast cells	Mast cells	Cell_type == Mast cells & Cell_subtype == Mast cells	6	20558	False	False
+KUL01-B::Cell_subtype::Anti-inflammatory	KUL3	KUL01-B	KUL01	Border	Cell_subtype	Myeloids	Anti-inflammatory	Cell_type == Myeloids & Cell_subtype == Anti-inflammatory	38	238678	True	False
+KUL01-B::Cell_subtype::Pro-inflammatory	KUL3	KUL01-B	KUL01	Border	Cell_subtype	Myeloids	Pro-inflammatory	Cell_type == Myeloids & Cell_subtype == Pro-inflammatory	90	610063	True	True
+KUL01-B::Cell_subtype::Proliferating	KUL3	KUL01-B	KUL01	Border	Cell_subtype	Myeloids	Proliferating	Cell_type == Myeloids & Cell_subtype == Proliferating	25	273965	True	False
+KUL01-B::Cell_subtype::SPP1+A	KUL3	KUL01-B	KUL01	Border	Cell_subtype	Myeloids	SPP1+A	Cell_type == Myeloids & Cell_subtype == SPP1+A	36	215210	True	False
+KUL01-B::Cell_subtype::SPP1+B	KUL3	KUL01-B	KUL01	Border	Cell_subtype	Myeloids	SPP1+B	Cell_type == Myeloids & Cell_subtype == SPP1+B	147	1354625	True	True
+KUL01-B::Cell_subtype::Unknown	KUL3	KUL01-B	KUL01	Border	Cell_subtype	Myeloids	Unknown	Cell_type == Myeloids & Cell_subtype == Unknown	11	15405	False	False
+KUL01-B::Cell_subtype::cDC	KUL3	KUL01-B	KUL01	Border	Cell_subtype	Myeloids	cDC	Cell_type == Myeloids & Cell_subtype == cDC	2	15653	False	False
+KUL01-B::Cell_subtype::Enteric glial cells	KUL3	KUL01-B	KUL01	Border	Cell_subtype	Stromal cells	Enteric glial cells	Cell_type == Stromal cells & Cell_subtype == Enteric glial cells	4	11058	False	False
+KUL01-B::Cell_subtype::Lymphatic ECs	KUL3	KUL01-B	KUL01	Border	Cell_subtype	Stromal cells	Lymphatic ECs	Cell_type == Stromal cells & Cell_subtype == Lymphatic ECs	4	45611	False	False
+KUL01-B::Cell_subtype::Myofibroblasts	KUL3	KUL01-B	KUL01	Border	Cell_subtype	Stromal cells	Myofibroblasts	Cell_type == Stromal cells & Cell_subtype == Myofibroblasts	41	474956	True	False
+KUL01-B::Cell_subtype::Pericytes	KUL3	KUL01-B	KUL01	Border	Cell_subtype	Stromal cells	Pericytes	Cell_type == Stromal cells & Cell_subtype == Pericytes	28	228662	True	False
+KUL01-B::Cell_subtype::Smooth muscle cells	KUL3	KUL01-B	KUL01	Border	Cell_subtype	Stromal cells	Smooth muscle cells	Cell_type == Stromal cells & Cell_subtype == Smooth muscle cells	32	243954	True	False
+KUL01-B::Cell_subtype::Stalk-like ECs	KUL3	KUL01-B	KUL01	Border	Cell_subtype	Stromal cells	Stalk-like ECs	Cell_type == Stromal cells & Cell_subtype == Stalk-like ECs	35	277410	True	False
+KUL01-B::Cell_subtype::Stromal 1	KUL3	KUL01-B	KUL01	Border	Cell_subtype	Stromal cells	Stromal 1	Cell_type == Stromal cells & Cell_subtype == Stromal 1	14	273266	False	False
+KUL01-B::Cell_subtype::Stromal 3	KUL3	KUL01-B	KUL01	Border	Cell_subtype	Stromal cells	Stromal 3	Cell_type == Stromal cells & Cell_subtype == Stromal 3	37	728838	True	False
+KUL01-B::Cell_subtype::Tip-like ECs	KUL3	KUL01-B	KUL01	Border	Cell_subtype	Stromal cells	Tip-like ECs	Cell_type == Stromal cells & Cell_subtype == Tip-like ECs	73	581949	True	True
+KUL01-B::Cell_subtype::CD4+ T cells	KUL3	KUL01-B	KUL01	Border	Cell_subtype	T cells	CD4+ T cells	Cell_type == T cells & Cell_subtype == CD4+ T cells	16	38439	False	False
+KUL01-B::Cell_subtype::CD8+ T cells	KUL3	KUL01-B	KUL01	Border	Cell_subtype	T cells	CD8+ T cells	Cell_type == T cells & Cell_subtype == CD8+ T cells	10	26911	False	False
+KUL01-B::Cell_subtype::NK cells	KUL3	KUL01-B	KUL01	Border	Cell_subtype	T cells	NK cells	Cell_type == T cells & Cell_subtype == NK cells	48	161244	True	False
+KUL01-B::Cell_subtype::Regulatory T cells	KUL3	KUL01-B	KUL01	Border	Cell_subtype	T cells	Regulatory T cells	Cell_type == T cells & Cell_subtype == Regulatory T cells	179	655939	True	True
+KUL01-B::Cell_subtype::T follicular helper cells	KUL3	KUL01-B	KUL01	Border	Cell_subtype	T cells	T follicular helper cells	Cell_type == T cells & Cell_subtype == T follicular helper cells	4	15077	False	False
+KUL01-B::Cell_subtype::Unknown	KUL3	KUL01-B	KUL01	Border	Cell_subtype	T cells	Unknown	Cell_type == T cells & Cell_subtype == Unknown	136	439952	True	True
+KUL01-B::pooled::Stromal_1_2_3	KUL3	KUL01-B	KUL01	Border	pooled	Stromal cells	Stromal_1_2_3	Cell_subtype in ['Stromal 1', 'Stromal 2', 'Stromal 3']	51	1002104	True	True
+KUL01-B::pooled::T_cells_minus_Tregs	KUL3	KUL01-B	KUL01	Border	pooled	T cells	T_cells_minus_Tregs	Cell_type == T cells & Cell_subtype != Regulatory T cells	214	681623	True	True
+KUL01-B::pooled::SPP1+	KUL3	KUL01-B	KUL01	Border	pooled	Myeloids	SPP1+	Cell_subtype in ['SPP1+A', 'SPP1+B']	183	1569835	True	True
+KUL01-N::all::ALL	KUL3	KUL01-N	KUL01	Normal	all	ALL	ALL	all cells of the sample	2012	19535855	True	True
+KUL01-N::Cell_type::B cells	KUL3	KUL01-N	KUL01	Normal	Cell_type	B cells	B cells	Cell_type == B cells	362	6943133	True	True
+KUL01-N::Cell_type::Epithelial cells	KUL3	KUL01-N	KUL01	Normal	Cell_type	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells	172	1765438	True	True
+KUL01-N::Cell_type::Mast cells	KUL3	KUL01-N	KUL01	Normal	Cell_type	Mast cells	Mast cells	Cell_type == Mast cells	14	26180	False	False
+KUL01-N::Cell_type::Myeloids	KUL3	KUL01-N	KUL01	Normal	Cell_type	Myeloids	Myeloids	Cell_type == Myeloids	347	1843752	True	True
+KUL01-N::Cell_type::Stromal cells	KUL3	KUL01-N	KUL01	Normal	Cell_type	Stromal cells	Stromal cells	Cell_type == Stromal cells	886	8132565	True	True
+KUL01-N::Cell_type::T cells	KUL3	KUL01-N	KUL01	Normal	Cell_type	T cells	T cells	Cell_type == T cells	231	824787	True	True
+KUL01-N::Cell_subtype::CD19+CD20+ B	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	B cells	CD19+CD20+ B	Cell_type == B cells & Cell_subtype == CD19+CD20+ B	1	8790	False	False
+KUL01-N::Cell_subtype::IgA+ Plasma	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	B cells	IgA+ Plasma	Cell_type == B cells & Cell_subtype == IgA+ Plasma	335	6832436	True	True
+KUL01-N::Cell_subtype::IgG+ Plasma	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	B cells	IgG+ Plasma	Cell_type == B cells & Cell_subtype == IgG+ Plasma	1	26765	False	False
+KUL01-N::Cell_subtype::Unspecified Plasma	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	B cells	Unspecified Plasma	Cell_type == B cells & Cell_subtype == Unspecified Plasma	25	75142	True	False
+KUL01-N::Cell_subtype::BEST4+ Enterocytes	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	Epithelial cells	BEST4+ Enterocytes	Cell_type == Epithelial cells & Cell_subtype == BEST4+ Enterocytes	1	16664	False	False
+KUL01-N::Cell_subtype::Goblet cells	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	Epithelial cells	Goblet cells	Cell_type == Epithelial cells & Cell_subtype == Goblet cells	58	398354	True	True
+KUL01-N::Cell_subtype::Intermediate	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	Epithelial cells	Intermediate	Cell_type == Epithelial cells & Cell_subtype == Intermediate	26	76622	True	False
+KUL01-N::Cell_subtype::Mature Enterocytes	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	Epithelial cells	Mature Enterocytes	Cell_type == Epithelial cells & Cell_subtype == Mature Enterocytes	25	165165	True	False
+KUL01-N::Cell_subtype::Stem-like/TA	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	Epithelial cells	Stem-like/TA	Cell_type == Epithelial cells & Cell_subtype == Stem-like/TA	45	1074946	True	False
+KUL01-N::Cell_subtype::Tuft cells	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	Epithelial cells	Tuft cells	Cell_type == Epithelial cells & Cell_subtype == Tuft cells	17	33687	False	False
+KUL01-N::Cell_subtype::Mast cells	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	Mast cells	Mast cells	Cell_type == Mast cells & Cell_subtype == Mast cells	14	26180	False	False
+KUL01-N::Cell_subtype::Anti-inflammatory	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	Myeloids	Anti-inflammatory	Cell_type == Myeloids & Cell_subtype == Anti-inflammatory	201	974190	True	True
+KUL01-N::Cell_subtype::Pro-inflammatory	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	Myeloids	Pro-inflammatory	Cell_type == Myeloids & Cell_subtype == Pro-inflammatory	113	711556	True	True
+KUL01-N::Cell_subtype::SPP1+B	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	Myeloids	SPP1+B	Cell_type == Myeloids & Cell_subtype == SPP1+B	1	6440	False	False
+KUL01-N::Cell_subtype::Unknown	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	Myeloids	Unknown	Cell_type == Myeloids & Cell_subtype == Unknown	25	48774	True	False
+KUL01-N::Cell_subtype::cDC	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	Myeloids	cDC	Cell_type == Myeloids & Cell_subtype == cDC	7	102792	False	False
+KUL01-N::Cell_subtype::Enteric glial cells	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	Stromal cells	Enteric glial cells	Cell_type == Stromal cells & Cell_subtype == Enteric glial cells	40	142005	True	False
+KUL01-N::Cell_subtype::Lymphatic ECs	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	Stromal cells	Lymphatic ECs	Cell_type == Stromal cells & Cell_subtype == Lymphatic ECs	18	92165	False	False
+KUL01-N::Cell_subtype::Myofibroblasts	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	Stromal cells	Myofibroblasts	Cell_type == Stromal cells & Cell_subtype == Myofibroblasts	17	58567	False	False
+KUL01-N::Cell_subtype::Pericytes	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	Stromal cells	Pericytes	Cell_type == Stromal cells & Cell_subtype == Pericytes	13	74187	False	False
+KUL01-N::Cell_subtype::Smooth muscle cells	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	Stromal cells	Smooth muscle cells	Cell_type == Stromal cells & Cell_subtype == Smooth muscle cells	63	335479	True	True
+KUL01-N::Cell_subtype::Stalk-like ECs	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	Stromal cells	Stalk-like ECs	Cell_type == Stromal cells & Cell_subtype == Stalk-like ECs	11	62357	False	False
+KUL01-N::Cell_subtype::Stromal 1	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	Stromal cells	Stromal 1	Cell_type == Stromal cells & Cell_subtype == Stromal 1	34	238151	True	False
+KUL01-N::Cell_subtype::Stromal 2	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	Stromal cells	Stromal 2	Cell_type == Stromal cells & Cell_subtype == Stromal 2	29	97035	True	False
+KUL01-N::Cell_subtype::Stromal 3	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	Stromal cells	Stromal 3	Cell_type == Stromal cells & Cell_subtype == Stromal 3	621	6894613	True	True
+KUL01-N::Cell_subtype::Tip-like ECs	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	Stromal cells	Tip-like ECs	Cell_type == Stromal cells & Cell_subtype == Tip-like ECs	40	138006	True	False
+KUL01-N::Cell_subtype::CD4+ T cells	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	T cells	CD4+ T cells	Cell_type == T cells & Cell_subtype == CD4+ T cells	32	107582	True	False
+KUL01-N::Cell_subtype::CD8+ T cells	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	T cells	CD8+ T cells	Cell_type == T cells & Cell_subtype == CD8+ T cells	69	221917	True	True
+KUL01-N::Cell_subtype::NK cells	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	T cells	NK cells	Cell_type == T cells & Cell_subtype == NK cells	35	105763	True	False
+KUL01-N::Cell_subtype::Regulatory T cells	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	T cells	Regulatory T cells	Cell_type == T cells & Cell_subtype == Regulatory T cells	5	17622	False	False
+KUL01-N::Cell_subtype::T helper 17 cells	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	T cells	T helper 17 cells	Cell_type == T cells & Cell_subtype == T helper 17 cells	84	345966	True	True
+KUL01-N::Cell_subtype::gamma delta T cells	KUL3	KUL01-N	KUL01	Normal	Cell_subtype	T cells	gamma delta T cells	Cell_type == T cells & Cell_subtype == gamma delta T cells	6	25937	False	False
+KUL01-N::pooled::Stromal_1_2_3	KUL3	KUL01-N	KUL01	Normal	pooled	Stromal cells	Stromal_1_2_3	Cell_subtype in ['Stromal 1', 'Stromal 2', 'Stromal 3']	684	7229799	True	True
+KUL01-N::pooled::T_cells_minus_Tregs	KUL3	KUL01-N	KUL01	Normal	pooled	T cells	T_cells_minus_Tregs	Cell_type == T cells & Cell_subtype != Regulatory T cells	226	807165	True	True
+KUL01-N::pooled::SPP1+	KUL3	KUL01-N	KUL01	Normal	pooled	Myeloids	SPP1+	Cell_subtype in ['SPP1+A', 'SPP1+B']	1	6440	False	False
+KUL01-T::all::ALL	KUL3	KUL01-T	KUL01	Tumor	all	ALL	ALL	all cells of the sample	1922	20137122	True	True
+KUL01-T::Cell_type::B cells	KUL3	KUL01-T	KUL01	Tumor	Cell_type	B cells	B cells	Cell_type == B cells	15	98318	False	False
+KUL01-T::Cell_type::Epithelial cells	KUL3	KUL01-T	KUL01	Tumor	Cell_type	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells	730	9762119	True	True
+KUL01-T::Cell_type::Mast cells	KUL3	KUL01-T	KUL01	Tumor	Cell_type	Mast cells	Mast cells	Cell_type == Mast cells	8	33094	False	False
+KUL01-T::Cell_type::Myeloids	KUL3	KUL01-T	KUL01	Tumor	Cell_type	Myeloids	Myeloids	Cell_type == Myeloids	346	2454082	True	True
+KUL01-T::Cell_type::Stromal cells	KUL3	KUL01-T	KUL01	Tumor	Cell_type	Stromal cells	Stromal cells	Cell_type == Stromal cells	517	6704802	True	True
+KUL01-T::Cell_type::T cells	KUL3	KUL01-T	KUL01	Tumor	Cell_type	T cells	T cells	Cell_type == T cells	306	1084707	True	True
+KUL01-T::Cell_subtype::CD19+CD20+ B	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	B cells	CD19+CD20+ B	Cell_type == B cells & Cell_subtype == CD19+CD20+ B	2	8763	False	False
+KUL01-T::Cell_subtype::IgG+ Plasma	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	B cells	IgG+ Plasma	Cell_type == B cells & Cell_subtype == IgG+ Plasma	7	56785	False	False
+KUL01-T::Cell_subtype::Unknown	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	B cells	Unknown	Cell_type == B cells & Cell_subtype == Unknown	3	18769	False	False
+KUL01-T::Cell_subtype::Unspecified Plasma	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	B cells	Unspecified Plasma	Cell_type == B cells & Cell_subtype == Unspecified Plasma	3	14001	False	False
+KUL01-T::Cell_subtype::CMS1	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	Epithelial cells	CMS1	Cell_type == Epithelial cells & Cell_subtype == CMS1	286	3142591	True	True
+KUL01-T::Cell_subtype::CMS2	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	Epithelial cells	CMS2	Cell_type == Epithelial cells & Cell_subtype == CMS2	7	10462	False	False
+KUL01-T::Cell_subtype::CMS3	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	Epithelial cells	CMS3	Cell_type == Epithelial cells & Cell_subtype == CMS3	434	6604724	True	True
+KUL01-T::Cell_subtype::CMS4	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	Epithelial cells	CMS4	Cell_type == Epithelial cells & Cell_subtype == CMS4	3	4342	False	False
+KUL01-T::Cell_subtype::Mast cells	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	Mast cells	Mast cells	Cell_type == Mast cells & Cell_subtype == Mast cells	8	33094	False	False
+KUL01-T::Cell_subtype::Anti-inflammatory	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	Myeloids	Anti-inflammatory	Cell_type == Myeloids & Cell_subtype == Anti-inflammatory	63	366407	True	True
+KUL01-T::Cell_subtype::Pro-inflammatory	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	Myeloids	Pro-inflammatory	Cell_type == Myeloids & Cell_subtype == Pro-inflammatory	68	404246	True	True
+KUL01-T::Cell_subtype::Proliferating	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	Myeloids	Proliferating	Cell_type == Myeloids & Cell_subtype == Proliferating	14	138356	False	False
+KUL01-T::Cell_subtype::SPP1+A	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	Myeloids	SPP1+A	Cell_type == Myeloids & Cell_subtype == SPP1+A	35	231169	True	False
+KUL01-T::Cell_subtype::SPP1+B	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	Myeloids	SPP1+B	Cell_type == Myeloids & Cell_subtype == SPP1+B	143	1194365	True	True
+KUL01-T::Cell_subtype::Unknown	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	Myeloids	Unknown	Cell_type == Myeloids & Cell_subtype == Unknown	17	33484	False	False
+KUL01-T::Cell_subtype::cDC	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	Myeloids	cDC	Cell_type == Myeloids & Cell_subtype == cDC	6	86055	False	False
+KUL01-T::Cell_subtype::Enteric glial cells	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	Stromal cells	Enteric glial cells	Cell_type == Stromal cells & Cell_subtype == Enteric glial cells	4	14485	False	False
+KUL01-T::Cell_subtype::Lymphatic ECs	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	Stromal cells	Lymphatic ECs	Cell_type == Stromal cells & Cell_subtype == Lymphatic ECs	10	115723	False	False
+KUL01-T::Cell_subtype::Myofibroblasts	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	Stromal cells	Myofibroblasts	Cell_type == Stromal cells & Cell_subtype == Myofibroblasts	168	2278393	True	True
+KUL01-T::Cell_subtype::Pericytes	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	Stromal cells	Pericytes	Cell_type == Stromal cells & Cell_subtype == Pericytes	37	342432	True	False
+KUL01-T::Cell_subtype::Smooth muscle cells	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	Stromal cells	Smooth muscle cells	Cell_type == Stromal cells & Cell_subtype == Smooth muscle cells	64	521054	True	True
+KUL01-T::Cell_subtype::Stalk-like ECs	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	Stromal cells	Stalk-like ECs	Cell_type == Stromal cells & Cell_subtype == Stalk-like ECs	18	110399	False	False
+KUL01-T::Cell_subtype::Stromal 1	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	Stromal cells	Stromal 1	Cell_type == Stromal cells & Cell_subtype == Stromal 1	75	1463308	True	True
+KUL01-T::Cell_subtype::Stromal 3	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	Stromal cells	Stromal 3	Cell_type == Stromal cells & Cell_subtype == Stromal 3	68	1037395	True	True
+KUL01-T::Cell_subtype::Tip-like ECs	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	Stromal cells	Tip-like ECs	Cell_type == Stromal cells & Cell_subtype == Tip-like ECs	73	821613	True	True
+KUL01-T::Cell_subtype::CD4+ T cells	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	T cells	CD4+ T cells	Cell_type == T cells & Cell_subtype == CD4+ T cells	9	19404	False	False
+KUL01-T::Cell_subtype::CD8+ T cells	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	T cells	CD8+ T cells	Cell_type == T cells & Cell_subtype == CD8+ T cells	1	1522	False	False
+KUL01-T::Cell_subtype::NK cells	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	T cells	NK cells	Cell_type == T cells & Cell_subtype == NK cells	32	92092	True	False
+KUL01-T::Cell_subtype::Regulatory T cells	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	T cells	Regulatory T cells	Cell_type == T cells & Cell_subtype == Regulatory T cells	156	576009	True	True
+KUL01-T::Cell_subtype::T follicular helper cells	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	T cells	T follicular helper cells	Cell_type == T cells & Cell_subtype == T follicular helper cells	1	3261	False	False
+KUL01-T::Cell_subtype::Unknown	KUL3	KUL01-T	KUL01	Tumor	Cell_subtype	T cells	Unknown	Cell_type == T cells & Cell_subtype == Unknown	107	392419	True	True
+KUL01-T::pooled::Stromal_1_2_3	KUL3	KUL01-T	KUL01	Tumor	pooled	Stromal cells	Stromal_1_2_3	Cell_subtype in ['Stromal 1', 'Stromal 2', 'Stromal 3']	143	2500703	True	True
+KUL01-T::pooled::T_cells_minus_Tregs	KUL3	KUL01-T	KUL01	Tumor	pooled	T cells	T_cells_minus_Tregs	Cell_type == T cells & Cell_subtype != Regulatory T cells	150	508698	True	True
+KUL01-T::pooled::SPP1+	KUL3	KUL01-T	KUL01	Tumor	pooled	Myeloids	SPP1+	Cell_subtype in ['SPP1+A', 'SPP1+B']	178	1425534	True	True
+KUL19-B::all::ALL	KUL3	KUL19-B	KUL19	Border	all	ALL	ALL	all cells of the sample	3263	17132087	True	True
+KUL19-B::Cell_type::B cells	KUL3	KUL19-B	KUL19	Border	Cell_type	B cells	B cells	Cell_type == B cells	1011	5456664	True	True
+KUL19-B::Cell_type::Epithelial cells	KUL3	KUL19-B	KUL19	Border	Cell_type	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells	218	1863551	True	True
+KUL19-B::Cell_type::Mast cells	KUL3	KUL19-B	KUL19	Border	Cell_type	Mast cells	Mast cells	Cell_type == Mast cells	29	87599	True	False
+KUL19-B::Cell_type::Myeloids	KUL3	KUL19-B	KUL19	Border	Cell_type	Myeloids	Myeloids	Cell_type == Myeloids	146	1241059	True	True
+KUL19-B::Cell_type::Stromal cells	KUL3	KUL19-B	KUL19	Border	Cell_type	Stromal cells	Stromal cells	Cell_type == Stromal cells	497	4085925	True	True
+KUL19-B::Cell_type::T cells	KUL3	KUL19-B	KUL19	Border	Cell_type	T cells	T cells	Cell_type == T cells	1362	4397289	True	True
+KUL19-B::Cell_subtype::CD19+CD20+ B	KUL3	KUL19-B	KUL19	Border	Cell_subtype	B cells	CD19+CD20+ B	Cell_type == B cells & Cell_subtype == CD19+CD20+ B	890	3352252	True	True
+KUL19-B::Cell_subtype::IgA+ Plasma	KUL3	KUL19-B	KUL19	Border	Cell_subtype	B cells	IgA+ Plasma	Cell_type == B cells & Cell_subtype == IgA+ Plasma	73	1898182	True	True
+KUL19-B::Cell_subtype::Unknown	KUL3	KUL19-B	KUL19	Border	Cell_subtype	B cells	Unknown	Cell_type == B cells & Cell_subtype == Unknown	6	40594	False	False
+KUL19-B::Cell_subtype::Unspecified Plasma	KUL3	KUL19-B	KUL19	Border	Cell_subtype	B cells	Unspecified Plasma	Cell_type == B cells & Cell_subtype == Unspecified Plasma	42	165636	True	False
+KUL19-B::Cell_subtype::Epithelial cells	KUL3	KUL19-B	KUL19	Border	Cell_subtype	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells & Cell_subtype == Epithelial cells	218	1863551	True	True
+KUL19-B::Cell_subtype::Mast cells	KUL3	KUL19-B	KUL19	Border	Cell_subtype	Mast cells	Mast cells	Cell_type == Mast cells & Cell_subtype == Mast cells	29	87599	True	False
+KUL19-B::Cell_subtype::Anti-inflammatory	KUL3	KUL19-B	KUL19	Border	Cell_subtype	Myeloids	Anti-inflammatory	Cell_type == Myeloids & Cell_subtype == Anti-inflammatory	28	119818	True	False
+KUL19-B::Cell_subtype::Pro-inflammatory	KUL3	KUL19-B	KUL19	Border	Cell_subtype	Myeloids	Pro-inflammatory	Cell_type == Myeloids & Cell_subtype == Pro-inflammatory	30	197882	True	False
+KUL19-B::Cell_subtype::Proliferating	KUL3	KUL19-B	KUL19	Border	Cell_subtype	Myeloids	Proliferating	Cell_type == Myeloids & Cell_subtype == Proliferating	23	317506	True	False
+KUL19-B::Cell_subtype::SPP1+B	KUL3	KUL19-B	KUL19	Border	Cell_subtype	Myeloids	SPP1+B	Cell_type == Myeloids & Cell_subtype == SPP1+B	17	206002	False	False
+KUL19-B::Cell_subtype::Unknown	KUL3	KUL19-B	KUL19	Border	Cell_subtype	Myeloids	Unknown	Cell_type == Myeloids & Cell_subtype == Unknown	20	43484	True	False
+KUL19-B::Cell_subtype::cDC	KUL3	KUL19-B	KUL19	Border	Cell_subtype	Myeloids	cDC	Cell_type == Myeloids & Cell_subtype == cDC	28	356367	True	False
+KUL19-B::Cell_subtype::Enteric glial cells	KUL3	KUL19-B	KUL19	Border	Cell_subtype	Stromal cells	Enteric glial cells	Cell_type == Stromal cells & Cell_subtype == Enteric glial cells	25	70254	True	False
+KUL19-B::Cell_subtype::Lymphatic ECs	KUL3	KUL19-B	KUL19	Border	Cell_subtype	Stromal cells	Lymphatic ECs	Cell_type == Stromal cells & Cell_subtype == Lymphatic ECs	9	87404	False	False
+KUL19-B::Cell_subtype::Myofibroblasts	KUL3	KUL19-B	KUL19	Border	Cell_subtype	Stromal cells	Myofibroblasts	Cell_type == Stromal cells & Cell_subtype == Myofibroblasts	36	386388	True	False
+KUL19-B::Cell_subtype::Pericytes	KUL3	KUL19-B	KUL19	Border	Cell_subtype	Stromal cells	Pericytes	Cell_type == Stromal cells & Cell_subtype == Pericytes	17	96819	False	False
+KUL19-B::Cell_subtype::Smooth muscle cells	KUL3	KUL19-B	KUL19	Border	Cell_subtype	Stromal cells	Smooth muscle cells	Cell_type == Stromal cells & Cell_subtype == Smooth muscle cells	53	353272	True	True
+KUL19-B::Cell_subtype::Stalk-like ECs	KUL3	KUL19-B	KUL19	Border	Cell_subtype	Stromal cells	Stalk-like ECs	Cell_type == Stromal cells & Cell_subtype == Stalk-like ECs	71	707673	True	True
+KUL19-B::Cell_subtype::Stromal 1	KUL3	KUL19-B	KUL19	Border	Cell_subtype	Stromal cells	Stromal 1	Cell_type == Stromal cells & Cell_subtype == Stromal 1	25	216076	True	False
+KUL19-B::Cell_subtype::Stromal 2	KUL3	KUL19-B	KUL19	Border	Cell_subtype	Stromal cells	Stromal 2	Cell_type == Stromal cells & Cell_subtype == Stromal 2	6	30795	False	False
+KUL19-B::Cell_subtype::Stromal 3	KUL3	KUL19-B	KUL19	Border	Cell_subtype	Stromal cells	Stromal 3	Cell_type == Stromal cells & Cell_subtype == Stromal 3	181	1594077	True	True
+KUL19-B::Cell_subtype::Tip-like ECs	KUL3	KUL19-B	KUL19	Border	Cell_subtype	Stromal cells	Tip-like ECs	Cell_type == Stromal cells & Cell_subtype == Tip-like ECs	74	543167	True	True
+KUL19-B::Cell_subtype::CD4+ T cells	KUL3	KUL19-B	KUL19	Border	Cell_subtype	T cells	CD4+ T cells	Cell_type == T cells & Cell_subtype == CD4+ T cells	567	2026365	True	True
+KUL19-B::Cell_subtype::CD8+ T cells	KUL3	KUL19-B	KUL19	Border	Cell_subtype	T cells	CD8+ T cells	Cell_type == T cells & Cell_subtype == CD8+ T cells	348	945408	True	True
+KUL19-B::Cell_subtype::NK cells	KUL3	KUL19-B	KUL19	Border	Cell_subtype	T cells	NK cells	Cell_type == T cells & Cell_subtype == NK cells	28	72702	True	False
+KUL19-B::Cell_subtype::Regulatory T cells	KUL3	KUL19-B	KUL19	Border	Cell_subtype	T cells	Regulatory T cells	Cell_type == T cells & Cell_subtype == Regulatory T cells	251	793704	True	True
+KUL19-B::Cell_subtype::T follicular helper cells	KUL3	KUL19-B	KUL19	Border	Cell_subtype	T cells	T follicular helper cells	Cell_type == T cells & Cell_subtype == T follicular helper cells	144	475649	True	True
+KUL19-B::Cell_subtype::T helper 17 cells	KUL3	KUL19-B	KUL19	Border	Cell_subtype	T cells	T helper 17 cells	Cell_type == T cells & Cell_subtype == T helper 17 cells	14	47570	False	False
+KUL19-B::Cell_subtype::Unknown	KUL3	KUL19-B	KUL19	Border	Cell_subtype	T cells	Unknown	Cell_type == T cells & Cell_subtype == Unknown	4	14393	False	False
+KUL19-B::Cell_subtype::gamma delta T cells	KUL3	KUL19-B	KUL19	Border	Cell_subtype	T cells	gamma delta T cells	Cell_type == T cells & Cell_subtype == gamma delta T cells	6	21498	False	False
+KUL19-B::pooled::Stromal_1_2_3	KUL3	KUL19-B	KUL19	Border	pooled	Stromal cells	Stromal_1_2_3	Cell_subtype in ['Stromal 1', 'Stromal 2', 'Stromal 3']	212	1840948	True	True
+KUL19-B::pooled::T_cells_minus_Tregs	KUL3	KUL19-B	KUL19	Border	pooled	T cells	T_cells_minus_Tregs	Cell_type == T cells & Cell_subtype != Regulatory T cells	1111	3603585	True	True
+KUL19-B::pooled::SPP1+	KUL3	KUL19-B	KUL19	Border	pooled	Myeloids	SPP1+	Cell_subtype in ['SPP1+A', 'SPP1+B']	17	206002	False	False
+KUL19-N::all::ALL	KUL3	KUL19-N	KUL19	Normal	all	ALL	ALL	all cells of the sample	1875	18370078	True	True
+KUL19-N::Cell_type::B cells	KUL3	KUL19-N	KUL19	Normal	Cell_type	B cells	B cells	Cell_type == B cells	472	8031797	True	True
+KUL19-N::Cell_type::Epithelial cells	KUL3	KUL19-N	KUL19	Normal	Cell_type	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells	287	4052176	True	True
+KUL19-N::Cell_type::Mast cells	KUL3	KUL19-N	KUL19	Normal	Cell_type	Mast cells	Mast cells	Cell_type == Mast cells	2	2316	False	False
+KUL19-N::Cell_type::Myeloids	KUL3	KUL19-N	KUL19	Normal	Cell_type	Myeloids	Myeloids	Cell_type == Myeloids	261	1662134	True	True
+KUL19-N::Cell_type::Stromal cells	KUL3	KUL19-N	KUL19	Normal	Cell_type	Stromal cells	Stromal cells	Cell_type == Stromal cells	651	4027095	True	True
+KUL19-N::Cell_type::T cells	KUL3	KUL19-N	KUL19	Normal	Cell_type	T cells	T cells	Cell_type == T cells	202	594560	True	True
+KUL19-N::Cell_subtype::CD19+CD20+ B	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	B cells	CD19+CD20+ B	Cell_type == B cells & Cell_subtype == CD19+CD20+ B	34	127771	True	False
+KUL19-N::Cell_subtype::IgA+ Plasma	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	B cells	IgA+ Plasma	Cell_type == B cells & Cell_subtype == IgA+ Plasma	418	7809928	True	True
+KUL19-N::Cell_subtype::Unspecified Plasma	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	B cells	Unspecified Plasma	Cell_type == B cells & Cell_subtype == Unspecified Plasma	20	94098	True	False
+KUL19-N::Cell_subtype::BEST4+ Enterocytes	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Epithelial cells	BEST4+ Enterocytes	Cell_type == Epithelial cells & Cell_subtype == BEST4+ Enterocytes	6	121952	False	False
+KUL19-N::Cell_subtype::Goblet cells	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Epithelial cells	Goblet cells	Cell_type == Epithelial cells & Cell_subtype == Goblet cells	48	588835	True	False
+KUL19-N::Cell_subtype::Intermediate	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Epithelial cells	Intermediate	Cell_type == Epithelial cells & Cell_subtype == Intermediate	42	87318	True	False
+KUL19-N::Cell_subtype::Mature Enterocytes	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Epithelial cells	Mature Enterocytes	Cell_type == Epithelial cells & Cell_subtype == Mature Enterocytes	54	567706	True	True
+KUL19-N::Cell_subtype::Stem-like/TA	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Epithelial cells	Stem-like/TA	Cell_type == Epithelial cells & Cell_subtype == Stem-like/TA	133	2680587	True	True
+KUL19-N::Cell_subtype::Tuft cells	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Epithelial cells	Tuft cells	Cell_type == Epithelial cells & Cell_subtype == Tuft cells	4	5778	False	False
+KUL19-N::Cell_subtype::Mast cells	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Mast cells	Mast cells	Cell_type == Mast cells & Cell_subtype == Mast cells	2	2316	False	False
+KUL19-N::Cell_subtype::Anti-inflammatory	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Myeloids	Anti-inflammatory	Cell_type == Myeloids & Cell_subtype == Anti-inflammatory	121	492031	True	True
+KUL19-N::Cell_subtype::Pro-inflammatory	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Myeloids	Pro-inflammatory	Cell_type == Myeloids & Cell_subtype == Pro-inflammatory	73	469847	True	True
+KUL19-N::Cell_subtype::Proliferating	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Myeloids	Proliferating	Cell_type == Myeloids & Cell_subtype == Proliferating	31	390550	True	False
+KUL19-N::Cell_subtype::SPP1+A	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Myeloids	SPP1+A	Cell_type == Myeloids & Cell_subtype == SPP1+A	1	7372	False	False
+KUL19-N::Cell_subtype::SPP1+B	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Myeloids	SPP1+B	Cell_type == Myeloids & Cell_subtype == SPP1+B	6	86845	False	False
+KUL19-N::Cell_subtype::Unknown	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Myeloids	Unknown	Cell_type == Myeloids & Cell_subtype == Unknown	8	12511	False	False
+KUL19-N::Cell_subtype::cDC	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Myeloids	cDC	Cell_type == Myeloids & Cell_subtype == cDC	21	202978	True	False
+KUL19-N::Cell_subtype::Enteric glial cells	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Stromal cells	Enteric glial cells	Cell_type == Stromal cells & Cell_subtype == Enteric glial cells	81	197321	True	True
+KUL19-N::Cell_subtype::Lymphatic ECs	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Stromal cells	Lymphatic ECs	Cell_type == Stromal cells & Cell_subtype == Lymphatic ECs	10	34948	False	False
+KUL19-N::Cell_subtype::Myofibroblasts	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Stromal cells	Myofibroblasts	Cell_type == Stromal cells & Cell_subtype == Myofibroblasts	6	20036	False	False
+KUL19-N::Cell_subtype::Pericytes	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Stromal cells	Pericytes	Cell_type == Stromal cells & Cell_subtype == Pericytes	13	42888	False	False
+KUL19-N::Cell_subtype::Smooth muscle cells	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Stromal cells	Smooth muscle cells	Cell_type == Stromal cells & Cell_subtype == Smooth muscle cells	57	248451	True	True
+KUL19-N::Cell_subtype::Stalk-like ECs	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Stromal cells	Stalk-like ECs	Cell_type == Stromal cells & Cell_subtype == Stalk-like ECs	13	76962	False	False
+KUL19-N::Cell_subtype::Stromal 1	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Stromal cells	Stromal 1	Cell_type == Stromal cells & Cell_subtype == Stromal 1	43	222909	True	False
+KUL19-N::Cell_subtype::Stromal 2	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Stromal cells	Stromal 2	Cell_type == Stromal cells & Cell_subtype == Stromal 2	20	90909	True	False
+KUL19-N::Cell_subtype::Stromal 3	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Stromal cells	Stromal 3	Cell_type == Stromal cells & Cell_subtype == Stromal 3	381	2982166	True	True
+KUL19-N::Cell_subtype::Tip-like ECs	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	Stromal cells	Tip-like ECs	Cell_type == Stromal cells & Cell_subtype == Tip-like ECs	27	110505	True	False
+KUL19-N::Cell_subtype::CD4+ T cells	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	T cells	CD4+ T cells	Cell_type == T cells & Cell_subtype == CD4+ T cells	65	194705	True	True
+KUL19-N::Cell_subtype::CD8+ T cells	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	T cells	CD8+ T cells	Cell_type == T cells & Cell_subtype == CD8+ T cells	74	186431	True	True
+KUL19-N::Cell_subtype::NK cells	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	T cells	NK cells	Cell_type == T cells & Cell_subtype == NK cells	13	40658	False	False
+KUL19-N::Cell_subtype::Regulatory T cells	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	T cells	Regulatory T cells	Cell_type == T cells & Cell_subtype == Regulatory T cells	19	52958	False	False
+KUL19-N::Cell_subtype::T follicular helper cells	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	T cells	T follicular helper cells	Cell_type == T cells & Cell_subtype == T follicular helper cells	2	5336	False	False
+KUL19-N::Cell_subtype::T helper 17 cells	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	T cells	T helper 17 cells	Cell_type == T cells & Cell_subtype == T helper 17 cells	15	67785	False	False
+KUL19-N::Cell_subtype::Unknown	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	T cells	Unknown	Cell_type == T cells & Cell_subtype == Unknown	2	9533	False	False
+KUL19-N::Cell_subtype::gamma delta T cells	KUL3	KUL19-N	KUL19	Normal	Cell_subtype	T cells	gamma delta T cells	Cell_type == T cells & Cell_subtype == gamma delta T cells	12	37154	False	False
+KUL19-N::pooled::Stromal_1_2_3	KUL3	KUL19-N	KUL19	Normal	pooled	Stromal cells	Stromal_1_2_3	Cell_subtype in ['Stromal 1', 'Stromal 2', 'Stromal 3']	444	3295984	True	True
+KUL19-N::pooled::T_cells_minus_Tregs	KUL3	KUL19-N	KUL19	Normal	pooled	T cells	T_cells_minus_Tregs	Cell_type == T cells & Cell_subtype != Regulatory T cells	183	541602	True	True
+KUL19-N::pooled::SPP1+	KUL3	KUL19-N	KUL19	Normal	pooled	Myeloids	SPP1+	Cell_subtype in ['SPP1+A', 'SPP1+B']	7	94217	False	False
+KUL19-T::all::ALL	KUL3	KUL19-T	KUL19	Tumor	all	ALL	ALL	all cells of the sample	3128	17792408	True	True
+KUL19-T::Cell_type::B cells	KUL3	KUL19-T	KUL19	Tumor	Cell_type	B cells	B cells	Cell_type == B cells	537	3279670	True	True
+KUL19-T::Cell_type::Epithelial cells	KUL3	KUL19-T	KUL19	Tumor	Cell_type	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells	574	3154091	True	True
+KUL19-T::Cell_type::Mast cells	KUL3	KUL19-T	KUL19	Tumor	Cell_type	Mast cells	Mast cells	Cell_type == Mast cells	31	94807	True	False
+KUL19-T::Cell_type::Myeloids	KUL3	KUL19-T	KUL19	Tumor	Cell_type	Myeloids	Myeloids	Cell_type == Myeloids	208	2248630	True	True
+KUL19-T::Cell_type::Stromal cells	KUL3	KUL19-T	KUL19	Tumor	Cell_type	Stromal cells	Stromal cells	Cell_type == Stromal cells	469	4504010	True	True
+KUL19-T::Cell_type::T cells	KUL3	KUL19-T	KUL19	Tumor	Cell_type	T cells	T cells	Cell_type == T cells	1309	4511200	True	True
+KUL19-T::Cell_subtype::CD19+CD20+ B	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	B cells	CD19+CD20+ B	Cell_type == B cells & Cell_subtype == CD19+CD20+ B	445	1766585	True	True
+KUL19-T::Cell_subtype::IgA+ Plasma	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	B cells	IgA+ Plasma	Cell_type == B cells & Cell_subtype == IgA+ Plasma	48	1360967	True	False
+KUL19-T::Cell_subtype::IgG+ Plasma	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	B cells	IgG+ Plasma	Cell_type == B cells & Cell_subtype == IgG+ Plasma	1	8735	False	False
+KUL19-T::Cell_subtype::Unknown	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	B cells	Unknown	Cell_type == B cells & Cell_subtype == Unknown	7	51829	False	False
+KUL19-T::Cell_subtype::Unspecified Plasma	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	B cells	Unspecified Plasma	Cell_type == B cells & Cell_subtype == Unspecified Plasma	36	91554	True	False
+KUL19-T::Cell_subtype::CMS1	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	Epithelial cells	CMS1	Cell_type == Epithelial cells & Cell_subtype == CMS1	13	21537	False	False
+KUL19-T::Cell_subtype::CMS2	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	Epithelial cells	CMS2	Cell_type == Epithelial cells & Cell_subtype == CMS2	488	2981084	True	True
+KUL19-T::Cell_subtype::CMS3	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	Epithelial cells	CMS3	Cell_type == Epithelial cells & Cell_subtype == CMS3	67	142547	True	True
+KUL19-T::Cell_subtype::CMS4	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	Epithelial cells	CMS4	Cell_type == Epithelial cells & Cell_subtype == CMS4	6	8923	False	False
+KUL19-T::Cell_subtype::Mast cells	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	Mast cells	Mast cells	Cell_type == Mast cells & Cell_subtype == Mast cells	31	94807	True	False
+KUL19-T::Cell_subtype::Anti-inflammatory	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	Myeloids	Anti-inflammatory	Cell_type == Myeloids & Cell_subtype == Anti-inflammatory	7	33970	False	False
+KUL19-T::Cell_subtype::Pro-inflammatory	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	Myeloids	Pro-inflammatory	Cell_type == Myeloids & Cell_subtype == Pro-inflammatory	35	272166	True	False
+KUL19-T::Cell_subtype::Proliferating	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	Myeloids	Proliferating	Cell_type == Myeloids & Cell_subtype == Proliferating	69	1065015	True	True
+KUL19-T::Cell_subtype::SPP1+A	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	Myeloids	SPP1+A	Cell_type == Myeloids & Cell_subtype == SPP1+A	4	30266	False	False
+KUL19-T::Cell_subtype::SPP1+B	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	Myeloids	SPP1+B	Cell_type == Myeloids & Cell_subtype == SPP1+B	41	422414	True	False
+KUL19-T::Cell_subtype::Unknown	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	Myeloids	Unknown	Cell_type == Myeloids & Cell_subtype == Unknown	25	61833	True	False
+KUL19-T::Cell_subtype::cDC	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	Myeloids	cDC	Cell_type == Myeloids & Cell_subtype == cDC	27	362966	True	False
+KUL19-T::Cell_subtype::Enteric glial cells	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	Stromal cells	Enteric glial cells	Cell_type == Stromal cells & Cell_subtype == Enteric glial cells	12	37121	False	False
+KUL19-T::Cell_subtype::Lymphatic ECs	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	Stromal cells	Lymphatic ECs	Cell_type == Stromal cells & Cell_subtype == Lymphatic ECs	8	76379	False	False
+KUL19-T::Cell_subtype::Myofibroblasts	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	Stromal cells	Myofibroblasts	Cell_type == Stromal cells & Cell_subtype == Myofibroblasts	99	1212248	True	True
+KUL19-T::Cell_subtype::Pericytes	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	Stromal cells	Pericytes	Cell_type == Stromal cells & Cell_subtype == Pericytes	28	194194	True	False
+KUL19-T::Cell_subtype::Smooth muscle cells	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	Stromal cells	Smooth muscle cells	Cell_type == Stromal cells & Cell_subtype == Smooth muscle cells	64	407581	True	True
+KUL19-T::Cell_subtype::Stalk-like ECs	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	Stromal cells	Stalk-like ECs	Cell_type == Stromal cells & Cell_subtype == Stalk-like ECs	47	447304	True	False
+KUL19-T::Cell_subtype::Stromal 1	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	Stromal cells	Stromal 1	Cell_type == Stromal cells & Cell_subtype == Stromal 1	8	141259	False	False
+KUL19-T::Cell_subtype::Stromal 3	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	Stromal cells	Stromal 3	Cell_type == Stromal cells & Cell_subtype == Stromal 3	82	979067	True	True
+KUL19-T::Cell_subtype::Tip-like ECs	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	Stromal cells	Tip-like ECs	Cell_type == Stromal cells & Cell_subtype == Tip-like ECs	121	1008857	True	True
+KUL19-T::Cell_subtype::CD4+ T cells	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	T cells	CD4+ T cells	Cell_type == T cells & Cell_subtype == CD4+ T cells	457	1760293	True	True
+KUL19-T::Cell_subtype::CD8+ T cells	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	T cells	CD8+ T cells	Cell_type == T cells & Cell_subtype == CD8+ T cells	351	1049538	True	True
+KUL19-T::Cell_subtype::NK cells	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	T cells	NK cells	Cell_type == T cells & Cell_subtype == NK cells	30	96063	True	False
+KUL19-T::Cell_subtype::Regulatory T cells	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	T cells	Regulatory T cells	Cell_type == T cells & Cell_subtype == Regulatory T cells	361	1202064	True	True
+KUL19-T::Cell_subtype::T follicular helper cells	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	T cells	T follicular helper cells	Cell_type == T cells & Cell_subtype == T follicular helper cells	82	300634	True	True
+KUL19-T::Cell_subtype::T helper 17 cells	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	T cells	T helper 17 cells	Cell_type == T cells & Cell_subtype == T helper 17 cells	18	70574	False	False
+KUL19-T::Cell_subtype::Unknown	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	T cells	Unknown	Cell_type == T cells & Cell_subtype == Unknown	8	25407	False	False
+KUL19-T::Cell_subtype::gamma delta T cells	KUL3	KUL19-T	KUL19	Tumor	Cell_subtype	T cells	gamma delta T cells	Cell_type == T cells & Cell_subtype == gamma delta T cells	2	6627	False	False
+KUL19-T::pooled::Stromal_1_2_3	KUL3	KUL19-T	KUL19	Tumor	pooled	Stromal cells	Stromal_1_2_3	Cell_subtype in ['Stromal 1', 'Stromal 2', 'Stromal 3']	90	1120326	True	True
+KUL19-T::pooled::T_cells_minus_Tregs	KUL3	KUL19-T	KUL19	Tumor	pooled	T cells	T_cells_minus_Tregs	Cell_type == T cells & Cell_subtype != Regulatory T cells	948	3309136	True	True
+KUL19-T::pooled::SPP1+	KUL3	KUL19-T	KUL19	Tumor	pooled	Myeloids	SPP1+	Cell_subtype in ['SPP1+A', 'SPP1+B']	45	452680	True	False
+KUL21-B::all::ALL	KUL3	KUL21-B	KUL21	Border	all	ALL	ALL	all cells of the sample	1741	13870502	True	True
+KUL21-B::Cell_type::B cells	KUL3	KUL21-B	KUL21	Border	Cell_type	B cells	B cells	Cell_type == B cells	15	152199	False	False
+KUL21-B::Cell_type::Epithelial cells	KUL3	KUL21-B	KUL21	Border	Cell_type	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells	740	7027664	True	True
+KUL21-B::Cell_type::Mast cells	KUL3	KUL21-B	KUL21	Border	Cell_type	Mast cells	Mast cells	Cell_type == Mast cells	44	151478	True	False
+KUL21-B::Cell_type::Myeloids	KUL3	KUL21-B	KUL21	Border	Cell_type	Myeloids	Myeloids	Cell_type == Myeloids	246	1168330	True	True
+KUL21-B::Cell_type::Stromal cells	KUL3	KUL21-B	KUL21	Border	Cell_type	Stromal cells	Stromal cells	Cell_type == Stromal cells	475	4882057	True	True
+KUL21-B::Cell_type::T cells	KUL3	KUL21-B	KUL21	Border	Cell_type	T cells	T cells	Cell_type == T cells	221	488774	True	True
+KUL21-B::Cell_subtype::CD19+CD20+ B	KUL3	KUL21-B	KUL21	Border	Cell_subtype	B cells	CD19+CD20+ B	Cell_type == B cells & Cell_subtype == CD19+CD20+ B	6	12508	False	False
+KUL21-B::Cell_subtype::IgA+ Plasma	KUL3	KUL21-B	KUL21	Border	Cell_subtype	B cells	IgA+ Plasma	Cell_type == B cells & Cell_subtype == IgA+ Plasma	1	8749	False	False
+KUL21-B::Cell_subtype::IgG+ Plasma	KUL3	KUL21-B	KUL21	Border	Cell_subtype	B cells	IgG+ Plasma	Cell_type == B cells & Cell_subtype == IgG+ Plasma	7	129718	False	False
+KUL21-B::Cell_subtype::Unspecified Plasma	KUL3	KUL21-B	KUL21	Border	Cell_subtype	B cells	Unspecified Plasma	Cell_type == B cells & Cell_subtype == Unspecified Plasma	1	1224	False	False
+KUL21-B::Cell_subtype::Epithelial cells	KUL3	KUL21-B	KUL21	Border	Cell_subtype	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells & Cell_subtype == Epithelial cells	740	7027664	True	True
+KUL21-B::Cell_subtype::Mast cells	KUL3	KUL21-B	KUL21	Border	Cell_subtype	Mast cells	Mast cells	Cell_type == Mast cells & Cell_subtype == Mast cells	44	151478	True	False
+KUL21-B::Cell_subtype::Anti-inflammatory	KUL3	KUL21-B	KUL21	Border	Cell_subtype	Myeloids	Anti-inflammatory	Cell_type == Myeloids & Cell_subtype == Anti-inflammatory	45	188278	True	False
+KUL21-B::Cell_subtype::Pro-inflammatory	KUL3	KUL21-B	KUL21	Border	Cell_subtype	Myeloids	Pro-inflammatory	Cell_type == Myeloids & Cell_subtype == Pro-inflammatory	57	188885	True	True
+KUL21-B::Cell_subtype::Proliferating	KUL3	KUL21-B	KUL21	Border	Cell_subtype	Myeloids	Proliferating	Cell_type == Myeloids & Cell_subtype == Proliferating	24	226545	True	False
+KUL21-B::Cell_subtype::SPP1+B	KUL3	KUL21-B	KUL21	Border	Cell_subtype	Myeloids	SPP1+B	Cell_type == Myeloids & Cell_subtype == SPP1+B	108	506136	True	True
+KUL21-B::Cell_subtype::Unknown	KUL3	KUL21-B	KUL21	Border	Cell_subtype	Myeloids	Unknown	Cell_type == Myeloids & Cell_subtype == Unknown	6	8697	False	False
+KUL21-B::Cell_subtype::cDC	KUL3	KUL21-B	KUL21	Border	Cell_subtype	Myeloids	cDC	Cell_type == Myeloids & Cell_subtype == cDC	6	49789	False	False
+KUL21-B::Cell_subtype::Lymphatic ECs	KUL3	KUL21-B	KUL21	Border	Cell_subtype	Stromal cells	Lymphatic ECs	Cell_type == Stromal cells & Cell_subtype == Lymphatic ECs	2	22679	False	False
+KUL21-B::Cell_subtype::Myofibroblasts	KUL3	KUL21-B	KUL21	Border	Cell_subtype	Stromal cells	Myofibroblasts	Cell_type == Stromal cells & Cell_subtype == Myofibroblasts	214	1859993	True	True
+KUL21-B::Cell_subtype::Pericytes	KUL3	KUL21-B	KUL21	Border	Cell_subtype	Stromal cells	Pericytes	Cell_type == Stromal cells & Cell_subtype == Pericytes	48	400526	True	False
+KUL21-B::Cell_subtype::Smooth muscle cells	KUL3	KUL21-B	KUL21	Border	Cell_subtype	Stromal cells	Smooth muscle cells	Cell_type == Stromal cells & Cell_subtype == Smooth muscle cells	25	168574	True	False
+KUL21-B::Cell_subtype::Stalk-like ECs	KUL3	KUL21-B	KUL21	Border	Cell_subtype	Stromal cells	Stalk-like ECs	Cell_type == Stromal cells & Cell_subtype == Stalk-like ECs	6	53187	False	False
+KUL21-B::Cell_subtype::Stromal 1	KUL3	KUL21-B	KUL21	Border	Cell_subtype	Stromal cells	Stromal 1	Cell_type == Stromal cells & Cell_subtype == Stromal 1	25	248924	True	False
+KUL21-B::Cell_subtype::Stromal 3	KUL3	KUL21-B	KUL21	Border	Cell_subtype	Stromal cells	Stromal 3	Cell_type == Stromal cells & Cell_subtype == Stromal 3	110	1845325	True	True
+KUL21-B::Cell_subtype::Tip-like ECs	KUL3	KUL21-B	KUL21	Border	Cell_subtype	Stromal cells	Tip-like ECs	Cell_type == Stromal cells & Cell_subtype == Tip-like ECs	45	282849	True	False
+KUL21-B::Cell_subtype::CD4+ T cells	KUL3	KUL21-B	KUL21	Border	Cell_subtype	T cells	CD4+ T cells	Cell_type == T cells & Cell_subtype == CD4+ T cells	156	339009	True	True
+KUL21-B::Cell_subtype::CD8+ T cells	KUL3	KUL21-B	KUL21	Border	Cell_subtype	T cells	CD8+ T cells	Cell_type == T cells & Cell_subtype == CD8+ T cells	22	40336	True	False
+KUL21-B::Cell_subtype::NK cells	KUL3	KUL21-B	KUL21	Border	Cell_subtype	T cells	NK cells	Cell_type == T cells & Cell_subtype == NK cells	7	12482	False	False
+KUL21-B::Cell_subtype::Regulatory T cells	KUL3	KUL21-B	KUL21	Border	Cell_subtype	T cells	Regulatory T cells	Cell_type == T cells & Cell_subtype == Regulatory T cells	21	54328	True	False
+KUL21-B::Cell_subtype::T helper 17 cells	KUL3	KUL21-B	KUL21	Border	Cell_subtype	T cells	T helper 17 cells	Cell_type == T cells & Cell_subtype == T helper 17 cells	4	11491	False	False
+KUL21-B::Cell_subtype::Unknown	KUL3	KUL21-B	KUL21	Border	Cell_subtype	T cells	Unknown	Cell_type == T cells & Cell_subtype == Unknown	9	27243	False	False
+KUL21-B::Cell_subtype::gamma delta T cells	KUL3	KUL21-B	KUL21	Border	Cell_subtype	T cells	gamma delta T cells	Cell_type == T cells & Cell_subtype == gamma delta T cells	2	3885	False	False
+KUL21-B::pooled::Stromal_1_2_3	KUL3	KUL21-B	KUL21	Border	pooled	Stromal cells	Stromal_1_2_3	Cell_subtype in ['Stromal 1', 'Stromal 2', 'Stromal 3']	135	2094249	True	True
+KUL21-B::pooled::T_cells_minus_Tregs	KUL3	KUL21-B	KUL21	Border	pooled	T cells	T_cells_minus_Tregs	Cell_type == T cells & Cell_subtype != Regulatory T cells	200	434446	True	True
+KUL21-B::pooled::SPP1+	KUL3	KUL21-B	KUL21	Border	pooled	Myeloids	SPP1+	Cell_subtype in ['SPP1+A', 'SPP1+B']	108	506136	True	True
+KUL21-N::all::ALL	KUL3	KUL21-N	KUL21	Normal	all	ALL	ALL	all cells of the sample	1340	7727077	True	True
+KUL21-N::Cell_type::B cells	KUL3	KUL21-N	KUL21	Normal	Cell_type	B cells	B cells	Cell_type == B cells	329	4002351	True	True
+KUL21-N::Cell_type::Epithelial cells	KUL3	KUL21-N	KUL21	Normal	Cell_type	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells	249	1609372	True	True
+KUL21-N::Cell_type::Mast cells	KUL3	KUL21-N	KUL21	Normal	Cell_type	Mast cells	Mast cells	Cell_type == Mast cells	2	7224	False	False
+KUL21-N::Cell_type::Myeloids	KUL3	KUL21-N	KUL21	Normal	Cell_type	Myeloids	Myeloids	Cell_type == Myeloids	93	412971	True	True
+KUL21-N::Cell_type::Stromal cells	KUL3	KUL21-N	KUL21	Normal	Cell_type	Stromal cells	Stromal cells	Cell_type == Stromal cells	160	546911	True	True
+KUL21-N::Cell_type::T cells	KUL3	KUL21-N	KUL21	Normal	Cell_type	T cells	T cells	Cell_type == T cells	507	1148248	True	True
+KUL21-N::Cell_subtype::CD19+CD20+ B	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	B cells	CD19+CD20+ B	Cell_type == B cells & Cell_subtype == CD19+CD20+ B	71	177322	True	True
+KUL21-N::Cell_subtype::IgA+ Plasma	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	B cells	IgA+ Plasma	Cell_type == B cells & Cell_subtype == IgA+ Plasma	229	3736731	True	True
+KUL21-N::Cell_subtype::IgG+ Plasma	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	B cells	IgG+ Plasma	Cell_type == B cells & Cell_subtype == IgG+ Plasma	1	9653	False	False
+KUL21-N::Cell_subtype::Unspecified Plasma	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	B cells	Unspecified Plasma	Cell_type == B cells & Cell_subtype == Unspecified Plasma	28	78645	True	False
+KUL21-N::Cell_subtype::BEST4+ Enterocytes	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	Epithelial cells	BEST4+ Enterocytes	Cell_type == Epithelial cells & Cell_subtype == BEST4+ Enterocytes	5	54046	False	False
+KUL21-N::Cell_subtype::Goblet cells	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	Epithelial cells	Goblet cells	Cell_type == Epithelial cells & Cell_subtype == Goblet cells	45	243793	True	False
+KUL21-N::Cell_subtype::Intermediate	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	Epithelial cells	Intermediate	Cell_type == Epithelial cells & Cell_subtype == Intermediate	98	192455	True	True
+KUL21-N::Cell_subtype::Mature Enterocytes	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	Epithelial cells	Mature Enterocytes	Cell_type == Epithelial cells & Cell_subtype == Mature Enterocytes	37	162905	True	False
+KUL21-N::Cell_subtype::Stem-like/TA	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	Epithelial cells	Stem-like/TA	Cell_type == Epithelial cells & Cell_subtype == Stem-like/TA	61	949645	True	True
+KUL21-N::Cell_subtype::Tuft cells	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	Epithelial cells	Tuft cells	Cell_type == Epithelial cells & Cell_subtype == Tuft cells	3	6528	False	False
+KUL21-N::Cell_subtype::Mast cells	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	Mast cells	Mast cells	Cell_type == Mast cells & Cell_subtype == Mast cells	2	7224	False	False
+KUL21-N::Cell_subtype::Anti-inflammatory	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	Myeloids	Anti-inflammatory	Cell_type == Myeloids & Cell_subtype == Anti-inflammatory	37	154897	True	False
+KUL21-N::Cell_subtype::Pro-inflammatory	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	Myeloids	Pro-inflammatory	Cell_type == Myeloids & Cell_subtype == Pro-inflammatory	31	99035	True	False
+KUL21-N::Cell_subtype::Proliferating	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	Myeloids	Proliferating	Cell_type == Myeloids & Cell_subtype == Proliferating	2	29244	False	False
+KUL21-N::Cell_subtype::Unknown	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	Myeloids	Unknown	Cell_type == Myeloids & Cell_subtype == Unknown	8	11458	False	False
+KUL21-N::Cell_subtype::cDC	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	Myeloids	cDC	Cell_type == Myeloids & Cell_subtype == cDC	15	118337	False	False
+KUL21-N::Cell_subtype::Enteric glial cells	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	Stromal cells	Enteric glial cells	Cell_type == Stromal cells & Cell_subtype == Enteric glial cells	5	7885	False	False
+KUL21-N::Cell_subtype::Lymphatic ECs	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	Stromal cells	Lymphatic ECs	Cell_type == Stromal cells & Cell_subtype == Lymphatic ECs	2	4225	False	False
+KUL21-N::Cell_subtype::Myofibroblasts	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	Stromal cells	Myofibroblasts	Cell_type == Stromal cells & Cell_subtype == Myofibroblasts	3	3518	False	False
+KUL21-N::Cell_subtype::Pericytes	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	Stromal cells	Pericytes	Cell_type == Stromal cells & Cell_subtype == Pericytes	7	12702	False	False
+KUL21-N::Cell_subtype::Smooth muscle cells	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	Stromal cells	Smooth muscle cells	Cell_type == Stromal cells & Cell_subtype == Smooth muscle cells	13	37249	False	False
+KUL21-N::Cell_subtype::Stalk-like ECs	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	Stromal cells	Stalk-like ECs	Cell_type == Stromal cells & Cell_subtype == Stalk-like ECs	3	11228	False	False
+KUL21-N::Cell_subtype::Stromal 1	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	Stromal cells	Stromal 1	Cell_type == Stromal cells & Cell_subtype == Stromal 1	18	38391	False	False
+KUL21-N::Cell_subtype::Stromal 2	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	Stromal cells	Stromal 2	Cell_type == Stromal cells & Cell_subtype == Stromal 2	9	22574	False	False
+KUL21-N::Cell_subtype::Stromal 3	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	Stromal cells	Stromal 3	Cell_type == Stromal cells & Cell_subtype == Stromal 3	93	390587	True	True
+KUL21-N::Cell_subtype::Tip-like ECs	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	Stromal cells	Tip-like ECs	Cell_type == Stromal cells & Cell_subtype == Tip-like ECs	7	18552	False	False
+KUL21-N::Cell_subtype::CD4+ T cells	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	T cells	CD4+ T cells	Cell_type == T cells & Cell_subtype == CD4+ T cells	301	669482	True	True
+KUL21-N::Cell_subtype::CD8+ T cells	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	T cells	CD8+ T cells	Cell_type == T cells & Cell_subtype == CD8+ T cells	95	198217	True	True
+KUL21-N::Cell_subtype::NK cells	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	T cells	NK cells	Cell_type == T cells & Cell_subtype == NK cells	17	37513	False	False
+KUL21-N::Cell_subtype::Regulatory T cells	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	T cells	Regulatory T cells	Cell_type == T cells & Cell_subtype == Regulatory T cells	4	10795	False	False
+KUL21-N::Cell_subtype::T follicular helper cells	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	T cells	T follicular helper cells	Cell_type == T cells & Cell_subtype == T follicular helper cells	9	24513	False	False
+KUL21-N::Cell_subtype::T helper 17 cells	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	T cells	T helper 17 cells	Cell_type == T cells & Cell_subtype == T helper 17 cells	7	18248	False	False
+KUL21-N::Cell_subtype::gamma delta T cells	KUL3	KUL21-N	KUL21	Normal	Cell_subtype	T cells	gamma delta T cells	Cell_type == T cells & Cell_subtype == gamma delta T cells	74	189480	True	True
+KUL21-N::pooled::Stromal_1_2_3	KUL3	KUL21-N	KUL21	Normal	pooled	Stromal cells	Stromal_1_2_3	Cell_subtype in ['Stromal 1', 'Stromal 2', 'Stromal 3']	120	451552	True	True
+KUL21-N::pooled::T_cells_minus_Tregs	KUL3	KUL21-N	KUL21	Normal	pooled	T cells	T_cells_minus_Tregs	Cell_type == T cells & Cell_subtype != Regulatory T cells	503	1137453	True	True
+KUL21-T::all::ALL	KUL3	KUL21-T	KUL21	Tumor	all	ALL	ALL	all cells of the sample	2149	19585546	True	True
+KUL21-T::Cell_type::B cells	KUL3	KUL21-T	KUL21	Tumor	Cell_type	B cells	B cells	Cell_type == B cells	104	1216276	True	True
+KUL21-T::Cell_type::Epithelial cells	KUL3	KUL21-T	KUL21	Tumor	Cell_type	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells	759	7780310	True	True
+KUL21-T::Cell_type::Mast cells	KUL3	KUL21-T	KUL21	Tumor	Cell_type	Mast cells	Mast cells	Cell_type == Mast cells	27	98453	True	False
+KUL21-T::Cell_type::Myeloids	KUL3	KUL21-T	KUL21	Tumor	Cell_type	Myeloids	Myeloids	Cell_type == Myeloids	244	1081062	True	True
+KUL21-T::Cell_type::Stromal cells	KUL3	KUL21-T	KUL21	Tumor	Cell_type	Stromal cells	Stromal cells	Cell_type == Stromal cells	789	8907259	True	True
+KUL21-T::Cell_type::T cells	KUL3	KUL21-T	KUL21	Tumor	Cell_type	T cells	T cells	Cell_type == T cells	226	502186	True	True
+KUL21-T::Cell_subtype::CD19+CD20+ B	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	B cells	CD19+CD20+ B	Cell_type == B cells & Cell_subtype == CD19+CD20+ B	18	44362	False	False
+KUL21-T::Cell_subtype::IgG+ Plasma	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	B cells	IgG+ Plasma	Cell_type == B cells & Cell_subtype == IgG+ Plasma	76	1142304	True	True
+KUL21-T::Cell_subtype::Unknown	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	B cells	Unknown	Cell_type == B cells & Cell_subtype == Unknown	1	4117	False	False
+KUL21-T::Cell_subtype::Unspecified Plasma	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	B cells	Unspecified Plasma	Cell_type == B cells & Cell_subtype == Unspecified Plasma	9	25493	False	False
+KUL21-T::Cell_subtype::CMS1	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	Epithelial cells	CMS1	Cell_type == Epithelial cells & Cell_subtype == CMS1	458	4683014	True	True
+KUL21-T::Cell_subtype::CMS2	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	Epithelial cells	CMS2	Cell_type == Epithelial cells & Cell_subtype == CMS2	7	15288	False	False
+KUL21-T::Cell_subtype::CMS3	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	Epithelial cells	CMS3	Cell_type == Epithelial cells & Cell_subtype == CMS3	273	3030412	True	True
+KUL21-T::Cell_subtype::CMS4	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	Epithelial cells	CMS4	Cell_type == Epithelial cells & Cell_subtype == CMS4	21	51596	True	False
+KUL21-T::Cell_subtype::Mast cells	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	Mast cells	Mast cells	Cell_type == Mast cells & Cell_subtype == Mast cells	27	98453	True	False
+KUL21-T::Cell_subtype::Anti-inflammatory	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	Myeloids	Anti-inflammatory	Cell_type == Myeloids & Cell_subtype == Anti-inflammatory	34	125207	True	False
+KUL21-T::Cell_subtype::Pro-inflammatory	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	Myeloids	Pro-inflammatory	Cell_type == Myeloids & Cell_subtype == Pro-inflammatory	86	256002	True	True
+KUL21-T::Cell_subtype::Proliferating	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	Myeloids	Proliferating	Cell_type == Myeloids & Cell_subtype == Proliferating	19	228253	False	False
+KUL21-T::Cell_subtype::SPP1+A	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	Myeloids	SPP1+A	Cell_type == Myeloids & Cell_subtype == SPP1+A	1	1322	False	False
+KUL21-T::Cell_subtype::SPP1+B	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	Myeloids	SPP1+B	Cell_type == Myeloids & Cell_subtype == SPP1+B	88	393695	True	True
+KUL21-T::Cell_subtype::Unknown	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	Myeloids	Unknown	Cell_type == Myeloids & Cell_subtype == Unknown	6	7870	False	False
+KUL21-T::Cell_subtype::cDC	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	Myeloids	cDC	Cell_type == Myeloids & Cell_subtype == cDC	10	68713	False	False
+KUL21-T::Cell_subtype::Lymphatic ECs	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	Stromal cells	Lymphatic ECs	Cell_type == Stromal cells & Cell_subtype == Lymphatic ECs	5	32980	False	False
+KUL21-T::Cell_subtype::Myofibroblasts	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	Stromal cells	Myofibroblasts	Cell_type == Stromal cells & Cell_subtype == Myofibroblasts	418	4477162	True	True
+KUL21-T::Cell_subtype::Pericytes	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	Stromal cells	Pericytes	Cell_type == Stromal cells & Cell_subtype == Pericytes	51	570973	True	True
+KUL21-T::Cell_subtype::Smooth muscle cells	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	Stromal cells	Smooth muscle cells	Cell_type == Stromal cells & Cell_subtype == Smooth muscle cells	26	159472	True	False
+KUL21-T::Cell_subtype::Stalk-like ECs	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	Stromal cells	Stalk-like ECs	Cell_type == Stromal cells & Cell_subtype == Stalk-like ECs	38	304010	True	False
+KUL21-T::Cell_subtype::Stromal 1	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	Stromal cells	Stromal 1	Cell_type == Stromal cells & Cell_subtype == Stromal 1	47	497139	True	False
+KUL21-T::Cell_subtype::Stromal 3	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	Stromal cells	Stromal 3	Cell_type == Stromal cells & Cell_subtype == Stromal 3	148	2440729	True	True
+KUL21-T::Cell_subtype::Tip-like ECs	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	Stromal cells	Tip-like ECs	Cell_type == Stromal cells & Cell_subtype == Tip-like ECs	56	424794	True	True
+KUL21-T::Cell_subtype::CD4+ T cells	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	T cells	CD4+ T cells	Cell_type == T cells & Cell_subtype == CD4+ T cells	156	345872	True	True
+KUL21-T::Cell_subtype::CD8+ T cells	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	T cells	CD8+ T cells	Cell_type == T cells & Cell_subtype == CD8+ T cells	23	33356	True	False
+KUL21-T::Cell_subtype::NK cells	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	T cells	NK cells	Cell_type == T cells & Cell_subtype == NK cells	13	22000	False	False
+KUL21-T::Cell_subtype::Regulatory T cells	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	T cells	Regulatory T cells	Cell_type == T cells & Cell_subtype == Regulatory T cells	25	77801	True	False
+KUL21-T::Cell_subtype::T follicular helper cells	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	T cells	T follicular helper cells	Cell_type == T cells & Cell_subtype == T follicular helper cells	2	4747	False	False
+KUL21-T::Cell_subtype::Unknown	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	T cells	Unknown	Cell_type == T cells & Cell_subtype == Unknown	5	15432	False	False
+KUL21-T::Cell_subtype::gamma delta T cells	KUL3	KUL21-T	KUL21	Tumor	Cell_subtype	T cells	gamma delta T cells	Cell_type == T cells & Cell_subtype == gamma delta T cells	2	2978	False	False
+KUL21-T::pooled::Stromal_1_2_3	KUL3	KUL21-T	KUL21	Tumor	pooled	Stromal cells	Stromal_1_2_3	Cell_subtype in ['Stromal 1', 'Stromal 2', 'Stromal 3']	195	2937868	True	True
+KUL21-T::pooled::T_cells_minus_Tregs	KUL3	KUL21-T	KUL21	Tumor	pooled	T cells	T_cells_minus_Tregs	Cell_type == T cells & Cell_subtype != Regulatory T cells	201	424385	True	True
+KUL21-T::pooled::SPP1+	KUL3	KUL21-T	KUL21	Tumor	pooled	Myeloids	SPP1+	Cell_subtype in ['SPP1+A', 'SPP1+B']	89	395017	True	True
+KUL28-B::all::ALL	KUL3	KUL28-B	KUL28	Border	all	ALL	ALL	all cells of the sample	406	2296398	True	True
+KUL28-B::Cell_type::B cells	KUL3	KUL28-B	KUL28	Border	Cell_type	B cells	B cells	Cell_type == B cells	121	970404	True	True
+KUL28-B::Cell_type::Epithelial cells	KUL3	KUL28-B	KUL28	Border	Cell_type	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells	17	206306	False	False
+KUL28-B::Cell_type::Mast cells	KUL3	KUL28-B	KUL28	Border	Cell_type	Mast cells	Mast cells	Cell_type == Mast cells	12	31342	False	False
+KUL28-B::Cell_type::Myeloids	KUL3	KUL28-B	KUL28	Border	Cell_type	Myeloids	Myeloids	Cell_type == Myeloids	34	146427	True	False
+KUL28-B::Cell_type::Stromal cells	KUL3	KUL28-B	KUL28	Border	Cell_type	Stromal cells	Stromal cells	Cell_type == Stromal cells	203	905750	True	True
+KUL28-B::Cell_type::T cells	KUL3	KUL28-B	KUL28	Border	Cell_type	T cells	T cells	Cell_type == T cells	19	36169	False	False
+KUL28-B::Cell_subtype::CD19+CD20+ B	KUL3	KUL28-B	KUL28	Border	Cell_subtype	B cells	CD19+CD20+ B	Cell_type == B cells & Cell_subtype == CD19+CD20+ B	2	5571	False	False
+KUL28-B::Cell_subtype::IgA+ Plasma	KUL3	KUL28-B	KUL28	Border	Cell_subtype	B cells	IgA+ Plasma	Cell_type == B cells & Cell_subtype == IgA+ Plasma	116	927591	True	True
+KUL28-B::Cell_subtype::IgG+ Plasma	KUL3	KUL28-B	KUL28	Border	Cell_subtype	B cells	IgG+ Plasma	Cell_type == B cells & Cell_subtype == IgG+ Plasma	1	6934	False	False
+KUL28-B::Cell_subtype::Unspecified Plasma	KUL3	KUL28-B	KUL28	Border	Cell_subtype	B cells	Unspecified Plasma	Cell_type == B cells & Cell_subtype == Unspecified Plasma	2	30308	False	False
+KUL28-B::Cell_subtype::Epithelial cells	KUL3	KUL28-B	KUL28	Border	Cell_subtype	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells & Cell_subtype == Epithelial cells	17	206306	False	False
+KUL28-B::Cell_subtype::Mast cells	KUL3	KUL28-B	KUL28	Border	Cell_subtype	Mast cells	Mast cells	Cell_type == Mast cells & Cell_subtype == Mast cells	12	31342	False	False
+KUL28-B::Cell_subtype::Anti-inflammatory	KUL3	KUL28-B	KUL28	Border	Cell_subtype	Myeloids	Anti-inflammatory	Cell_type == Myeloids & Cell_subtype == Anti-inflammatory	5	14475	False	False
+KUL28-B::Cell_subtype::Pro-inflammatory	KUL3	KUL28-B	KUL28	Border	Cell_subtype	Myeloids	Pro-inflammatory	Cell_type == Myeloids & Cell_subtype == Pro-inflammatory	10	20960	False	False
+KUL28-B::Cell_subtype::Proliferating	KUL3	KUL28-B	KUL28	Border	Cell_subtype	Myeloids	Proliferating	Cell_type == Myeloids & Cell_subtype == Proliferating	11	66932	False	False
+KUL28-B::Cell_subtype::SPP1+B	KUL3	KUL28-B	KUL28	Border	Cell_subtype	Myeloids	SPP1+B	Cell_type == Myeloids & Cell_subtype == SPP1+B	8	44060	False	False
+KUL28-B::Cell_subtype::Enteric glial cells	KUL3	KUL28-B	KUL28	Border	Cell_subtype	Stromal cells	Enteric glial cells	Cell_type == Stromal cells & Cell_subtype == Enteric glial cells	3	7042	False	False
+KUL28-B::Cell_subtype::Myofibroblasts	KUL3	KUL28-B	KUL28	Border	Cell_subtype	Stromal cells	Myofibroblasts	Cell_type == Stromal cells & Cell_subtype == Myofibroblasts	37	206116	True	False
+KUL28-B::Cell_subtype::Pericytes	KUL3	KUL28-B	KUL28	Border	Cell_subtype	Stromal cells	Pericytes	Cell_type == Stromal cells & Cell_subtype == Pericytes	53	226935	True	True
+KUL28-B::Cell_subtype::Smooth muscle cells	KUL3	KUL28-B	KUL28	Border	Cell_subtype	Stromal cells	Smooth muscle cells	Cell_type == Stromal cells & Cell_subtype == Smooth muscle cells	2	2249	False	False
+KUL28-B::Cell_subtype::Stalk-like ECs	KUL3	KUL28-B	KUL28	Border	Cell_subtype	Stromal cells	Stalk-like ECs	Cell_type == Stromal cells & Cell_subtype == Stalk-like ECs	12	42365	False	False
+KUL28-B::Cell_subtype::Stromal 1	KUL3	KUL28-B	KUL28	Border	Cell_subtype	Stromal cells	Stromal 1	Cell_type == Stromal cells & Cell_subtype == Stromal 1	19	106874	False	False
+KUL28-B::Cell_subtype::Stromal 2	KUL3	KUL28-B	KUL28	Border	Cell_subtype	Stromal cells	Stromal 2	Cell_type == Stromal cells & Cell_subtype == Stromal 2	5	21967	False	False
+KUL28-B::Cell_subtype::Stromal 3	KUL3	KUL28-B	KUL28	Border	Cell_subtype	Stromal cells	Stromal 3	Cell_type == Stromal cells & Cell_subtype == Stromal 3	14	86327	False	False
+KUL28-B::Cell_subtype::Tip-like ECs	KUL3	KUL28-B	KUL28	Border	Cell_subtype	Stromal cells	Tip-like ECs	Cell_type == Stromal cells & Cell_subtype == Tip-like ECs	58	205875	True	True
+KUL28-B::Cell_subtype::CD4+ T cells	KUL3	KUL28-B	KUL28	Border	Cell_subtype	T cells	CD4+ T cells	Cell_type == T cells & Cell_subtype == CD4+ T cells	10	21219	False	False
+KUL28-B::Cell_subtype::CD8+ T cells	KUL3	KUL28-B	KUL28	Border	Cell_subtype	T cells	CD8+ T cells	Cell_type == T cells & Cell_subtype == CD8+ T cells	3	4116	False	False
+KUL28-B::Cell_subtype::Regulatory T cells	KUL3	KUL28-B	KUL28	Border	Cell_subtype	T cells	Regulatory T cells	Cell_type == T cells & Cell_subtype == Regulatory T cells	1	1814	False	False
+KUL28-B::Cell_subtype::gamma delta T cells	KUL3	KUL28-B	KUL28	Border	Cell_subtype	T cells	gamma delta T cells	Cell_type == T cells & Cell_subtype == gamma delta T cells	5	9020	False	False
+KUL28-B::pooled::Stromal_1_2_3	KUL3	KUL28-B	KUL28	Border	pooled	Stromal cells	Stromal_1_2_3	Cell_subtype in ['Stromal 1', 'Stromal 2', 'Stromal 3']	38	215168	True	False
+KUL28-B::pooled::T_cells_minus_Tregs	KUL3	KUL28-B	KUL28	Border	pooled	T cells	T_cells_minus_Tregs	Cell_type == T cells & Cell_subtype != Regulatory T cells	18	34355	False	False
+KUL28-B::pooled::SPP1+	KUL3	KUL28-B	KUL28	Border	pooled	Myeloids	SPP1+	Cell_subtype in ['SPP1+A', 'SPP1+B']	8	44060	False	False
+KUL28-N::all::ALL	KUL3	KUL28-N	KUL28	Normal	all	ALL	ALL	all cells of the sample	908	3890311	True	True
+KUL28-N::Cell_type::B cells	KUL3	KUL28-N	KUL28	Normal	Cell_type	B cells	B cells	Cell_type == B cells	271	2114592	True	True
+KUL28-N::Cell_type::Epithelial cells	KUL3	KUL28-N	KUL28	Normal	Cell_type	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells	20	98026	True	False
+KUL28-N::Cell_type::Mast cells	KUL3	KUL28-N	KUL28	Normal	Cell_type	Mast cells	Mast cells	Cell_type == Mast cells	19	46150	False	False
+KUL28-N::Cell_type::Myeloids	KUL3	KUL28-N	KUL28	Normal	Cell_type	Myeloids	Myeloids	Cell_type == Myeloids	16	79470	False	False
+KUL28-N::Cell_type::Stromal cells	KUL3	KUL28-N	KUL28	Normal	Cell_type	Stromal cells	Stromal cells	Cell_type == Stromal cells	458	1295363	True	True
+KUL28-N::Cell_type::T cells	KUL3	KUL28-N	KUL28	Normal	Cell_type	T cells	T cells	Cell_type == T cells	124	256710	True	True
+KUL28-N::Cell_subtype::CD19+CD20+ B	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	B cells	CD19+CD20+ B	Cell_type == B cells & Cell_subtype == CD19+CD20+ B	77	221576	True	True
+KUL28-N::Cell_subtype::IgA+ Plasma	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	B cells	IgA+ Plasma	Cell_type == B cells & Cell_subtype == IgA+ Plasma	190	1871595	True	True
+KUL28-N::Cell_subtype::Unspecified Plasma	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	B cells	Unspecified Plasma	Cell_type == B cells & Cell_subtype == Unspecified Plasma	4	21421	False	False
+KUL28-N::Cell_subtype::BEST4+ Enterocytes	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	Epithelial cells	BEST4+ Enterocytes	Cell_type == Epithelial cells & Cell_subtype == BEST4+ Enterocytes	2	18669	False	False
+KUL28-N::Cell_subtype::Goblet cells	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	Epithelial cells	Goblet cells	Cell_type == Epithelial cells & Cell_subtype == Goblet cells	1	6569	False	False
+KUL28-N::Cell_subtype::Intermediate	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	Epithelial cells	Intermediate	Cell_type == Epithelial cells & Cell_subtype == Intermediate	13	16405	False	False
+KUL28-N::Cell_subtype::Stem-like/TA	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	Epithelial cells	Stem-like/TA	Cell_type == Epithelial cells & Cell_subtype == Stem-like/TA	4	56383	False	False
+KUL28-N::Cell_subtype::Mast cells	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	Mast cells	Mast cells	Cell_type == Mast cells & Cell_subtype == Mast cells	19	46150	False	False
+KUL28-N::Cell_subtype::Anti-inflammatory	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	Myeloids	Anti-inflammatory	Cell_type == Myeloids & Cell_subtype == Anti-inflammatory	6	11337	False	False
+KUL28-N::Cell_subtype::Pro-inflammatory	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	Myeloids	Pro-inflammatory	Cell_type == Myeloids & Cell_subtype == Pro-inflammatory	4	16244	False	False
+KUL28-N::Cell_subtype::Proliferating	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	Myeloids	Proliferating	Cell_type == Myeloids & Cell_subtype == Proliferating	3	38096	False	False
+KUL28-N::Cell_subtype::Unknown	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	Myeloids	Unknown	Cell_type == Myeloids & Cell_subtype == Unknown	1	1069	False	False
+KUL28-N::Cell_subtype::cDC	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	Myeloids	cDC	Cell_type == Myeloids & Cell_subtype == cDC	2	12724	False	False
+KUL28-N::Cell_subtype::Enteric glial cells	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	Stromal cells	Enteric glial cells	Cell_type == Stromal cells & Cell_subtype == Enteric glial cells	78	136867	True	True
+KUL28-N::Cell_subtype::Lymphatic ECs	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	Stromal cells	Lymphatic ECs	Cell_type == Stromal cells & Cell_subtype == Lymphatic ECs	10	28056	False	False
+KUL28-N::Cell_subtype::Pericytes	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	Stromal cells	Pericytes	Cell_type == Stromal cells & Cell_subtype == Pericytes	15	27256	False	False
+KUL28-N::Cell_subtype::Smooth muscle cells	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	Stromal cells	Smooth muscle cells	Cell_type == Stromal cells & Cell_subtype == Smooth muscle cells	26	73124	True	False
+KUL28-N::Cell_subtype::Stalk-like ECs	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	Stromal cells	Stalk-like ECs	Cell_type == Stromal cells & Cell_subtype == Stalk-like ECs	19	90374	False	False
+KUL28-N::Cell_subtype::Stromal 1	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	Stromal cells	Stromal 1	Cell_type == Stromal cells & Cell_subtype == Stromal 1	94	291172	True	True
+KUL28-N::Cell_subtype::Stromal 2	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	Stromal cells	Stromal 2	Cell_type == Stromal cells & Cell_subtype == Stromal 2	9	19398	False	False
+KUL28-N::Cell_subtype::Stromal 3	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	Stromal cells	Stromal 3	Cell_type == Stromal cells & Cell_subtype == Stromal 3	181	536973	True	True
+KUL28-N::Cell_subtype::Tip-like ECs	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	Stromal cells	Tip-like ECs	Cell_type == Stromal cells & Cell_subtype == Tip-like ECs	26	92143	True	False
+KUL28-N::Cell_subtype::CD4+ T cells	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	T cells	CD4+ T cells	Cell_type == T cells & Cell_subtype == CD4+ T cells	31	60996	True	False
+KUL28-N::Cell_subtype::CD8+ T cells	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	T cells	CD8+ T cells	Cell_type == T cells & Cell_subtype == CD8+ T cells	48	95871	True	False
+KUL28-N::Cell_subtype::NK cells	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	T cells	NK cells	Cell_type == T cells & Cell_subtype == NK cells	8	16025	False	False
+KUL28-N::Cell_subtype::Regulatory T cells	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	T cells	Regulatory T cells	Cell_type == T cells & Cell_subtype == Regulatory T cells	3	4252	False	False
+KUL28-N::Cell_subtype::T follicular helper cells	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	T cells	T follicular helper cells	Cell_type == T cells & Cell_subtype == T follicular helper cells	1	1562	False	False
+KUL28-N::Cell_subtype::gamma delta T cells	KUL3	KUL28-N	KUL28	Normal	Cell_subtype	T cells	gamma delta T cells	Cell_type == T cells & Cell_subtype == gamma delta T cells	33	78004	True	False
+KUL28-N::pooled::Stromal_1_2_3	KUL3	KUL28-N	KUL28	Normal	pooled	Stromal cells	Stromal_1_2_3	Cell_subtype in ['Stromal 1', 'Stromal 2', 'Stromal 3']	284	847543	True	True
+KUL28-N::pooled::T_cells_minus_Tregs	KUL3	KUL28-N	KUL28	Normal	pooled	T cells	T_cells_minus_Tregs	Cell_type == T cells & Cell_subtype != Regulatory T cells	121	252458	True	True
+KUL28-T::all::ALL	KUL3	KUL28-T	KUL28	Tumor	all	ALL	ALL	all cells of the sample	428	2045750	True	True
+KUL28-T::Cell_type::B cells	KUL3	KUL28-T	KUL28	Tumor	Cell_type	B cells	B cells	Cell_type == B cells	4	8555	False	False
+KUL28-T::Cell_type::Epithelial cells	KUL3	KUL28-T	KUL28	Tumor	Cell_type	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells	40	534453	True	False
+KUL28-T::Cell_type::Mast cells	KUL3	KUL28-T	KUL28	Tumor	Cell_type	Mast cells	Mast cells	Cell_type == Mast cells	10	16739	False	False
+KUL28-T::Cell_type::Myeloids	KUL3	KUL28-T	KUL28	Tumor	Cell_type	Myeloids	Myeloids	Cell_type == Myeloids	59	205829	True	True
+KUL28-T::Cell_type::Stromal cells	KUL3	KUL28-T	KUL28	Tumor	Cell_type	Stromal cells	Stromal cells	Cell_type == Stromal cells	248	1184264	True	True
+KUL28-T::Cell_type::T cells	KUL3	KUL28-T	KUL28	Tumor	Cell_type	T cells	T cells	Cell_type == T cells	67	95910	True	True
+KUL28-T::Cell_subtype::CD19+CD20+ B	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	B cells	CD19+CD20+ B	Cell_type == B cells & Cell_subtype == CD19+CD20+ B	3	5665	False	False
+KUL28-T::Cell_subtype::Unknown	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	B cells	Unknown	Cell_type == B cells & Cell_subtype == Unknown	1	2890	False	False
+KUL28-T::Cell_subtype::CMS2	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	Epithelial cells	CMS2	Cell_type == Epithelial cells & Cell_subtype == CMS2	39	533298	True	False
+KUL28-T::Cell_subtype::CMS3	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	Epithelial cells	CMS3	Cell_type == Epithelial cells & Cell_subtype == CMS3	1	1155	False	False
+KUL28-T::Cell_subtype::Mast cells	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	Mast cells	Mast cells	Cell_type == Mast cells & Cell_subtype == Mast cells	10	16739	False	False
+KUL28-T::Cell_subtype::Anti-inflammatory	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	Myeloids	Anti-inflammatory	Cell_type == Myeloids & Cell_subtype == Anti-inflammatory	11	32507	False	False
+KUL28-T::Cell_subtype::Pro-inflammatory	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	Myeloids	Pro-inflammatory	Cell_type == Myeloids & Cell_subtype == Pro-inflammatory	14	39606	False	False
+KUL28-T::Cell_subtype::Proliferating	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	Myeloids	Proliferating	Cell_type == Myeloids & Cell_subtype == Proliferating	3	15630	False	False
+KUL28-T::Cell_subtype::SPP1+A	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	Myeloids	SPP1+A	Cell_type == Myeloids & Cell_subtype == SPP1+A	11	22705	False	False
+KUL28-T::Cell_subtype::SPP1+B	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	Myeloids	SPP1+B	Cell_type == Myeloids & Cell_subtype == SPP1+B	12	68153	False	False
+KUL28-T::Cell_subtype::Unknown	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	Myeloids	Unknown	Cell_type == Myeloids & Cell_subtype == Unknown	5	11834	False	False
+KUL28-T::Cell_subtype::cDC	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	Myeloids	cDC	Cell_type == Myeloids & Cell_subtype == cDC	3	15394	False	False
+KUL28-T::Cell_subtype::Enteric glial cells	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	Stromal cells	Enteric glial cells	Cell_type == Stromal cells & Cell_subtype == Enteric glial cells	14	26966	False	False
+KUL28-T::Cell_subtype::Lymphatic ECs	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	Stromal cells	Lymphatic ECs	Cell_type == Stromal cells & Cell_subtype == Lymphatic ECs	10	21843	False	False
+KUL28-T::Cell_subtype::Myofibroblasts	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	Stromal cells	Myofibroblasts	Cell_type == Stromal cells & Cell_subtype == Myofibroblasts	10	56024	False	False
+KUL28-T::Cell_subtype::Pericytes	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	Stromal cells	Pericytes	Cell_type == Stromal cells & Cell_subtype == Pericytes	56	181615	True	True
+KUL28-T::Cell_subtype::Smooth muscle cells	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	Stromal cells	Smooth muscle cells	Cell_type == Stromal cells & Cell_subtype == Smooth muscle cells	8	22593	False	False
+KUL28-T::Cell_subtype::Stalk-like ECs	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	Stromal cells	Stalk-like ECs	Cell_type == Stromal cells & Cell_subtype == Stalk-like ECs	92	557735	True	True
+KUL28-T::Cell_subtype::Stromal 1	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	Stromal cells	Stromal 1	Cell_type == Stromal cells & Cell_subtype == Stromal 1	1	1832	False	False
+KUL28-T::Cell_subtype::Stromal 3	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	Stromal cells	Stromal 3	Cell_type == Stromal cells & Cell_subtype == Stromal 3	32	164089	True	False
+KUL28-T::Cell_subtype::Tip-like ECs	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	Stromal cells	Tip-like ECs	Cell_type == Stromal cells & Cell_subtype == Tip-like ECs	25	151567	True	False
+KUL28-T::Cell_subtype::CD4+ T cells	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	T cells	CD4+ T cells	Cell_type == T cells & Cell_subtype == CD4+ T cells	29	41746	True	False
+KUL28-T::Cell_subtype::CD8+ T cells	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	T cells	CD8+ T cells	Cell_type == T cells & Cell_subtype == CD8+ T cells	5	5381	False	False
+KUL28-T::Cell_subtype::NK cells	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	T cells	NK cells	Cell_type == T cells & Cell_subtype == NK cells	3	4599	False	False
+KUL28-T::Cell_subtype::Regulatory T cells	KUL3	KUL28-T	KUL28	Tumor	Cell_subtype	T cells	Regulatory T cells	Cell_type == T cells & Cell_subtype == Regulatory T cells	30	44184	True	False
+KUL28-T::pooled::Stromal_1_2_3	KUL3	KUL28-T	KUL28	Tumor	pooled	Stromal cells	Stromal_1_2_3	Cell_subtype in ['Stromal 1', 'Stromal 2', 'Stromal 3']	33	165921	True	False
+KUL28-T::pooled::T_cells_minus_Tregs	KUL3	KUL28-T	KUL28	Tumor	pooled	T cells	T_cells_minus_Tregs	Cell_type == T cells & Cell_subtype != Regulatory T cells	37	51726	True	False
+KUL28-T::pooled::SPP1+	KUL3	KUL28-T	KUL28	Tumor	pooled	Myeloids	SPP1+	Cell_subtype in ['SPP1+A', 'SPP1+B']	23	90858	True	False
+KUL30-B::all::ALL	KUL3	KUL30-B	KUL30	Border	all	ALL	ALL	all cells of the sample	766	6953957	True	True
+KUL30-B::Cell_type::B cells	KUL3	KUL30-B	KUL30	Border	Cell_type	B cells	B cells	Cell_type == B cells	258	2271732	True	True
+KUL30-B::Cell_type::Epithelial cells	KUL3	KUL30-B	KUL30	Border	Cell_type	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells	190	3110158	True	True
+KUL30-B::Cell_type::Mast cells	KUL3	KUL30-B	KUL30	Border	Cell_type	Mast cells	Mast cells	Cell_type == Mast cells	7	12853	False	False
+KUL30-B::Cell_type::Myeloids	KUL3	KUL30-B	KUL30	Border	Cell_type	Myeloids	Myeloids	Cell_type == Myeloids	76	334236	True	True
+KUL30-B::Cell_type::Stromal cells	KUL3	KUL30-B	KUL30	Border	Cell_type	Stromal cells	Stromal cells	Cell_type == Stromal cells	202	1161418	True	True
+KUL30-B::Cell_type::T cells	KUL3	KUL30-B	KUL30	Border	Cell_type	T cells	T cells	Cell_type == T cells	33	63560	True	False
+KUL30-B::Cell_subtype::CD19+CD20+ B	KUL3	KUL30-B	KUL30	Border	Cell_subtype	B cells	CD19+CD20+ B	Cell_type == B cells & Cell_subtype == CD19+CD20+ B	5	10225	False	False
+KUL30-B::Cell_subtype::IgA+ Plasma	KUL3	KUL30-B	KUL30	Border	Cell_subtype	B cells	IgA+ Plasma	Cell_type == B cells & Cell_subtype == IgA+ Plasma	248	2233911	True	True
+KUL30-B::Cell_subtype::IgG+ Plasma	KUL3	KUL30-B	KUL30	Border	Cell_subtype	B cells	IgG+ Plasma	Cell_type == B cells & Cell_subtype == IgG+ Plasma	2	17504	False	False
+KUL30-B::Cell_subtype::Unspecified Plasma	KUL3	KUL30-B	KUL30	Border	Cell_subtype	B cells	Unspecified Plasma	Cell_type == B cells & Cell_subtype == Unspecified Plasma	3	10092	False	False
+KUL30-B::Cell_subtype::Epithelial cells	KUL3	KUL30-B	KUL30	Border	Cell_subtype	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells & Cell_subtype == Epithelial cells	190	3110158	True	True
+KUL30-B::Cell_subtype::Mast cells	KUL3	KUL30-B	KUL30	Border	Cell_subtype	Mast cells	Mast cells	Cell_type == Mast cells & Cell_subtype == Mast cells	7	12853	False	False
+KUL30-B::Cell_subtype::Anti-inflammatory	KUL3	KUL30-B	KUL30	Border	Cell_subtype	Myeloids	Anti-inflammatory	Cell_type == Myeloids & Cell_subtype == Anti-inflammatory	8	15444	False	False
+KUL30-B::Cell_subtype::Pro-inflammatory	KUL3	KUL30-B	KUL30	Border	Cell_subtype	Myeloids	Pro-inflammatory	Cell_type == Myeloids & Cell_subtype == Pro-inflammatory	14	34439	False	False
+KUL30-B::Cell_subtype::Proliferating	KUL3	KUL30-B	KUL30	Border	Cell_subtype	Myeloids	Proliferating	Cell_type == Myeloids & Cell_subtype == Proliferating	13	103286	False	False
+KUL30-B::Cell_subtype::SPP1+A	KUL3	KUL30-B	KUL30	Border	Cell_subtype	Myeloids	SPP1+A	Cell_type == Myeloids & Cell_subtype == SPP1+A	6	22330	False	False
+KUL30-B::Cell_subtype::SPP1+B	KUL3	KUL30-B	KUL30	Border	Cell_subtype	Myeloids	SPP1+B	Cell_type == Myeloids & Cell_subtype == SPP1+B	32	144667	True	False
+KUL30-B::Cell_subtype::Unknown	KUL3	KUL30-B	KUL30	Border	Cell_subtype	Myeloids	Unknown	Cell_type == Myeloids & Cell_subtype == Unknown	1	7383	False	False
+KUL30-B::Cell_subtype::cDC	KUL3	KUL30-B	KUL30	Border	Cell_subtype	Myeloids	cDC	Cell_type == Myeloids & Cell_subtype == cDC	2	6687	False	False
+KUL30-B::Cell_subtype::Enteric glial cells	KUL3	KUL30-B	KUL30	Border	Cell_subtype	Stromal cells	Enteric glial cells	Cell_type == Stromal cells & Cell_subtype == Enteric glial cells	7	14620	False	False
+KUL30-B::Cell_subtype::Lymphatic ECs	KUL3	KUL30-B	KUL30	Border	Cell_subtype	Stromal cells	Lymphatic ECs	Cell_type == Stromal cells & Cell_subtype == Lymphatic ECs	5	22167	False	False
+KUL30-B::Cell_subtype::Myofibroblasts	KUL3	KUL30-B	KUL30	Border	Cell_subtype	Stromal cells	Myofibroblasts	Cell_type == Stromal cells & Cell_subtype == Myofibroblasts	40	254589	True	False
+KUL30-B::Cell_subtype::Pericytes	KUL3	KUL30-B	KUL30	Border	Cell_subtype	Stromal cells	Pericytes	Cell_type == Stromal cells & Cell_subtype == Pericytes	9	54263	False	False
+KUL30-B::Cell_subtype::Smooth muscle cells	KUL3	KUL30-B	KUL30	Border	Cell_subtype	Stromal cells	Smooth muscle cells	Cell_type == Stromal cells & Cell_subtype == Smooth muscle cells	10	29144	False	False
+KUL30-B::Cell_subtype::Stalk-like ECs	KUL3	KUL30-B	KUL30	Border	Cell_subtype	Stromal cells	Stalk-like ECs	Cell_type == Stromal cells & Cell_subtype == Stalk-like ECs	26	158667	True	False
+KUL30-B::Cell_subtype::Stromal 1	KUL3	KUL30-B	KUL30	Border	Cell_subtype	Stromal cells	Stromal 1	Cell_type == Stromal cells & Cell_subtype == Stromal 1	26	137124	True	False
+KUL30-B::Cell_subtype::Stromal 2	KUL3	KUL30-B	KUL30	Border	Cell_subtype	Stromal cells	Stromal 2	Cell_type == Stromal cells & Cell_subtype == Stromal 2	25	76885	True	False
+KUL30-B::Cell_subtype::Stromal 3	KUL3	KUL30-B	KUL30	Border	Cell_subtype	Stromal cells	Stromal 3	Cell_type == Stromal cells & Cell_subtype == Stromal 3	22	221430	True	False
+KUL30-B::Cell_subtype::Tip-like ECs	KUL3	KUL30-B	KUL30	Border	Cell_subtype	Stromal cells	Tip-like ECs	Cell_type == Stromal cells & Cell_subtype == Tip-like ECs	32	192529	True	False
+KUL30-B::Cell_subtype::CD4+ T cells	KUL3	KUL30-B	KUL30	Border	Cell_subtype	T cells	CD4+ T cells	Cell_type == T cells & Cell_subtype == CD4+ T cells	13	28703	False	False
+KUL30-B::Cell_subtype::CD8+ T cells	KUL3	KUL30-B	KUL30	Border	Cell_subtype	T cells	CD8+ T cells	Cell_type == T cells & Cell_subtype == CD8+ T cells	7	8785	False	False
+KUL30-B::Cell_subtype::NK cells	KUL3	KUL30-B	KUL30	Border	Cell_subtype	T cells	NK cells	Cell_type == T cells & Cell_subtype == NK cells	1	1112	False	False
+KUL30-B::Cell_subtype::Regulatory T cells	KUL3	KUL30-B	KUL30	Border	Cell_subtype	T cells	Regulatory T cells	Cell_type == T cells & Cell_subtype == Regulatory T cells	7	13469	False	False
+KUL30-B::Cell_subtype::T helper 17 cells	KUL3	KUL30-B	KUL30	Border	Cell_subtype	T cells	T helper 17 cells	Cell_type == T cells & Cell_subtype == T helper 17 cells	2	4257	False	False
+KUL30-B::Cell_subtype::Unknown	KUL3	KUL30-B	KUL30	Border	Cell_subtype	T cells	Unknown	Cell_type == T cells & Cell_subtype == Unknown	1	2989	False	False
+KUL30-B::Cell_subtype::gamma delta T cells	KUL3	KUL30-B	KUL30	Border	Cell_subtype	T cells	gamma delta T cells	Cell_type == T cells & Cell_subtype == gamma delta T cells	2	4245	False	False
+KUL30-B::pooled::Stromal_1_2_3	KUL3	KUL30-B	KUL30	Border	pooled	Stromal cells	Stromal_1_2_3	Cell_subtype in ['Stromal 1', 'Stromal 2', 'Stromal 3']	73	435439	True	True
+KUL30-B::pooled::T_cells_minus_Tregs	KUL3	KUL30-B	KUL30	Border	pooled	T cells	T_cells_minus_Tregs	Cell_type == T cells & Cell_subtype != Regulatory T cells	26	50091	True	False
+KUL30-B::pooled::SPP1+	KUL3	KUL30-B	KUL30	Border	pooled	Myeloids	SPP1+	Cell_subtype in ['SPP1+A', 'SPP1+B']	38	166997	True	False
+KUL30-N::all::ALL	KUL3	KUL30-N	KUL30	Normal	all	ALL	ALL	all cells of the sample	2092	12029137	True	True
+KUL30-N::Cell_type::B cells	KUL3	KUL30-N	KUL30	Normal	Cell_type	B cells	B cells	Cell_type == B cells	692	5466713	True	True
+KUL30-N::Cell_type::Epithelial cells	KUL3	KUL30-N	KUL30	Normal	Cell_type	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells	150	2897863	True	True
+KUL30-N::Cell_type::Mast cells	KUL3	KUL30-N	KUL30	Normal	Cell_type	Mast cells	Mast cells	Cell_type == Mast cells	18	26350	False	False
+KUL30-N::Cell_type::Myeloids	KUL3	KUL30-N	KUL30	Normal	Cell_type	Myeloids	Myeloids	Cell_type == Myeloids	70	210567	True	True
+KUL30-N::Cell_type::Stromal cells	KUL3	KUL30-N	KUL30	Normal	Cell_type	Stromal cells	Stromal cells	Cell_type == Stromal cells	1134	3378973	True	True
+KUL30-N::Cell_type::T cells	KUL3	KUL30-N	KUL30	Normal	Cell_type	T cells	T cells	Cell_type == T cells	28	48671	True	False
+KUL30-N::Cell_subtype::CD19+CD20+ B	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	B cells	CD19+CD20+ B	Cell_type == B cells & Cell_subtype == CD19+CD20+ B	7	13740	False	False
+KUL30-N::Cell_subtype::IgA+ Plasma	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	B cells	IgA+ Plasma	Cell_type == B cells & Cell_subtype == IgA+ Plasma	679	5432464	True	True
+KUL30-N::Cell_subtype::IgG+ Plasma	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	B cells	IgG+ Plasma	Cell_type == B cells & Cell_subtype == IgG+ Plasma	2	13265	False	False
+KUL30-N::Cell_subtype::Unspecified Plasma	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	B cells	Unspecified Plasma	Cell_type == B cells & Cell_subtype == Unspecified Plasma	4	7244	False	False
+KUL30-N::Cell_subtype::BEST4+ Enterocytes	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	Epithelial cells	BEST4+ Enterocytes	Cell_type == Epithelial cells & Cell_subtype == BEST4+ Enterocytes	4	59686	False	False
+KUL30-N::Cell_subtype::Goblet cells	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	Epithelial cells	Goblet cells	Cell_type == Epithelial cells & Cell_subtype == Goblet cells	2	10192	False	False
+KUL30-N::Cell_subtype::Intermediate	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	Epithelial cells	Intermediate	Cell_type == Epithelial cells & Cell_subtype == Intermediate	13	20627	False	False
+KUL30-N::Cell_subtype::Mature Enterocytes	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	Epithelial cells	Mature Enterocytes	Cell_type == Epithelial cells & Cell_subtype == Mature Enterocytes	4	18159	False	False
+KUL30-N::Cell_subtype::Stem-like/TA	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	Epithelial cells	Stem-like/TA	Cell_type == Epithelial cells & Cell_subtype == Stem-like/TA	127	2789199	True	True
+KUL30-N::Cell_subtype::Mast cells	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	Mast cells	Mast cells	Cell_type == Mast cells & Cell_subtype == Mast cells	18	26350	False	False
+KUL30-N::Cell_subtype::Anti-inflammatory	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	Myeloids	Anti-inflammatory	Cell_type == Myeloids & Cell_subtype == Anti-inflammatory	30	62373	True	False
+KUL30-N::Cell_subtype::Pro-inflammatory	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	Myeloids	Pro-inflammatory	Cell_type == Myeloids & Cell_subtype == Pro-inflammatory	28	92942	True	False
+KUL30-N::Cell_subtype::Proliferating	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	Myeloids	Proliferating	Cell_type == Myeloids & Cell_subtype == Proliferating	2	18142	False	False
+KUL30-N::Cell_subtype::Unknown	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	Myeloids	Unknown	Cell_type == Myeloids & Cell_subtype == Unknown	2	2662	False	False
+KUL30-N::Cell_subtype::cDC	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	Myeloids	cDC	Cell_type == Myeloids & Cell_subtype == cDC	8	34448	False	False
+KUL30-N::Cell_subtype::Enteric glial cells	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	Stromal cells	Enteric glial cells	Cell_type == Stromal cells & Cell_subtype == Enteric glial cells	170	305829	True	True
+KUL30-N::Cell_subtype::Lymphatic ECs	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	Stromal cells	Lymphatic ECs	Cell_type == Stromal cells & Cell_subtype == Lymphatic ECs	20	62278	True	False
+KUL30-N::Cell_subtype::Pericytes	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	Stromal cells	Pericytes	Cell_type == Stromal cells & Cell_subtype == Pericytes	18	37760	False	False
+KUL30-N::Cell_subtype::Smooth muscle cells	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	Stromal cells	Smooth muscle cells	Cell_type == Stromal cells & Cell_subtype == Smooth muscle cells	105	272199	True	True
+KUL30-N::Cell_subtype::Stalk-like ECs	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	Stromal cells	Stalk-like ECs	Cell_type == Stromal cells & Cell_subtype == Stalk-like ECs	86	376057	True	True
+KUL30-N::Cell_subtype::Stromal 1	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	Stromal cells	Stromal 1	Cell_type == Stromal cells & Cell_subtype == Stromal 1	136	453335	True	True
+KUL30-N::Cell_subtype::Stromal 2	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	Stromal cells	Stromal 2	Cell_type == Stromal cells & Cell_subtype == Stromal 2	64	155169	True	True
+KUL30-N::Cell_subtype::Stromal 3	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	Stromal cells	Stromal 3	Cell_type == Stromal cells & Cell_subtype == Stromal 3	395	1219478	True	True
+KUL30-N::Cell_subtype::Tip-like ECs	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	Stromal cells	Tip-like ECs	Cell_type == Stromal cells & Cell_subtype == Tip-like ECs	140	496868	True	True
+KUL30-N::Cell_subtype::CD4+ T cells	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	T cells	CD4+ T cells	Cell_type == T cells & Cell_subtype == CD4+ T cells	15	26937	False	False
+KUL30-N::Cell_subtype::CD8+ T cells	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	T cells	CD8+ T cells	Cell_type == T cells & Cell_subtype == CD8+ T cells	12	20412	False	False
+KUL30-N::Cell_subtype::NK cells	KUL3	KUL30-N	KUL30	Normal	Cell_subtype	T cells	NK cells	Cell_type == T cells & Cell_subtype == NK cells	1	1322	False	False
+KUL30-N::pooled::Stromal_1_2_3	KUL3	KUL30-N	KUL30	Normal	pooled	Stromal cells	Stromal_1_2_3	Cell_subtype in ['Stromal 1', 'Stromal 2', 'Stromal 3']	595	1827982	True	True
+KUL30-N::pooled::T_cells_minus_Tregs	KUL3	KUL30-N	KUL30	Normal	pooled	T cells	T_cells_minus_Tregs	Cell_type == T cells & Cell_subtype != Regulatory T cells	28	48671	True	False
+KUL30-T::all::ALL	KUL3	KUL30-T	KUL30	Tumor	all	ALL	ALL	all cells of the sample	552	4037333	True	True
+KUL30-T::Cell_type::B cells	KUL3	KUL30-T	KUL30	Tumor	Cell_type	B cells	B cells	Cell_type == B cells	108	701522	True	True
+KUL30-T::Cell_type::Epithelial cells	KUL3	KUL30-T	KUL30	Tumor	Cell_type	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells	68	1332372	True	True
+KUL30-T::Cell_type::Mast cells	KUL3	KUL30-T	KUL30	Tumor	Cell_type	Mast cells	Mast cells	Cell_type == Mast cells	1	1795	False	False
+KUL30-T::Cell_type::Myeloids	KUL3	KUL30-T	KUL30	Tumor	Cell_type	Myeloids	Myeloids	Cell_type == Myeloids	67	289462	True	True
+KUL30-T::Cell_type::Stromal cells	KUL3	KUL30-T	KUL30	Tumor	Cell_type	Stromal cells	Stromal cells	Cell_type == Stromal cells	297	1696355	True	True
+KUL30-T::Cell_type::T cells	KUL3	KUL30-T	KUL30	Tumor	Cell_type	T cells	T cells	Cell_type == T cells	11	15827	False	False
+KUL30-T::Cell_subtype::CD19+CD20+ B	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	B cells	CD19+CD20+ B	Cell_type == B cells & Cell_subtype == CD19+CD20+ B	1	2489	False	False
+KUL30-T::Cell_subtype::IgA+ Plasma	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	B cells	IgA+ Plasma	Cell_type == B cells & Cell_subtype == IgA+ Plasma	105	695420	True	True
+KUL30-T::Cell_subtype::Unspecified Plasma	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	B cells	Unspecified Plasma	Cell_type == B cells & Cell_subtype == Unspecified Plasma	2	3613	False	False
+KUL30-T::Cell_subtype::CMS1	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	Epithelial cells	CMS1	Cell_type == Epithelial cells & Cell_subtype == CMS1	1	17099	False	False
+KUL30-T::Cell_subtype::CMS2	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	Epithelial cells	CMS2	Cell_type == Epithelial cells & Cell_subtype == CMS2	51	1102858	True	True
+KUL30-T::Cell_subtype::CMS3	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	Epithelial cells	CMS3	Cell_type == Epithelial cells & Cell_subtype == CMS3	16	212415	False	False
+KUL30-T::Cell_subtype::Mast cells	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	Mast cells	Mast cells	Cell_type == Mast cells & Cell_subtype == Mast cells	1	1795	False	False
+KUL30-T::Cell_subtype::Anti-inflammatory	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	Myeloids	Anti-inflammatory	Cell_type == Myeloids & Cell_subtype == Anti-inflammatory	6	15178	False	False
+KUL30-T::Cell_subtype::Pro-inflammatory	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	Myeloids	Pro-inflammatory	Cell_type == Myeloids & Cell_subtype == Pro-inflammatory	26	89855	True	False
+KUL30-T::Cell_subtype::Proliferating	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	Myeloids	Proliferating	Cell_type == Myeloids & Cell_subtype == Proliferating	12	70055	False	False
+KUL30-T::Cell_subtype::SPP1+A	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	Myeloids	SPP1+A	Cell_type == Myeloids & Cell_subtype == SPP1+A	3	8124	False	False
+KUL30-T::Cell_subtype::SPP1+B	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	Myeloids	SPP1+B	Cell_type == Myeloids & Cell_subtype == SPP1+B	13	74749	False	False
+KUL30-T::Cell_subtype::Unknown	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	Myeloids	Unknown	Cell_type == Myeloids & Cell_subtype == Unknown	2	4937	False	False
+KUL30-T::Cell_subtype::cDC	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	Myeloids	cDC	Cell_type == Myeloids & Cell_subtype == cDC	5	26564	False	False
+KUL30-T::Cell_subtype::Enteric glial cells	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	Stromal cells	Enteric glial cells	Cell_type == Stromal cells & Cell_subtype == Enteric glial cells	1	1656	False	False
+KUL30-T::Cell_subtype::Lymphatic ECs	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	Stromal cells	Lymphatic ECs	Cell_type == Stromal cells & Cell_subtype == Lymphatic ECs	4	19502	False	False
+KUL30-T::Cell_subtype::Myofibroblasts	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	Stromal cells	Myofibroblasts	Cell_type == Stromal cells & Cell_subtype == Myofibroblasts	83	483254	True	True
+KUL30-T::Cell_subtype::Pericytes	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	Stromal cells	Pericytes	Cell_type == Stromal cells & Cell_subtype == Pericytes	29	155930	True	False
+KUL30-T::Cell_subtype::Smooth muscle cells	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	Stromal cells	Smooth muscle cells	Cell_type == Stromal cells & Cell_subtype == Smooth muscle cells	30	78028	True	False
+KUL30-T::Cell_subtype::Stalk-like ECs	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	Stromal cells	Stalk-like ECs	Cell_type == Stromal cells & Cell_subtype == Stalk-like ECs	30	180772	True	False
+KUL30-T::Cell_subtype::Stromal 1	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	Stromal cells	Stromal 1	Cell_type == Stromal cells & Cell_subtype == Stromal 1	28	144018	True	False
+KUL30-T::Cell_subtype::Stromal 2	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	Stromal cells	Stromal 2	Cell_type == Stromal cells & Cell_subtype == Stromal 2	9	35667	False	False
+KUL30-T::Cell_subtype::Stromal 3	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	Stromal cells	Stromal 3	Cell_type == Stromal cells & Cell_subtype == Stromal 3	6	55451	False	False
+KUL30-T::Cell_subtype::Tip-like ECs	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	Stromal cells	Tip-like ECs	Cell_type == Stromal cells & Cell_subtype == Tip-like ECs	77	542077	True	True
+KUL30-T::Cell_subtype::CD4+ T cells	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	T cells	CD4+ T cells	Cell_type == T cells & Cell_subtype == CD4+ T cells	2	2620	False	False
+KUL30-T::Cell_subtype::CD8+ T cells	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	T cells	CD8+ T cells	Cell_type == T cells & Cell_subtype == CD8+ T cells	2	2619	False	False
+KUL30-T::Cell_subtype::NK cells	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	T cells	NK cells	Cell_type == T cells & Cell_subtype == NK cells	1	1516	False	False
+KUL30-T::Cell_subtype::Regulatory T cells	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	T cells	Regulatory T cells	Cell_type == T cells & Cell_subtype == Regulatory T cells	4	6189	False	False
+KUL30-T::Cell_subtype::gamma delta T cells	KUL3	KUL30-T	KUL30	Tumor	Cell_subtype	T cells	gamma delta T cells	Cell_type == T cells & Cell_subtype == gamma delta T cells	2	2883	False	False
+KUL30-T::pooled::Stromal_1_2_3	KUL3	KUL30-T	KUL30	Tumor	pooled	Stromal cells	Stromal_1_2_3	Cell_subtype in ['Stromal 1', 'Stromal 2', 'Stromal 3']	43	235136	True	False
+KUL30-T::pooled::T_cells_minus_Tregs	KUL3	KUL30-T	KUL30	Tumor	pooled	T cells	T_cells_minus_Tregs	Cell_type == T cells & Cell_subtype != Regulatory T cells	7	9638	False	False
+KUL30-T::pooled::SPP1+	KUL3	KUL30-T	KUL30	Tumor	pooled	Myeloids	SPP1+	Cell_subtype in ['SPP1+A', 'SPP1+B']	16	82873	False	False
+KUL31-B::all::ALL	KUL3	KUL31-B	KUL31	Border	all	ALL	ALL	all cells of the sample	1119	12595022	True	True
+KUL31-B::Cell_type::B cells	KUL3	KUL31-B	KUL31	Border	Cell_type	B cells	B cells	Cell_type == B cells	105	1754620	True	True
+KUL31-B::Cell_type::Epithelial cells	KUL3	KUL31-B	KUL31	Border	Cell_type	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells	545	8242031	True	True
+KUL31-B::Cell_type::Mast cells	KUL3	KUL31-B	KUL31	Border	Cell_type	Mast cells	Mast cells	Cell_type == Mast cells	10	43934	False	False
+KUL31-B::Cell_type::Myeloids	KUL3	KUL31-B	KUL31	Border	Cell_type	Myeloids	Myeloids	Cell_type == Myeloids	73	726975	True	True
+KUL31-B::Cell_type::Stromal cells	KUL3	KUL31-B	KUL31	Border	Cell_type	Stromal cells	Stromal cells	Cell_type == Stromal cells	120	1056750	True	True
+KUL31-B::Cell_type::T cells	KUL3	KUL31-B	KUL31	Border	Cell_type	T cells	T cells	Cell_type == T cells	266	770712	True	True
+KUL31-B::Cell_subtype::CD19+CD20+ B	KUL3	KUL31-B	KUL31	Border	Cell_subtype	B cells	CD19+CD20+ B	Cell_type == B cells & Cell_subtype == CD19+CD20+ B	29	102705	True	False
+KUL31-B::Cell_subtype::IgA+ Plasma	KUL3	KUL31-B	KUL31	Border	Cell_subtype	B cells	IgA+ Plasma	Cell_type == B cells & Cell_subtype == IgA+ Plasma	71	1605840	True	True
+KUL31-B::Cell_subtype::IgG+ Plasma	KUL3	KUL31-B	KUL31	Border	Cell_subtype	B cells	IgG+ Plasma	Cell_type == B cells & Cell_subtype == IgG+ Plasma	5	46075	False	False
+KUL31-B::Cell_subtype::Epithelial cells	KUL3	KUL31-B	KUL31	Border	Cell_subtype	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells & Cell_subtype == Epithelial cells	545	8242031	True	True
+KUL31-B::Cell_subtype::Mast cells	KUL3	KUL31-B	KUL31	Border	Cell_subtype	Mast cells	Mast cells	Cell_type == Mast cells & Cell_subtype == Mast cells	10	43934	False	False
+KUL31-B::Cell_subtype::Anti-inflammatory	KUL3	KUL31-B	KUL31	Border	Cell_subtype	Myeloids	Anti-inflammatory	Cell_type == Myeloids & Cell_subtype == Anti-inflammatory	4	19879	False	False
+KUL31-B::Cell_subtype::Pro-inflammatory	KUL3	KUL31-B	KUL31	Border	Cell_subtype	Myeloids	Pro-inflammatory	Cell_type == Myeloids & Cell_subtype == Pro-inflammatory	8	53153	False	False
+KUL31-B::Cell_subtype::Proliferating	KUL3	KUL31-B	KUL31	Border	Cell_subtype	Myeloids	Proliferating	Cell_type == Myeloids & Cell_subtype == Proliferating	20	322675	True	False
+KUL31-B::Cell_subtype::SPP1+A	KUL3	KUL31-B	KUL31	Border	Cell_subtype	Myeloids	SPP1+A	Cell_type == Myeloids & Cell_subtype == SPP1+A	6	40045	False	False
+KUL31-B::Cell_subtype::SPP1+B	KUL3	KUL31-B	KUL31	Border	Cell_subtype	Myeloids	SPP1+B	Cell_type == Myeloids & Cell_subtype == SPP1+B	17	136458	False	False
+KUL31-B::Cell_subtype::Unknown	KUL3	KUL31-B	KUL31	Border	Cell_subtype	Myeloids	Unknown	Cell_type == Myeloids & Cell_subtype == Unknown	5	6723	False	False
+KUL31-B::Cell_subtype::cDC	KUL3	KUL31-B	KUL31	Border	Cell_subtype	Myeloids	cDC	Cell_type == Myeloids & Cell_subtype == cDC	13	148042	False	False
+KUL31-B::Cell_subtype::Enteric glial cells	KUL3	KUL31-B	KUL31	Border	Cell_subtype	Stromal cells	Enteric glial cells	Cell_type == Stromal cells & Cell_subtype == Enteric glial cells	2	6560	False	False
+KUL31-B::Cell_subtype::Myofibroblasts	KUL3	KUL31-B	KUL31	Border	Cell_subtype	Stromal cells	Myofibroblasts	Cell_type == Stromal cells & Cell_subtype == Myofibroblasts	54	545202	True	True
+KUL31-B::Cell_subtype::Pericytes	KUL3	KUL31-B	KUL31	Border	Cell_subtype	Stromal cells	Pericytes	Cell_type == Stromal cells & Cell_subtype == Pericytes	10	84669	False	False
+KUL31-B::Cell_subtype::Smooth muscle cells	KUL3	KUL31-B	KUL31	Border	Cell_subtype	Stromal cells	Smooth muscle cells	Cell_type == Stromal cells & Cell_subtype == Smooth muscle cells	4	26290	False	False
+KUL31-B::Cell_subtype::Stalk-like ECs	KUL3	KUL31-B	KUL31	Border	Cell_subtype	Stromal cells	Stalk-like ECs	Cell_type == Stromal cells & Cell_subtype == Stalk-like ECs	9	51914	False	False
+KUL31-B::Cell_subtype::Stromal 1	KUL3	KUL31-B	KUL31	Border	Cell_subtype	Stromal cells	Stromal 1	Cell_type == Stromal cells & Cell_subtype == Stromal 1	7	98519	False	False
+KUL31-B::Cell_subtype::Stromal 2	KUL3	KUL31-B	KUL31	Border	Cell_subtype	Stromal cells	Stromal 2	Cell_type == Stromal cells & Cell_subtype == Stromal 2	1	3768	False	False
+KUL31-B::Cell_subtype::Stromal 3	KUL3	KUL31-B	KUL31	Border	Cell_subtype	Stromal cells	Stromal 3	Cell_type == Stromal cells & Cell_subtype == Stromal 3	4	26698	False	False
+KUL31-B::Cell_subtype::Tip-like ECs	KUL3	KUL31-B	KUL31	Border	Cell_subtype	Stromal cells	Tip-like ECs	Cell_type == Stromal cells & Cell_subtype == Tip-like ECs	29	213130	True	False
+KUL31-B::Cell_subtype::CD4+ T cells	KUL3	KUL31-B	KUL31	Border	Cell_subtype	T cells	CD4+ T cells	Cell_type == T cells & Cell_subtype == CD4+ T cells	36	92741	True	False
+KUL31-B::Cell_subtype::CD8+ T cells	KUL3	KUL31-B	KUL31	Border	Cell_subtype	T cells	CD8+ T cells	Cell_type == T cells & Cell_subtype == CD8+ T cells	49	116943	True	False
+KUL31-B::Cell_subtype::NK cells	KUL3	KUL31-B	KUL31	Border	Cell_subtype	T cells	NK cells	Cell_type == T cells & Cell_subtype == NK cells	2	6024	False	False
+KUL31-B::Cell_subtype::Regulatory T cells	KUL3	KUL31-B	KUL31	Border	Cell_subtype	T cells	Regulatory T cells	Cell_type == T cells & Cell_subtype == Regulatory T cells	29	89887	True	False
+KUL31-B::Cell_subtype::T follicular helper cells	KUL3	KUL31-B	KUL31	Border	Cell_subtype	T cells	T follicular helper cells	Cell_type == T cells & Cell_subtype == T follicular helper cells	5	13607	False	False
+KUL31-B::Cell_subtype::T helper 17 cells	KUL3	KUL31-B	KUL31	Border	Cell_subtype	T cells	T helper 17 cells	Cell_type == T cells & Cell_subtype == T helper 17 cells	145	451510	True	True
+KUL31-B::pooled::Stromal_1_2_3	KUL3	KUL31-B	KUL31	Border	pooled	Stromal cells	Stromal_1_2_3	Cell_subtype in ['Stromal 1', 'Stromal 2', 'Stromal 3']	12	128985	False	False
+KUL31-B::pooled::T_cells_minus_Tregs	KUL3	KUL31-B	KUL31	Border	pooled	T cells	T_cells_minus_Tregs	Cell_type == T cells & Cell_subtype != Regulatory T cells	237	680825	True	True
+KUL31-B::pooled::SPP1+	KUL3	KUL31-B	KUL31	Border	pooled	Myeloids	SPP1+	Cell_subtype in ['SPP1+A', 'SPP1+B']	23	176503	True	False
+KUL31-N::all::ALL	KUL3	KUL31-N	KUL31	Normal	all	ALL	ALL	all cells of the sample	1509	8707272	True	True
+KUL31-N::Cell_type::B cells	KUL3	KUL31-N	KUL31	Normal	Cell_type	B cells	B cells	Cell_type == B cells	478	3833539	True	True
+KUL31-N::Cell_type::Epithelial cells	KUL3	KUL31-N	KUL31	Normal	Cell_type	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells	266	2663062	True	True
+KUL31-N::Cell_type::Mast cells	KUL3	KUL31-N	KUL31	Normal	Cell_type	Mast cells	Mast cells	Cell_type == Mast cells	7	17019	False	False
+KUL31-N::Cell_type::Myeloids	KUL3	KUL31-N	KUL31	Normal	Cell_type	Myeloids	Myeloids	Cell_type == Myeloids	36	175035	True	False
+KUL31-N::Cell_type::Stromal cells	KUL3	KUL31-N	KUL31	Normal	Cell_type	Stromal cells	Stromal cells	Cell_type == Stromal cells	275	979107	True	True
+KUL31-N::Cell_type::T cells	KUL3	KUL31-N	KUL31	Normal	Cell_type	T cells	T cells	Cell_type == T cells	447	1039510	True	True
+KUL31-N::Cell_subtype::CD19+CD20+ B	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	B cells	CD19+CD20+ B	Cell_type == B cells & Cell_subtype == CD19+CD20+ B	251	704604	True	True
+KUL31-N::Cell_subtype::IgA+ Plasma	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	B cells	IgA+ Plasma	Cell_type == B cells & Cell_subtype == IgA+ Plasma	198	3033882	True	True
+KUL31-N::Cell_subtype::Unspecified Plasma	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	B cells	Unspecified Plasma	Cell_type == B cells & Cell_subtype == Unspecified Plasma	29	95053	True	False
+KUL31-N::Cell_subtype::BEST4+ Enterocytes	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	Epithelial cells	BEST4+ Enterocytes	Cell_type == Epithelial cells & Cell_subtype == BEST4+ Enterocytes	34	366377	True	False
+KUL31-N::Cell_subtype::Goblet cells	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	Epithelial cells	Goblet cells	Cell_type == Epithelial cells & Cell_subtype == Goblet cells	11	73155	False	False
+KUL31-N::Cell_subtype::Intermediate	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	Epithelial cells	Intermediate	Cell_type == Epithelial cells & Cell_subtype == Intermediate	61	105968	True	True
+KUL31-N::Cell_subtype::Mature Enterocytes	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	Epithelial cells	Mature Enterocytes	Cell_type == Epithelial cells & Cell_subtype == Mature Enterocytes	33	74254	True	False
+KUL31-N::Cell_subtype::Stem-like/TA	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	Epithelial cells	Stem-like/TA	Cell_type == Epithelial cells & Cell_subtype == Stem-like/TA	125	2039362	True	True
+KUL31-N::Cell_subtype::Tuft cells	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	Epithelial cells	Tuft cells	Cell_type == Epithelial cells & Cell_subtype == Tuft cells	2	3946	False	False
+KUL31-N::Cell_subtype::Mast cells	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	Mast cells	Mast cells	Cell_type == Mast cells & Cell_subtype == Mast cells	7	17019	False	False
+KUL31-N::Cell_subtype::Anti-inflammatory	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	Myeloids	Anti-inflammatory	Cell_type == Myeloids & Cell_subtype == Anti-inflammatory	11	31447	False	False
+KUL31-N::Cell_subtype::Pro-inflammatory	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	Myeloids	Pro-inflammatory	Cell_type == Myeloids & Cell_subtype == Pro-inflammatory	16	71957	False	False
+KUL31-N::Cell_subtype::Proliferating	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	Myeloids	Proliferating	Cell_type == Myeloids & Cell_subtype == Proliferating	1	10564	False	False
+KUL31-N::Cell_subtype::Unknown	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	Myeloids	Unknown	Cell_type == Myeloids & Cell_subtype == Unknown	1	1774	False	False
+KUL31-N::Cell_subtype::cDC	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	Myeloids	cDC	Cell_type == Myeloids & Cell_subtype == cDC	7	59293	False	False
+KUL31-N::Cell_subtype::Enteric glial cells	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	Stromal cells	Enteric glial cells	Cell_type == Stromal cells & Cell_subtype == Enteric glial cells	17	31120	False	False
+KUL31-N::Cell_subtype::Lymphatic ECs	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	Stromal cells	Lymphatic ECs	Cell_type == Stromal cells & Cell_subtype == Lymphatic ECs	6	13796	False	False
+KUL31-N::Cell_subtype::Pericytes	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	Stromal cells	Pericytes	Cell_type == Stromal cells & Cell_subtype == Pericytes	6	13763	False	False
+KUL31-N::Cell_subtype::Smooth muscle cells	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	Stromal cells	Smooth muscle cells	Cell_type == Stromal cells & Cell_subtype == Smooth muscle cells	9	42104	False	False
+KUL31-N::Cell_subtype::Stalk-like ECs	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	Stromal cells	Stalk-like ECs	Cell_type == Stromal cells & Cell_subtype == Stalk-like ECs	7	40495	False	False
+KUL31-N::Cell_subtype::Stromal 1	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	Stromal cells	Stromal 1	Cell_type == Stromal cells & Cell_subtype == Stromal 1	92	324763	True	True
+KUL31-N::Cell_subtype::Stromal 2	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	Stromal cells	Stromal 2	Cell_type == Stromal cells & Cell_subtype == Stromal 2	20	48539	True	False
+KUL31-N::Cell_subtype::Stromal 3	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	Stromal cells	Stromal 3	Cell_type == Stromal cells & Cell_subtype == Stromal 3	92	375685	True	True
+KUL31-N::Cell_subtype::Tip-like ECs	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	Stromal cells	Tip-like ECs	Cell_type == Stromal cells & Cell_subtype == Tip-like ECs	26	88842	True	False
+KUL31-N::Cell_subtype::CD4+ T cells	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	T cells	CD4+ T cells	Cell_type == T cells & Cell_subtype == CD4+ T cells	165	362793	True	True
+KUL31-N::Cell_subtype::CD8+ T cells	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	T cells	CD8+ T cells	Cell_type == T cells & Cell_subtype == CD8+ T cells	205	471300	True	True
+KUL31-N::Cell_subtype::NK cells	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	T cells	NK cells	Cell_type == T cells & Cell_subtype == NK cells	30	71944	True	False
+KUL31-N::Cell_subtype::Regulatory T cells	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	T cells	Regulatory T cells	Cell_type == T cells & Cell_subtype == Regulatory T cells	15	44883	False	False
+KUL31-N::Cell_subtype::T follicular helper cells	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	T cells	T follicular helper cells	Cell_type == T cells & Cell_subtype == T follicular helper cells	9	27318	False	False
+KUL31-N::Cell_subtype::T helper 17 cells	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	T cells	T helper 17 cells	Cell_type == T cells & Cell_subtype == T helper 17 cells	10	27163	False	False
+KUL31-N::Cell_subtype::gamma delta T cells	KUL3	KUL31-N	KUL31	Normal	Cell_subtype	T cells	gamma delta T cells	Cell_type == T cells & Cell_subtype == gamma delta T cells	13	34109	False	False
+KUL31-N::pooled::Stromal_1_2_3	KUL3	KUL31-N	KUL31	Normal	pooled	Stromal cells	Stromal_1_2_3	Cell_subtype in ['Stromal 1', 'Stromal 2', 'Stromal 3']	204	748987	True	True
+KUL31-N::pooled::T_cells_minus_Tregs	KUL3	KUL31-N	KUL31	Normal	pooled	T cells	T_cells_minus_Tregs	Cell_type == T cells & Cell_subtype != Regulatory T cells	432	994627	True	True
+KUL31-T::all::ALL	KUL3	KUL31-T	KUL31	Tumor	all	ALL	ALL	all cells of the sample	75	743710	True	True
+KUL31-T::Cell_type::B cells	KUL3	KUL31-T	KUL31	Tumor	Cell_type	B cells	B cells	Cell_type == B cells	9	111240	False	False
+KUL31-T::Cell_type::Epithelial cells	KUL3	KUL31-T	KUL31	Tumor	Cell_type	Epithelial cells	Epithelial cells	Cell_type == Epithelial cells	41	514871	True	False
+KUL31-T::Cell_type::Mast cells	KUL3	KUL31-T	KUL31	Tumor	Cell_type	Mast cells	Mast cells	Cell_type == Mast cells	1	9884	False	False
+KUL31-T::Cell_type::Myeloids	KUL3	KUL31-T	KUL31	Tumor	Cell_type	Myeloids	Myeloids	Cell_type == Myeloids	5	39292	False	False
+KUL31-T::Cell_type::Stromal cells	KUL3	KUL31-T	KUL31	Tumor	Cell_type	Stromal cells	Stromal cells	Cell_type == Stromal cells	1	11403	False	False
+KUL31-T::Cell_type::T cells	KUL3	KUL31-T	KUL31	Tumor	Cell_type	T cells	T cells	Cell_type == T cells	18	57020	False	False
+KUL31-T::Cell_subtype::CD19+CD20+ B	KUL3	KUL31-T	KUL31	Tumor	Cell_subtype	B cells	CD19+CD20+ B	Cell_type == B cells & Cell_subtype == CD19+CD20+ B	1	2883	False	False
+KUL31-T::Cell_subtype::IgA+ Plasma	KUL3	KUL31-T	KUL31	Tumor	Cell_subtype	B cells	IgA+ Plasma	Cell_type == B cells & Cell_subtype == IgA+ Plasma	6	98553	False	False
+KUL31-T::Cell_subtype::Unspecified Plasma	KUL3	KUL31-T	KUL31	Tumor	Cell_subtype	B cells	Unspecified Plasma	Cell_type == B cells & Cell_subtype == Unspecified Plasma	2	9804	False	False
+KUL31-T::Cell_subtype::CMS2	KUL3	KUL31-T	KUL31	Tumor	Cell_subtype	Epithelial cells	CMS2	Cell_type == Epithelial cells & Cell_subtype == CMS2	28	337115	True	False
+KUL31-T::Cell_subtype::CMS3	KUL3	KUL31-T	KUL31	Tumor	Cell_subtype	Epithelial cells	CMS3	Cell_type == Epithelial cells & Cell_subtype == CMS3	13	177756	False	False
+KUL31-T::Cell_subtype::Mast cells	KUL3	KUL31-T	KUL31	Tumor	Cell_subtype	Mast cells	Mast cells	Cell_type == Mast cells & Cell_subtype == Mast cells	1	9884	False	False
+KUL31-T::Cell_subtype::Anti-inflammatory	KUL3	KUL31-T	KUL31	Tumor	Cell_subtype	Myeloids	Anti-inflammatory	Cell_type == Myeloids & Cell_subtype == Anti-inflammatory	1	9359	False	False
+KUL31-T::Cell_subtype::Pro-inflammatory	KUL3	KUL31-T	KUL31	Tumor	Cell_subtype	Myeloids	Pro-inflammatory	Cell_type == Myeloids & Cell_subtype == Pro-inflammatory	1	5401	False	False
+KUL31-T::Cell_subtype::Proliferating	KUL3	KUL31-T	KUL31	Tumor	Cell_subtype	Myeloids	Proliferating	Cell_type == Myeloids & Cell_subtype == Proliferating	2	21651	False	False
+KUL31-T::Cell_subtype::SPP1+B	KUL3	KUL31-T	KUL31	Tumor	Cell_subtype	Myeloids	SPP1+B	Cell_type == Myeloids & Cell_subtype == SPP1+B	1	2881	False	False
+KUL31-T::Cell_subtype::Tip-like ECs	KUL3	KUL31-T	KUL31	Tumor	Cell_subtype	Stromal cells	Tip-like ECs	Cell_type == Stromal cells & Cell_subtype == Tip-like ECs	1	11403	False	False
+KUL31-T::Cell_subtype::CD4+ T cells	KUL3	KUL31-T	KUL31	Tumor	Cell_subtype	T cells	CD4+ T cells	Cell_type == T cells & Cell_subtype == CD4+ T cells	1	4797	False	False
+KUL31-T::Cell_subtype::CD8+ T cells	KUL3	KUL31-T	KUL31	Tumor	Cell_subtype	T cells	CD8+ T cells	Cell_type == T cells & Cell_subtype == CD8+ T cells	2	6198	False	False
+KUL31-T::Cell_subtype::NK cells	KUL3	KUL31-T	KUL31	Tumor	Cell_subtype	T cells	NK cells	Cell_type == T cells & Cell_subtype == NK cells	1	2839	False	False
+KUL31-T::Cell_subtype::Regulatory T cells	KUL3	KUL31-T	KUL31	Tumor	Cell_subtype	T cells	Regulatory T cells	Cell_type == T cells & Cell_subtype == Regulatory T cells	1	1477	False	False
+KUL31-T::Cell_subtype::T helper 17 cells	KUL3	KUL31-T	KUL31	Tumor	Cell_subtype	T cells	T helper 17 cells	Cell_type == T cells & Cell_subtype == T helper 17 cells	13	41709	False	False
+KUL31-T::pooled::T_cells_minus_Tregs	KUL3	KUL31-T	KUL31	Tumor	pooled	T cells	T_cells_minus_Tregs	Cell_type == T cells & Cell_subtype != Regulatory T cells	17	55543	False	False
+KUL31-T::pooled::SPP1+	KUL3	KUL31-T	KUL31	Tumor	pooled	Myeloids	SPP1+	Cell_subtype in ['SPP1+A', 'SPP1+B']	1	2881	False	False
