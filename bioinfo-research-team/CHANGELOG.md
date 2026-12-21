@@ -2,6 +2,11 @@
 
 **English** | [繁體中文](CHANGELOG.zh-TW.md)
 
+## 0.8.1 — 2026-12-21
+
+### Added
+- The worked example now has a presentation: `examples/crc-lee2020/slides/` holds a 26-slide walkthrough in English and Traditional Chinese (PowerPoint with speaker notes, PDF, and a Markdown page that shows every slide with its notes on GitHub), built by `make slides`. The repository README links to it. The plugin itself is unchanged.
+
 ## 0.8.0 — 2026-12-19
 
 ### Added

@@ -63,3 +63,4 @@ tests/traps/
 .pytest_cache/
 _backup/
 results/logs/trap_status.tsv
+slides/crops/

@@ -2,6 +2,11 @@
 
 [English](CHANGELOG.md) | **繁體中文**
 
+## 0.8.1 — 2026-12-21
+
+### 新增
+- 範例現在有簡報：`examples/crc-lee2020/slides/` 內含 26 張的中英文導覽簡報（附講稿的 PowerPoint、PDF，以及一頁會在 GitHub 上逐張顯示投影片與講稿的 Markdown），由 `make slides` 建置。repo 首頁 README 已加上連結。plugin 本身沒有變動。
+
 ## 0.8.0 — 2026-12-19
 
 ### 新增

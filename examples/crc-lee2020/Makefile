@@ -5,7 +5,7 @@ SHELL := /bin/bash
 R      ?= Rscript
 PY     ?= python
 
-.PHONY: all dirs data manifest verify-raw analysis figures interactive manuscript test traps baseline gates clean-derived
+.PHONY: all dirs data manifest verify-raw analysis figures interactive slides manuscript test traps baseline gates clean-derived
 
 all: data analysis figures manuscript
 
@@ -56,6 +56,10 @@ figures: dirs    ## one script per figure in figures/scripts/
 
 interactive:    ## single-file results page from results/tables (data.json -> build)
 	cd interactive/_source && $(PY) make_data.py && $(PY) build.py ../crc-lee2020-results.html
+
+slides:          ## bilingual walkthrough decks (pptx) + pdf + png from results/tables (needs python-pptx, soffice, pdftoppm)
+	$(PY) slides/build_deck.py --strict
+	bash slides/export.sh
 
 manuscript:      ## build docx from pandoc markdown
 	@if [ ! -f manuscript/manuscript.md ]; then echo "no manuscript/manuscript.md yet"; exit 0; fi; \

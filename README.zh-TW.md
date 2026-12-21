@@ -15,6 +15,7 @@
 - **抓「默默出錯」的測試**：用已知答案的合成陷阱資料，抓出偽重複、樣本錯位、分母錯誤與 ID 被轉型；數值基準會抓出改變結果的重構。每張圖都要經過渲染後檢查與人工確認。
 - **原始資料保護與 checksum 清單**：`data/raw/` 只能新增、不能改動；每次分析前都會先跑 `make verify-raw` 檢查。
 - **一個實際跑完的範例：**[`examples/crc-lee2020/`](examples/crc-lee2020/) 以病人為單位重新分析一份公開的大腸直腸癌單細胞研究。它的事先登記結果是「在陽性對照關卡停止、未發出判定」；其餘內容是有標註的事後偏離分析，以及一份待驗證的假說清單。請從它的[報告](examples/crc-lee2020/REPORT.zh-TW.md)（[English](examples/crc-lee2020/REPORT.md)）讀起，可以看到關卡、審核與計畫修訂在出狀況時實際長什麼樣子。
+  - **看範例呈現：**[逐張簡報導覽](examples/crc-lee2020/slides/README.zh-TW.md)（[English](examples/crc-lee2020/slides/README.md)）——26 張投影片與講稿，直接在 GitHub 上顯示；另有 [PDF](examples/crc-lee2020/slides/crc-lee2020_walkthrough.zh-TW.pdf) 與 [PowerPoint](examples/crc-lee2020/slides/crc-lee2020_walkthrough.zh-TW.pptx)。
 
 完整說明：[`bioinfo-research-team/README.zh-TW.md`](bioinfo-research-team/README.zh-TW.md) · 版本紀錄：[`CHANGELOG.zh-TW.md`](bioinfo-research-team/CHANGELOG.zh-TW.md)
 

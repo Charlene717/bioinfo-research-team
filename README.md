@@ -15,6 +15,7 @@ A Claude Code plugin that turns Claude into a bioinformatics research and public
 - **Tests for silent statistical errors.** Synthetic known-answer traps catch pseudoreplication, sample misalignment, wrong denominators and ID coercion; a numerical baseline catches refactors that change results. Figures need a rendered-image check and a human sign-off.
 - **Raw-data guard and checksum manifest.** Files can be added to `data/raw/` but never changed, and `make verify-raw` checks them before every analysis.
 - **A worked example, run end to end:** [`examples/crc-lee2020/`](examples/crc-lee2020/) re-analyses a public colorectal-cancer single-cell study at patient level. Its pre-registered result is "stopped at a positive control — no verdict issued"; the rest is a labelled post-data deviation analysis and a ledger of hypotheses to test. Start with its [report](examples/crc-lee2020/REPORT.md) ([繁體中文](examples/crc-lee2020/REPORT.zh-TW.md)); it shows what the gates, audits and amendments look like when something goes wrong.
+  - **See it presented:** [slide-by-slide walkthrough](examples/crc-lee2020/slides/README.md) ([繁體中文](examples/crc-lee2020/slides/README.zh-TW.md)) — 26 slides with speaker notes, shown directly on GitHub; also as [PDF](examples/crc-lee2020/slides/crc-lee2020_walkthrough.en.pdf) and [PowerPoint](examples/crc-lee2020/slides/crc-lee2020_walkthrough.en.pptx).
 
 Full documentation: [`bioinfo-research-team/README.md`](bioinfo-research-team/README.md) · Changes: [`CHANGELOG.md`](bioinfo-research-team/CHANGELOG.md)
 
