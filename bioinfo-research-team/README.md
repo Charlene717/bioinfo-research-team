@@ -2,7 +2,7 @@
 
 **English** | [繁體中文](README.zh-TW.md)
 
-A Claude Code plugin that splits the path from a research question to a submittable paper across 12 specialist AI agents and 12 workflows (slash commands). The main session acts as the PI's chief of staff and coordinates the team. Work must pass five quality gates, which a script recomputes from the report files instead of trusting ticked boxes, and the raw data are protected from modification.
+A Claude Code plugin that splits the path from a research question to a submittable paper across 16 specialist AI agents and 12 workflows (slash commands). The main session acts as the PI's chief of staff and coordinates the team. Work must pass five quality gates, which a script recomputes from the report files instead of trusting ticked boxes, and the raw data are protected from modification.
 
 > Design principle: **every number traces back to a file, every citation is verified, every figure has a script, and no conclusion goes beyond the evidence.**
 
@@ -24,6 +24,10 @@ A Claude Code plugin that splits the path from a research question to a submitta
 | `peer-reviewer` | Internal peer reviewer (a strict but fair Reviewer 2): novelty, rigour, text–figure consistency, over-claiming | `manuscript/review-round-N.md` | opus |
 | `reproducibility-engineer` | Reproducibility engineer: clean-environment rerun, version pinning, code release, data deposition | `docs/reproducibility-report.md` | sonnet |
 | `submission-strategist` | Submission strategist: journal selection, predatory-journal screening, submission checklist, suggested reviewers, decision-letter triage | `submission/` | sonnet |
+| `example-curator` | Example curator: knows every worked example and what a complete results package contains; checks a planned package against it | checklist in the project's `docs/` | sonnet |
+| `visualization-specialist` | Visualization specialist: the right chart for each question, standard designs (volcano, dot plot, box plot, heat map), numbers under every chart | chart specifications and code for the results page | sonnet |
+| `interface-designer` | Interface designer: layout, navigation, wording and usability of the interactive results page | page structure and text | sonnet |
+| `mechanism-illustrator` | Mechanism illustrator: draws the working model as a clickable cartoon whose every element links to data and a citation | hand-written SVG and its link table | sonnet |
 
 Agents hand work to each other through **project files** rather than by talking to each other, so every step leaves an auditable record. Shared files (`PROJECT.md`, the lab notebook, `RESULTS-SUMMARY.md`, `config/config.yaml`) are written only by the main session. Agents running in parallel each write their own files (`results/summary/aim-N.md`, `config/aim-N.yaml`, `refs/partial/`), so they cannot overwrite each other.
 
@@ -125,7 +129,7 @@ workflow/slurm/job.sbatch  cluster job template
 
 ## Analysis skills
 
-The team uses ten tested procedures (the routing table is in `skills/team/SKILL.md`). They ship in `skills/` next to the workflows and can also be used on their own. If your account already has a personal skill of the same name, the team uses yours and you will see both copies in the skill list; the plugin's copy is the one prefixed `bioinfo-research-team:`. `seq-preprocessing-consulting`, `cutandrun-preprocessing`, `bulk-enrichment-workflow`, `multiomics-integration`, `method-agreement-analysis`, `scrna-interactive-site`, `scrna-results-delivery`, `research-results-deck-workflow`, `research-folder-layout`, `bioinfo-tutor`. They are written in Traditional Chinese.
+The team uses ten tested procedures plus three skills added in 0.9.0 — `geneset-library` (bundled gene sets), `scrna-preprocessing-qc` (default single-cell preprocessing with two-tool consensus doublet removal) and `project-cost-estimate` (token and cost plans before work starts) (the routing table is in `skills/team/SKILL.md`). They ship in `skills/` next to the workflows and can also be used on their own. If your account already has a personal skill of the same name, the team uses yours and you will see both copies in the skill list; the plugin's copy is the one prefixed `bioinfo-research-team:`. `seq-preprocessing-consulting`, `cutandrun-preprocessing`, `bulk-enrichment-workflow`, `multiomics-integration`, `method-agreement-analysis`, `scrna-interactive-site`, `scrna-results-delivery`, `research-results-deck-workflow`, `research-folder-layout`, `bioinfo-tutor`. `geneset-library` bundles the MSigDB human core gene sets (CC BY 4.0, with provenance and a fixed theme layer) for when no gene-set source is supplied or the network is blocked; an optional extended pack and the mouse release are published separately. They are written in Traditional Chinese.
 
 ## Safeguards against silent errors
 
@@ -199,8 +203,8 @@ The team uses ten tested procedures (the routing table is in `skills/team/SKILL.
 ```
 bioinfo-research-team/
 ├── .claude-plugin/plugin.json      (marketplace.json is at the repository root)
-├── agents/            12 agents
-├── skills/            12 workflows + 10 analysis skills (new-project contains the project template assets/project-template/ and scripts/scaffold.sh)
+├── agents/            16 agents
+├── skills/            12 workflows + 13 analysis and team skills (new-project contains the project template assets/project-template/ and scripts/scaffold.sh)
 ├── hooks/             hooks.json · protect-raw-data.sh · protect_raw_data.py · session-context.sh · team-context.md
 ├── tests/             test_protect_raw_data.py (hook regression tests)
 ├── private/           local-only files (git-ignored; only the READMEs and the template are public)

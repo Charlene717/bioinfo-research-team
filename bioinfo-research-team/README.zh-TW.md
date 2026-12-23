@@ -2,7 +2,7 @@
 
 [English](README.md) | **繁體中文**
 
-一個 Claude Code plugin，把「從研究問題到可投稿論文」拆成 12 位各有專長的 AI 成員與 12 個工作流（斜線指令），由主對話（你的 PI 幕僚）統籌、強制通過五道品質門檻（由腳本從報告檔重新判定，不靠勾選），並保護原始資料不被改動。
+一個 Claude Code plugin，把「從研究問題到可投稿論文」拆成 16 位各有專長的 AI 成員與 12 個工作流（斜線指令），由主對話（你的 PI 幕僚）統籌、強制通過五道品質門檻（由腳本從報告檔重新判定，不靠勾選），並保護原始資料不被改動。
 
 > 設計原則：**每個數字都能追溯到檔案、每個引用都經過驗證、每張圖都有腳本、每個結論不超過證據。**
 
@@ -24,6 +24,10 @@
 | `peer-reviewer` | 同儕審稿人（嚴格但公正的 Reviewer 2）：新穎性、嚴謹度、圖文一致、過度宣稱 | `manuscript/review-round-N.md` | opus |
 | `reproducibility-engineer` | 可重現性工程師：乾淨環境重跑、版本鎖定、程式碼釋出、資料存放 | `docs/reproducibility-report.md` | sonnet |
 | `submission-strategist` | 投稿策略師：選刊、掠奪性期刊篩檢、投稿清單、推薦審稿人、決定信分流 | `submission/` | sonnet |
+| `example-curator` | 範例專家：熟悉每個範例與完整結果包該有的內容，替規劃中的結果包對照檢查 | 專案 `docs/` 裡的檢查表 | sonnet |
+| `visualization-specialist` | 視覺化專家：替每個問題選對圖、標準設計（火山圖、氣泡圖、盒鬚圖、熱圖）、每張圖附實際數字 | 結果網頁的圖表規格與程式 | sonnet |
+| `interface-designer` | 介面設計專家：互動結果網頁的版面、導覽、用字與易用性 | 頁面結構與文字 | sonnet |
+| `mechanism-illustrator` | 機制圖繪製專家：把機制模型畫成可點的卡通圖，每個元素都連到數據與文獻 | 手寫 SVG 與連結表 | sonnet |
 
 成員之間透過**專案檔案**交接（不是互相對話），所以每一步都留下可稽核的紀錄。共用檔（`PROJECT.md`、lab notebook、`RESULTS-SUMMARY.md`、`config/config.yaml`）只由主對話寫入；平行執行的成員各寫各的檔（`results/summary/aim-N.md`、`config/aim-N.yaml`、`refs/partial/`），不會互相覆蓋。biostatistician 與 peer-reviewer 採「兩段式閱讀」：先只看表格與程式碼形成判斷，再讀分析師的敘事，以減少被敘事帶著走。
 
@@ -123,7 +127,7 @@ workflow/slurm/job.sbatch  叢集工作範本
 
 ## 分析 skill
 
-團隊會用到十個實際用過的分析流程（對照表在 `skills/team/SKILL.md`）。它們和工作流一起放在 `skills/`，也可以單獨使用。如果你的帳號裡已經有同名的個人 skill，團隊會用你的那一份，skill 清單裡會同時看到兩份；名稱前面有 `bioinfo-research-team:` 的是 plugin 內附的那一份。`seq-preprocessing-consulting`、`cutandrun-preprocessing`、`bulk-enrichment-workflow`、`multiomics-integration`、`method-agreement-analysis`、`scrna-interactive-site`、`scrna-results-delivery`、`research-results-deck-workflow`、`research-folder-layout`、`bioinfo-tutor`。
+團隊會用到十個實際用過的分析流程，外加 0.9.0 新增的三個 skill：`geneset-library`（內附基因集合）、`scrna-preprocessing-qc`（以兩個工具共識刪除雙聯體為預設的單細胞前處理）、`project-cost-estimate`（開工前的用量與費用方案）（對照表在 `skills/team/SKILL.md`）。它們和工作流一起放在 `skills/`，也可以單獨使用。如果你的帳號裡已經有同名的個人 skill，團隊會用你的那一份，skill 清單裡會同時看到兩份；名稱前面有 `bioinfo-research-team:` 的是 plugin 內附的那一份。`seq-preprocessing-consulting`、`cutandrun-preprocessing`、`bulk-enrichment-workflow`、`multiomics-integration`、`method-agreement-analysis`、`scrna-interactive-site`、`scrna-results-delivery`、`research-results-deck-workflow`、`research-folder-layout`、`bioinfo-tutor`。`geneset-library` 內附 MSigDB 人類核心基因集合（CC BY 4.0，含來源紀錄與固定主題層），用於使用者沒提供基因集合或網路被擋時；選用的擴充包與小鼠版另行發布。
 
 ## 防止「默默出錯」的機制
 
@@ -183,8 +187,8 @@ workflow/slurm/job.sbatch  叢集工作範本
 ```
 bioinfo-research-team/
 ├── .claude-plugin/plugin.json      （marketplace.json 在 repo 根目錄）
-├── agents/            12 位成員
-├── skills/            12 個工作流＋10 個分析 skill（new-project 內含專案範本 assets/project-template/ 與 scripts/scaffold.sh）
+├── agents/            16 位成員
+├── skills/            12 個工作流＋13 個分析與團隊 skill（new-project 內含專案範本 assets/project-template/ 與 scripts/scaffold.sh）
 ├── hooks/             hooks.json · protect-raw-data.sh · protect_raw_data.py · session-context.sh · team-context.md
 ├── tests/             test_protect_raw_data.py（hook 回歸測試）
 ├── private/           本機私檔（git 忽略；只有 README 與範本公開）

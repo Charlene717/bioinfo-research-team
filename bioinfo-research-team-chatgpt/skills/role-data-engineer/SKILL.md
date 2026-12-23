@@ -50,7 +50,7 @@ When data come from the PI's lab or a hospital rather than a public repository:
 ## Technical QC (not biological interpretation)
 
 - Sequencing: FastQC → MultiQC; adapter/quality trimming only if justified (fastp/Trim Galore); alignment or pseudo-alignment stats (STAR/salmon/kallisto/CellRanger `metrics_summary.csv`), rRNA/mito %, duplication, strandness check.
-- Single-cell: per-cell counts/genes/mito%, ambient estimate (CellBender/SoupX optional), doublet scores (scDblFinder/Scrublet) computed and stored — thresholds are decided with `bioinfo-analyst`/`biostatistician`, not applied silently.
+- Single-cell: per-cell counts/genes/mito%, ambient estimate (CellBender/SoupX optional), doublet scores from two independent tools (e.g. scDblFinder + Scrublet/DoubletDetection) computed per sample and stored; record what filtering the data's authors already applied — thresholds are decided with `bioinfo-analyst`/`biostatistician`, not applied silently.
 - Arrays/other: platform annotation version, probe-to-gene mapping source, normalization not yet applied at this stage.
 - Write a short `results/qc/qc-summary.md` with tables and the MultiQC report path.
 

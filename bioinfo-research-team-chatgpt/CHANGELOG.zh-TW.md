@@ -2,10 +2,24 @@
 
 [English](CHANGELOG.md) | **繁體中文**
 
+## 0.9.0 — 2026-12-23
+
+- 新增 skill `project-cost-estimate` 與團隊規則 1c、1d：統籌者先判斷任務大小（輕量路徑或完整關卡），派工前提出快速／標準／完整三種方案與可刪減項目及用量範圍，記錄實際用量，超出就停下來詢問；審核迭代預設最多兩輪。附五種協作模式（分流、平行、評估迭代、接力、動態統籌）與團隊做法的對照表。
+
+- 新增 skill `scrna-preprocessing-qc`：團隊預設的單細胞前處理與品質管制流程。雙聯體用兩個獨立工具逐樣本偵測，只刪兩者都判定的細胞；一律印出交集、聯集與預期數；參數在第一次執行前定案；細胞集有版本號。`charlene-analyst`、`bioinfo-analyst`、`data-engineer`、`biostatistician` 都已改為依此執行。
+
+### 新增
+- **`geneset-library` skill。** 內附 MSigDB 2026.2 人類核心基因集合（11 個資料庫、14,179 組，CC BY 4.0，已排序並 gzip），固定的取得順序（使用者檔案、重新下載、擴充包、內附核心包）、每次分析都要記錄的來源列、`resolve_genesets.py`（輸出基因符號或 Entrez 的 GMT）、`annotate_themes.py` 與事先算好的固定主題層（Hallmark 過程類別、GO generic slim、資料庫層；Reactome 層因建置時無法取得 Reactome 檔案，暫未附上）。全部由 `build_library.py` 重建，所以加入小鼠版只需再跑一次。KEGG Legacy 與 BioCarta 不轉發；KEGG MEDICUS（依 MSigDB 授權頁為 CC BY-SA 4.0）不放進核心包，只放在另行發布的擴充包。`bulk-enrichment-workflow` 的 M1、M5 已改用它，M5 的主題改成「固定層＋看結果前寫好的選用專案層」。
+- **結果交付包新增四位成員。** 範例專家（`example-curator`）對照既有範例維護交付包檢查表，指出缺什麼、哪裡太單薄；視覺化專家（`visualization-specialist`）負責互動圖表與圖表之間的連動（任何基因名稱都能開出盒鬚圖；火山圖採標準設計）；介面設計專家（`interface-designer`）負責版面、導覽、搜尋，以及把材料與方法、參考文獻做成可以瀏覽的頁面；機制圖繪製專家（`mechanism-illustrator`）把工作模型畫成由程式產生的 SVG 卡通圖，點細胞和箭頭可以看到背後的數據。`/team` 的成員表與分析 skill 對照表已改為把網頁工作分派給他們；圖表設計師維持負責靜態圖。
+- **團隊會議記錄**（`/team` 規則 15）。成員只向協調者回報，彼此不對話，所以一個決定是怎麼來的，過去分散在實驗紀錄本、審核文件和對話裡。現在協調者會維護 `notebook/MEETING-MINUTES.md`，在每個階段結束和每次停下來之前更新：決定一覽表（誰決定、何時、記錄在哪，包含沒有經過 PI 的決定和暫定的決定）、依議題分節（誰提出、每位成員怎麼說、決定、負責人、未決事項、來源檔案）、待辦事項，以及這份記錄沒有包含的內容。可以在旁邊放一份翻譯版。專案新增：會議記錄範本、`tools/minutes_to_docx.py` 與 `make minutes`（由 Markdown 產生 Word 檔，需要 `python-docx`）。`CLAUDE.md`、`AGENTS.md` 和「共用檔案只有一位寫入者」的規則都已納入這個檔案。
+
 ## 0.8.1 — 2026-12-21
 
 ### 新增
 - 範例現在有簡報：`examples/crc-lee2020/slides/` 內含 26 張的中英文導覽簡報（附講稿的 PowerPoint、PDF，以及一頁會在 GitHub 上逐張顯示投影片與講稿的 Markdown），由 `make slides` 建置。repo 首頁 README 已加上連結。plugin 本身沒有變動。
+
+### 修正（打包）
+- 發布壓縮檔不再帶有唯讀檔案。0.8.0 把範例裡受寫入保護的 `data/raw/.gitkeep` 以唯讀打包，導致下一次在 Windows 執行 `git update-from-zip` 時以「Permission denied」中止。
 
 ## 0.8.0 — 2026-12-19
 

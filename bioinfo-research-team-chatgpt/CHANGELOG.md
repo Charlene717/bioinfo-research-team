@@ -2,10 +2,24 @@
 
 **English** | [繁體中文](CHANGELOG.zh-TW.md)
 
+## 0.9.0 — 2026-12-23
+
+- New skill `project-cost-estimate` and team rules 1c–1d: the orchestrator sizes each request (lightweight path vs. full gated chain), offers quick / standard / full plans with token ranges and trimmable items before delegating, logs usage, stops to ask on overrun, and caps audit–revise loops at two rounds. Includes a table mapping the five collaboration patterns (routing, parallel, evaluate-iterate, relay, dynamic orchestration) to the team.
+
+- New skill `scrna-preprocessing-qc`: the team's default single-cell preprocessing and QC flow. Doublets are found with two independent tools per sample and only consensus calls are removed; the intersection, union and expected counts are always printed; parameters are fixed before the first fit; the cell set is versioned. `charlene-analyst`, `bioinfo-analyst`, `data-engineer` and `biostatistician` now follow it.
+
+### Added
+- **`geneset-library` skill.** Bundles the MSigDB 2026.2 human core gene sets (11 collections, 14,179 sets, CC BY 4.0, gzipped and sorted) with a fixed resolution order (your file, fresh download, extended pack, bundled core), a provenance row for every analysis, `resolve_genesets.py` (writes GMTs, symbols or Entrez), `annotate_themes.py` and a precomputed fixed theme layer (Hallmark process categories, GO generic slim, collection layer; the Reactome layer is not shipped yet because the Reactome files could not be fetched when it was built). Everything is rebuilt by `build_library.py`, so the mouse release is one more run. KEGG Legacy and BioCarta are not redistributed; KEGG MEDICUS (CC BY-SA 4.0 per the MSigDB licence page) is kept out of the core and goes only in the separately published extended pack. `bulk-enrichment-workflow` M1 and M5 now use it, and M5 frames themes as a fixed layer plus an optional project layer written before the results are seen.
+- **Four new members for results packages.** `example-curator` (範例專家) keeps a package checklist against the worked examples and says what is missing or thin; `visualization-specialist` (視覺化專家) owns the interactive charts and the links between them (any gene name opens its box plot; standard volcano design); `interface-designer` (介面設計專家) owns layout, navigation, search, and Materials and Methods and References as navigable pages; `mechanism-illustrator` (機制圖繪製專家) draws the working model as a generated SVG cartoon whose cells and arrows open the data behind them. The `/team` roster and the analysis-skill table route page work to them; `figure-designer` keeps static figures.
+- **Team minutes** (`/team` rule 15). The members report to the orchestrator and never talk to each other, so how a decision came about used to be spread over the lab notebook, the audit files and the chat. The orchestrator now keeps `notebook/MEETING-MINUTES.md` and updates it at the end of every phase and before each stop: a decisions table (who decided, when, where it is recorded — including decisions taken without the PI and provisional ones), one section per topic (who raised it, what each member said, decision, owner, what is open, sources), action items, and what the minutes leave out. A translated copy can sit beside it. New project files: the minutes template, `tools/minutes_to_docx.py` and `make minutes` (Word copies from the Markdown; needs `python-docx`). `CLAUDE.md`, `AGENTS.md` and the one-writer rule name the new file.
+
 ## 0.8.1 — 2026-12-21
 
 ### Added
 - The worked example now has a presentation: `examples/crc-lee2020/slides/` holds a 26-slide walkthrough in English and Traditional Chinese (PowerPoint with speaker notes, PDF, and a Markdown page that shows every slide with its notes on GitHub), built by `make slides`. The repository README links to it. The plugin itself is unchanged.
+
+### Fixed (packaging)
+- Release zips no longer carry read-only files. The example's write-protected `data/raw/.gitkeep` was packed read-only in 0.8.0, which made the next `git update-from-zip` stop with "Permission denied" on Windows.
 
 ## 0.8.0 — 2026-12-19
 

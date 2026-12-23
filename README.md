@@ -8,8 +8,8 @@ A Claude Code plugin that turns Claude into a bioinformatics research and public
 
 ## What is inside
 
-- **12 agents.** Literature scout, domain biologist, study designer, data engineer, a lead analyst built on the author's own single-cell / multi-omics experience, a supporting analyst, statistical auditor, figure designer, manuscript writer, internal peer reviewer, reproducibility engineer, and submission strategist.
-- **10 analysis skills**, included in the same plugin: sequencing-provider data intake and nf-core preprocessing, CUT&RUN, enrichment after DE, two-layer multi-omics integration, method agreement, interactive single-cell results pages, results hand-over, bilingual results decks, research folder layout, and a bioinformatics tutor.
+- **16 agents.** Literature scout, domain biologist, study designer, data engineer, a lead analyst built on the author's own single-cell / multi-omics experience, a supporting analyst, statistical auditor, figure designer, manuscript writer, internal peer reviewer, reproducibility engineer, submission strategist, plus four presentation specialists (example curator, visualization specialist, interface designer, mechanism illustrator).
+- **13 analysis and team skills**, included in the same plugin (new in 0.9.0: a bundled gene-set library for offline use, the default single-cell preprocessing and QC flow with two-tool consensus doublet removal, and a token / cost estimate with quick, standard and full plans): sequencing-provider data intake and nf-core preprocessing, CUT&RUN, enrichment after DE, two-layer multi-omics integration, method agreement, interactive single-cell results pages, results hand-over, bilingual results decks, research folder layout, and a bioinformatics tutor.
 - **12 workflows**: `/new-project`, `/lit-review`, `/plan-study`, `/analyze`, `/make-figures`, `/draft-paper`, `/review-paper`, `/repro-check`, `/submit`, `/respond-reviewers`, `/paper-pipeline`, `/team`.
 - **Quality gates G1–G5.** These cover plan approval, statistical audit, internal review, reproducibility and submission checklist. `make gates` checks them against the reports instead of ticked boxes.
 - **Tests for silent statistical errors.** Synthetic known-answer traps catch pseudoreplication, sample misalignment, wrong denominators and ID coercion; a numerical baseline catches refactors that change results. Figures need a rendered-image check and a human sign-off.
@@ -27,7 +27,7 @@ Full documentation: [`bioinfo-research-team/README.md`](bioinfo-research-team/RE
 /plugin install bioinfo-research-team@bioinfo-research-team
 ```
 
-That one plugin contains everything: the team, the workflows and the ten analysis skills. Updating it updates all of them.
+That one plugin contains everything: the team, the workflows and the analysis skills. Updating it updates all of them.
 
 **Claude account** (chat, Cowork and cloud sessions; also syncs down to Claude Code): open the Plugins page, choose "Add", then either "Add marketplace" with this repository, or "Upload plugin" with `bioinfo-research-team-claude-<version>.zip` from a release (built by `tools/build_release.py`).
 
@@ -43,7 +43,7 @@ Other options, such as loading with `--plugin-dir` or copying into `~/.claude` w
 
 ## Keeping GitHub, the Claude account and ChatGPT in step (maintainers)
 
-GitHub is the single source of truth. Edit only `bioinfo-research-team/`; `bioinfo-research-team-chatgpt/` is generated. The ten analysis skills (listed in `tools/analysis_skills.txt`) live in `bioinfo-research-team/skills/` next to the workflows.
+GitHub is the single source of truth. Edit only `bioinfo-research-team/`; `bioinfo-research-team-chatgpt/` is generated. The analysis skills (listed in `tools/analysis_skills.txt`) live in `bioinfo-research-team/skills/` next to the workflows.
 0. If you changed an analysis skill in your Claude account: `python tools/sync_account_skills.py` pulls the latest versions into the repository and de-identifies them.
 1. Bump `version` in `bioinfo-research-team/.claude-plugin/plugin.json` and add a changelog entry in both languages.
 2. `python tools/build_chatgpt_plugin.py` regenerates the ChatGPT edition.

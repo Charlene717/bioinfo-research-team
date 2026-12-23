@@ -2,6 +2,7 @@
 
 ## 來源
 
+- **先決定用哪一份集合**：使用者有給檔案就用使用者的；沒有、或網路被擋時，用 `geneset-library`（取得順序：使用者檔案 → 重新下載 → 擴充包 → 內附核心包；內附的是 MSigDB 人類版）：`python3 ../geneset-library/scripts/resolve_genesets.py --out 00_基因集合/ --collections H REACTOME GO_BP`。它會寫出 `geneset_provenance.tsv`（資料庫、版本、日期、sha256、來源層、授權），**放進結果資料夾，並寫進方法文字**；內附版本過舊時會警告，要問使用者要不要換新版。使用者沒有偏好時預設只跑 Hallmark + Reactome + GO BP，其餘資料庫要使用者要求才加（先問）。小鼠版內附前，仍用下面的 msigdbr 做法。KEGG Legacy 與 BioCarta 不內附（授權），要用請使用者自己提供檔案。
 - MSigDB 最新版（例：2026.1），資料取自 R 套件 msigdbr 的資料套件 **msigdbrdata**（例：26.1.0）。網路受限時可直接下載它的 `sysdata.rda`：`https://raw.githubusercontent.com/igordot/msigdbdf/main/R/sysdata.rda`。
 - 小鼠用 MSigDB 的**小鼠原生集合**（`db_target_species = MM`，MGI 基因符號），不要拿人類集合直接轉大小寫。
 - **KEGG** 在 MSigDB 只有人類版（C2 CP:KEGG_LEGACY、CP:KEGG_MEDICUS）：用 babelgene 的人鼠直系同源（HCOP）轉換，只保留至少 3 個資料庫支持的對應（`support_n >= 3`）。babelgene 的 `sysdata.rda`：`https://raw.githubusercontent.com/igordot/babelgene/master/R/sysdata.rda`。
@@ -33,5 +34,5 @@ Rscript scripts/build_genesets.R msigdbrdata_sysdata.rda babelgene_sysdata.rda 0
 
 ## 檢查
 
-- 每個 gmt 的集合數與 `geneset_summary.csv` 一致。
+- 每個 gmt 的集合數與 `geneset_summary.csv` 一致（用 geneset-library 時，與 `geneset_provenance.tsv` 的 `n_sets` 一致）。
 - 基因符號和 DE 表的符號系統相同（例如 GENCODE 的 gene_name）；隨機抽 20 個集合，看與 DE 表的交集比例。

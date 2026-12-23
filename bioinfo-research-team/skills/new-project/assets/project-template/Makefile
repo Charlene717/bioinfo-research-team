@@ -5,7 +5,7 @@ SHELL := /bin/bash
 R      ?= Rscript
 PY     ?= python
 
-.PHONY: all dirs data manifest verify-raw analysis figures manuscript test traps baseline gates clean-derived
+.PHONY: all dirs data manifest verify-raw analysis figures manuscript test traps baseline gates minutes clean-derived
 
 all: data analysis figures manuscript
 
@@ -60,6 +60,9 @@ baseline:        ## lock current results/tables/*.tsv as the numerical baseline 
 
 gates:           ## recompute G1–G5 from the report files and compare with PROJECT.md
 	@bash tools/check-gates.sh
+
+minutes:         ## Word copies of the team minutes (notebook/MEETING-MINUTES*.md -> .docx; needs python-docx)
+	@$(PY) tools/minutes_to_docx.py
 
 clean-derived:   ## remove regenerable outputs (never touches data/raw)
 	rm -rf results/objects/* results/diagnostics/* figures/output/*

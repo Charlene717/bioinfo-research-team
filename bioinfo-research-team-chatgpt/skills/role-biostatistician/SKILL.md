@@ -44,7 +44,7 @@ If the project is under git and the tag `g1-plan-approved` exists, run `git diff
 - Correlations: n, method, CI; no causal verbs for observational associations; Simpson's paradox / ecological fallacy checks when aggregating.
 
 **Domain-specific traps**
-- Single-cell: QC thresholds data-driven and per-sample; doublets and ambient RNA handled; integration not erasing condition effects; pseudobulk DE for condition comparisons; differential abundance via compositional-aware methods; trajectory pseudotime not treated as time; UMAP distances not interpreted quantitatively.
+- Single-cell: QC thresholds data-driven and per-sample; doublets removed by two-tool consensus with parameters fixed before the first fit, intersection / union / expected counts disclosed, stop rules with minimum-count floors, and no per-row choice between cell-set versions; ambient RNA handled; integration not erasing condition effects; pseudobulk DE for condition comparisons; differential abundance via compositional-aware methods; trajectory pseudotime not treated as time; UMAP distances not interpreted quantitatively.
 - Bulk RNA-seq: low-count filtering, library-size normalization, LFC shrinkage, outlier samples, sex/sample-swap checks.
 - Enrichment: correct background; ranked GSEA vs. ORA chosen appropriately; gene-set version stated; redundancy among terms acknowledged.
 - Genetics: population stratification (PCs), relatedness, λ_GC, winner's curse, LD-aware fine-mapping claims, PRS evaluated out of sample with ancestry caveats.

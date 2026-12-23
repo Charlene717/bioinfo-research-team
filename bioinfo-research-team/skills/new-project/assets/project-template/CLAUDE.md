@@ -29,6 +29,7 @@ figures/scripts/      one script per figure; figures/output/ pdf+png; figures/le
 manuscript/           manuscript.md (pandoc), claims.md, cover-letter.md, review-round-N.md, response-to-reviewers.md, CHANGELOG.md
 submission/           journal-shortlist.md, checklist-<journal>.md, reviewers.md, deposition/
 notebook/LAB-NOTEBOOK.md   dated entries: what / why / outcome (including dead ends); agents return entries, the orchestrator appends them
+notebook/MEETING-MINUTES.md  team minutes by topic: who raised what, what each member said, decisions (and who took them), owners, open items; `make minutes` writes Word copies
 qc/stats-audit/       biostatistician's verification scripts
 tests/                smoke, trap (synthetic known-answer), baseline and regression tests — `make test`
 tools/                check-gates.sh, raw-manifest.sh, make_trap_data.py (make traps), lock_baseline.py (make baseline)
@@ -44,11 +45,11 @@ tools/                check-gates.sh, raw-manifest.sh, make_trap_data.py (make t
 7. **Reproducible by a stranger.** Seeds, versions, lockfiles, config, logs; `make all` (or the workflow) regenerates everything from `data/raw/`.
 8. **Ethics and access.** `PROJECT.md` records the data class and IRB/ethics approval before G1. Controlled-access data follow their agreements; local human data are de-identified with coded sample IDs before entering the project; nothing identifying is committed; sample- or patient-level information never goes into web searches or any external service.
 9. **Git hygiene.** Commit small, message in English, never commit data contents, `results/objects/`, secrets (the manifest and sample sheet are committed). Push before ending a session when a remote exists.
-10. **Align, then act; hand off when you stop.** Restate the task in ≤ 5 lines (goal, inputs, environment, files to change, stop points) before running a workflow; leave `notebook/HANDOFF.md` current at the end of each session.
+10. **Align, then act; hand off when you stop.** Restate the task in ≤ 5 lines (goal, inputs, environment, files to change, stop points) before running a workflow; leave `notebook/HANDOFF.md` and the team minutes (`notebook/MEETING-MINUTES.md`) current at the end of each session.
 11. **Hard rules live in hooks and tests, not prose.** Raw data are guarded by a hook and `make verify-raw`; statistical traps and numerical baselines by `make test`; gates by `make gates`. If a rule matters, give it a check.
 12. **Large files and clusters.** Never read a large file whole into the conversation (use `head`, summaries, scripts); on a cluster follow `docs/compute.md` (no heavy work on login nodes; test on a subsample first).
 13. **Figures are looked at.** Every rendered figure is viewed by the agent that made it and checked by a human before release (`figures/qc-log.md`).
-14. **One writer per shared file.** Only the orchestrator edits `PROJECT.md`, `notebook/LAB-NOTEBOOK.md`, `results/RESULTS-SUMMARY.md`, and `config/config.yaml` while agents run in parallel; agents return notebook entries and proposed config changes in their reports.
+14. **One writer per shared file.** Only the orchestrator edits `PROJECT.md`, `notebook/LAB-NOTEBOOK.md`, `notebook/MEETING-MINUTES.md`, `results/RESULTS-SUMMARY.md`, and `config/config.yaml` while agents run in parallel; agents return notebook entries and proposed config changes in their reports.
 
 ## Quality gates (the orchestrator enforces these; `make gates` recomputes them from the files — ☑ in PROJECT.md must agree)
 - **G1 Plan approved**: `docs/study-plan.md` exists; latest `docs/stats-audit/plan-round-N.md` verdict APPROVE(…); data class and IRB fields filled; PI signed off → commit + git tag `g1-plan-approved` (later changes: decision-log row + tag `g1-plan-amend-<n>`; the tag is never moved).

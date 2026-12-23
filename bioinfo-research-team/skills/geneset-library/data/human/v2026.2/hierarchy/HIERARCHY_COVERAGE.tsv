@@ -1,0 +1,35 @@
+source	collection	n_sets	n_mapped	n_multi_parent_top_level	n_unassigned	status
+msigdb_collection	C1	302	302	0	0	collection layer; every set sits in exactly one collection
+msigdb_collection	C2:CGP	3560	3560	0	0	collection layer; every set sits in exactly one collection
+msigdb_collection	C2:CP	19	19	0	0	collection layer; every set sits in exactly one collection
+msigdb_collection	C2:CP:PID	196	196	0	0	collection layer; every set sits in exactly one collection
+msigdb_collection	C2:CP:REACTOME	1867	1867	0	0	collection layer; every set sits in exactly one collection
+msigdb_collection	C2:CP:WIKIPATHWAYS	927	927	0	0	collection layer; every set sits in exactly one collection
+msigdb_collection	C3:MIR:MIRDB	2377	2377	0	0	collection layer; every set sits in exactly one collection
+msigdb_collection	C3:MIR:MIR_LEGACY	221	221	0	0	collection layer; every set sits in exactly one collection
+msigdb_collection	C3:TFT:GTRD	504	504	0	0	collection layer; every set sits in exactly one collection
+msigdb_collection	C3:TFT:TFT_LEGACY	610	610	0	0	collection layer; every set sits in exactly one collection
+msigdb_collection	C4:3CA	148	148	0	0	collection layer; every set sits in exactly one collection
+msigdb_collection	C4:CGN	427	427	0	0	collection layer; every set sits in exactly one collection
+msigdb_collection	C4:CM	431	431	0	0	collection layer; every set sits in exactly one collection
+msigdb_collection	C5:GO:BP	6905	6905	0	0	collection layer; every set sits in exactly one collection
+msigdb_collection	C5:GO:CC	1094	1094	0	0	collection layer; every set sits in exactly one collection
+msigdb_collection	C5:GO:MF	1918	1918	0	0	collection layer; every set sits in exactly one collection
+msigdb_collection	C5:HPO	5932	5932	0	0	collection layer; every set sits in exactly one collection
+msigdb_collection	C6	189	189	0	0	collection layer; every set sits in exactly one collection
+msigdb_collection	C7:IMMUNESIGDB	4872	4872	0	0	collection layer; every set sits in exactly one collection
+msigdb_collection	C7:VAX	347	347	0	0	collection layer; every set sits in exactly one collection
+msigdb_collection	C8	866	866	0	0	collection layer; every set sits in exactly one collection
+msigdb_collection	C9	62	62	0	0	collection layer; every set sits in exactly one collection
+msigdb_collection	H	50	50	0	0	collection layer; every set sits in exactly one collection
+hallmark_paper_Liberzon2015_Table1	H	50	50	0	0	verified by two page reads, not by a human (see data/sources/hallmark_process_categories.SOURCE.txt)
+go_slim_generic	C5:GO:BP	6905	1842	436	5063	ontology file is an editors' snapshot
+go_slim_generic	C5:GO:CC	1094	541	80	553	ontology file is an editors' snapshot
+go_slim_generic	C5:GO:MF	1918	963	251	955	ontology file is an editors' snapshot
+go_top_branch	C5:GO:BP	6905	6861	1940	44	structural layer; editors' snapshot
+go_top_branch_L2	C5:GO:BP	6905	6851	2977	54	level 2 exists only for sets below a top branch (a set that is itself a top branch has none)
+go_top_branch	C5:GO:CC	1094	1094	320	0	structural layer; editors' snapshot
+go_top_branch_L2	C5:GO:CC	1094	1094	808	0	level 2 exists only for sets below a top branch (a set that is itself a top branch has none)
+go_top_branch	C5:GO:MF	1918	1918	69	0	structural layer; editors' snapshot
+go_top_branch_L2	C5:GO:MF	1918	1896	517	22	level 2 exists only for sets below a top branch (a set that is itself a top branch has none)
+reactome	C2:CP:REACTOME	1867	0	0	1867	no hierarchy shipped

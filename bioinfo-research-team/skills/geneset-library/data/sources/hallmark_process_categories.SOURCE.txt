@@ -1,0 +1,19 @@
+Hallmark process categories (8 categories, 50 gene sets)
+
+Source: Liberzon A, Birger C, Thorvaldsdottir H, Ghandi M, Mesirov JP, Tamayo P.
+  The Molecular Signatures Database (MSigDB) hallmark gene set collection.
+  Cell Syst 2015;1(6):417-425. PMID 26771021, DOI 10.1016/j.cels.2015.12.004, PMC4707969.
+  Table 1 ("Summary of the hallmark gene sets"), column "Process category".
+Obtained: 2026-12-21, from https://pmc.ncbi.nlm.nih.gov/articles/PMC4707969/ with the WebFetch tool
+  (a model-assisted page reader), asked twice in two different ways (grouped by category; row by row in
+  page order). Both answers agree on all 50 rows. Europe PMC full-text XML returned HTTP 500 and the
+  MSigDB hallmark page was not fetched, so there was no byte-level copy of the table.
+Name aliases: the page reader returned 4 names that differ from the MSigDB release names
+  (PANCREAS_BETA_CELL, UV_RESPONSE_DOWN, IL2_JAK_STAT5_SIGNALING, KRAS_SIGNALING_DOWN); they are mapped to
+  HALLMARK_PANCREAS_BETA_CELLS, _UV_RESPONSE_DN, _IL2_STAT5_SIGNALING, _KRAS_SIGNALING_DN (the only unmatched
+  release names, same biology). Column name_as_read_from_table keeps the original wording. Whether the reader
+  or the paper used the long form was not established.
+Verification done by build_library.py: every one of the 50 names exists in the MSigDB Hallmark collection
+  and each appears exactly once. NOT verified: a human has not compared the table with the printed paper
+  (reviewer: please spot-check before publishing).
+Mouse: MSigDB MH uses the same HALLMARK_* names; the same mapping is applied by name.

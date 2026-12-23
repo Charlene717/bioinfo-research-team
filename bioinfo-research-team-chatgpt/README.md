@@ -2,7 +2,7 @@
 
 **Generated** from `../bioinfo-research-team` by `tools/build_chatgpt_plugin.py`. Do not edit files here; edit the Claude plugin and regenerate.
 
-- 12 role skills (`role-*`), one per team member
+- 16 role skills (`role-*`), one per team member
 - the workflow skills (`team`, `new-project`, `plan-study`, `analyze`, …) and the ten analysis skills
 - no hooks: raw-data protection relies on `AGENTS.md`, `make verify-raw` and `make test`
 
