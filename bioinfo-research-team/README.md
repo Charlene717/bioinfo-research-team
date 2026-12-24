@@ -12,23 +12,22 @@ A Claude Code plugin that splits the path from a research question to a submitta
 
 | Agent | Role | Main outputs | Default model |
 |---|---|---|---|
-| `literature-scout` | Literature scout: searching, screening, **verifying every DOI/PMID**, novelty checks | `refs/literature-review.md`, `refs/references.bib`, `refs/search-log.md` | sonnet |
+| `literature-scout` | Literature scout: searching, screening, **verifying every DOI/PMID**, novelty checks | `refs/literature-review.md`, `refs/references.bib`, `refs/search-log.md` | opus |
 | `domain-expert` | Domain biologist: domain brief (expected cell types, markers, positive controls, tissue-specific artefacts), plan sense-check, biological plausibility of annotation and results, Discussion | `docs/domain-brief.md`, `docs/domain-review.md` | opus |
 | `study-designer` | Study designer: hypotheses, aims, dataset choice, pre-registered analysis, sample size, stopping rules | `docs/study-plan.md` | opus |
-| `data-engineer` | Data engineer: download / verify / immutable raw data, metadata curation, technical QC, environment and workflow | `data/`, `workflow/`, `environment.yml` | sonnet |
+| `data-engineer` | Data engineer: download / verify / immutable raw data, metadata curation, technical QC, environment and workflow | `data/`, `workflow/`, `environment.yml` | opus |
 | `charlene-analyst` | **Lead analyst, built on Charlene's own analysis experience**: scRNA-seq / snRNA-seq, bulk, deconvolution, methylation + RNA, multi-omics integration. Rules include number–reason–record; ambient correction then two doublet methods per lane; pseudobulk with proportion vs within-population decomposition; parallel scenarios; an "as in the proposal" baseline; a hypothesis ledger | `analysis/`, `results/summary/aim-N.md` (decision log + hypothesis ledger), `docs/analysis-conventions.md` | opus |
 | `bioinfo-analyst` | Supporting analyst: other data types (variants/GWAS, spatial-first, survival, ML), following `docs/analysis-conventions.md` | `analysis/`, `results/tables/`, `results/summary/aim-N.md` | opus |
 | `biostatistician` | Statistical auditor: pseudoreplication, confounding, multiple testing, double-dipping, effect sizes and CIs | `docs/stats-audit/plan-round-N.md`, `round-N.md` (with verdict; every round kept) | opus |
-| `figure-designer` | Figure designer: journal specs, colour-blind safe, one script per figure, legends | `figures/` | sonnet |
+| `figure-designer` | Figure designer: journal specs, colour-blind safe, one script per figure, legends | `figures/` | opus |
 | `manuscript-writer` | Manuscript writer: claim–evidence table, IMRaD, reproducible Methods, cover letter, response to reviewers | `manuscript/` | opus |
 | `peer-reviewer` | Internal peer reviewer (a strict but fair Reviewer 2): novelty, rigour, text–figure consistency, over-claiming | `manuscript/review-round-N.md` | opus |
-| `reproducibility-engineer` | Reproducibility engineer: clean-environment rerun, version pinning, code release, data deposition | `docs/reproducibility-report.md` | sonnet |
-| `submission-strategist` | Submission strategist: journal selection, predatory-journal screening, submission checklist, suggested reviewers, decision-letter triage | `submission/` | sonnet |
-| `example-curator` | Example curator: knows every worked example and what a complete results package contains; checks a planned package against it | checklist in the project's `docs/` | sonnet |
-| `visualization-specialist` | Visualization specialist: the right chart for each question, standard designs (volcano, dot plot, box plot, heat map), numbers under every chart | chart specifications and code for the results page | sonnet |
-| `interface-designer` | Interface designer: layout, navigation, wording and usability of the interactive results page | page structure and text | sonnet |
-| `mechanism-illustrator` | Mechanism illustrator: draws the working model as a clickable cartoon whose every element links to data and a citation | hand-written SVG and its link table | sonnet |
-
+| `reproducibility-engineer` | Reproducibility engineer: clean-environment rerun, version pinning, code release, data deposition | `docs/reproducibility-report.md` | opus |
+| `submission-strategist` | Submission strategist: journal selection, predatory-journal screening, submission checklist, suggested reviewers, decision-letter triage | `submission/` | opus |
+| `example-curator` | Example curator: knows every worked example and what a complete results package contains; checks a planned package against it | checklist in the project's `docs/` | opus |
+| `visualization-specialist` | Visualization specialist: the right chart for each question, standard designs (volcano, dot plot, box plot, heat map), numbers under every chart | chart specifications and code for the results page | opus |
+| `interface-designer` | Interface designer: layout, navigation, wording and usability of the interactive results page | page structure and text | opus |
+| `mechanism-illustrator` | Mechanism illustrator: draws the working model as a clickable cartoon whose every element links to data and a citation | hand-written SVG and its link table | opus |
 Agents hand work to each other through **project files** rather than by talking to each other, so every step leaves an auditable record. Shared files (`PROJECT.md`, the lab notebook, `RESULTS-SUMMARY.md`, `config/config.yaml`) are written only by the main session. Agents running in parallel each write their own files (`results/summary/aim-N.md`, `config/aim-N.yaml`, `refs/partial/`), so they cannot overwrite each other.
 
 The biostatistician and the peer reviewer read in two passes. First they form a judgement from the tables and code alone; only then do they read the analyst's narrative. This limits anchoring on the story.
@@ -167,7 +166,8 @@ The team uses ten tested procedures plus three skills added in 0.9.0 — `genese
 
 ## Customisation
 
-- **Models / effort**: edit `model:` in `agents/<name>.md` (`sonnet` / `opus` / `haiku` / `inherit` / a full model ID); you can add `effort: high`. Keep a strong model for the auditors (`biostatistician`, `peer-reviewer`).
+- **Models**: every member ships with `model: opus`, a floor that holds whatever model your conversation is on — a conversation left on a small model does not pull the team down with it. When your conversation runs on a model above Opus, the orchestrator starts the members on that model instead. At the start of a project the orchestrator tells you the three model configurations (full strength, the default; balanced; economy) and asks which you want — see `/team`, rule 1e. In Claude Code you can also set `CLAUDE_CODE_SUBAGENT_MODEL` with `CLAUDE_CODE_SUBAGENT_MODEL_FORCE=1`, or edit `model:` in `agents/<name>.md` (`sonnet` / `opus` / `haiku` / `inherit` / a full model ID) and add `effort: high`. Never put the auditors (`biostatistician`, `peer-reviewer`) or the analysts on a weaker model than the rest.
+- **Pace**: before work that needs more than one agent the orchestrator asks which pace you want — **quick result** (one analyst, no audit, labelled "quick look — not audited"), **standard** (one audit round; open points become known limitations) or **rigorous** (the full gated chain) — with an elapsed-time estimate for each; see `/team`, rule 1f. At every pace the first results are shown as soon as they exist.
 - **Lab conventions**: edit `skills/new-project/assets/project-template/CLAUDE.md`; every new project picks them up.
 - **Method defaults**:
   - `agents/charlene-analyst.md` holds the lead analyst's practices.
@@ -193,7 +193,7 @@ The team uses ten tested procedures plus three skills added in 0.9.0 — `genese
 
 ## Notes
 
-- **Cost**: `/paper-pipeline` calls many agents in turn (some on opus), so a full project can use a substantial number of tokens. Running step by step and using `--stop-after` keeps spending under control.
+- **Cost**: `/paper-pipeline` calls many agents in turn, all on Opus or better by default, so a full project can use a substantial number of tokens; the balanced and economy model configurations (`/team`, rule 1e) and the depth plans of `project-cost-estimate` reduce it.
 - **Network**: `literature-scout`, `study-designer` and `submission-strategist` need access to PubMed / Europe PMC / Crossref / journal websites.
 - **Not an author**: the team drafts, audits and reruns, but final responsibility for the study design, data-use authorisation (IRB / DUA), authorship and submission belongs to you (the PI). Spot-check every citation again before submitting.
 - **Runtime**: analysis scripts need R / Python and the relevant packages on your machine (`environment.yml` is a starting point). The team does not install system-level software for you.

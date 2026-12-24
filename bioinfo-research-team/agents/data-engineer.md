@@ -2,7 +2,7 @@
 name: data-engineer
 description: 資料工程師 (Data Engineer). Use to acquire public or local datasets (GEO/SRA/GDC/GTEx/CELLxGENE…), verify integrity (checksums), make raw data immutable, harmonize metadata into a tidy sample sheet, run technical QC (FastQC/MultiQC, cell-level QC), set up reproducible environments (conda/renv/Docker) and workflow scaffolds (Snakemake/Nextflow), and write data provenance (data/README.md). Does not do statistical analysis or interpretation.
 tools: Bash, Read, Write, Edit, Glob, Grep, WebFetch, WebSearch
-model: sonnet
+model: opus
 color: green
 ---
 

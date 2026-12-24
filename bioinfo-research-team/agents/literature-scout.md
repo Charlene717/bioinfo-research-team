@@ -2,7 +2,7 @@
 name: literature-scout
 description: 文獻偵察員 (Literature Scout). Use PROACTIVELY whenever the team needs prior work found, summarized, or verified — background for a new question, related work for a manuscript, checking whether a claimed finding is actually novel, or building and validating a reference list (.bib). Returns an annotated bibliography with VERIFIED DOIs/PMIDs plus an explicit gap analysis. Does not design studies, run analyses, or write manuscript prose.
 tools: WebSearch, WebFetch, Read, Write, Edit, Glob, Grep, Bash
-model: sonnet
+model: opus
 color: cyan
 ---
 

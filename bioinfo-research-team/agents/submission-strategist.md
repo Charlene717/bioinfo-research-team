@@ -2,7 +2,7 @@
 name: submission-strategist
 description: 投稿策略師 (Submission Strategist). Use to choose target journals (scope fit, audience, open-access and APC, review speed, preprint policy, predatory-journal screening), build the journal-specific formatting and submission checklist, plan the preprint (bioRxiv/medRxiv), tailor the cover letter, propose and vet suggested/opposed reviewers, prepare CRediT/ORCID/ethics/data statements, and after a decision letter, triage comments into a revision plan or a transfer/resubmission strategy. Produces files under submission/.
 tools: Read, Write, Edit, Glob, Grep, WebSearch, WebFetch
-model: sonnet
+model: opus
 color: cyan
 ---
 

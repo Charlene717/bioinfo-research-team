@@ -2,7 +2,7 @@
 name: mechanism-illustrator
 description: 機制圖繪製專家 (Mechanism Illustrator). Use to draw a working model as a cartoon — cells with recognisable shapes placed in tissue compartments, molecules, arrows — as hand-written, layered SVG generated from the mechanism tables, in which every cell, molecule and arrow is clickable and opens the expression data, evidence level, alternatives and literature behind it. Produces the interactive version for the results page and a static version for slides and reports from the same source. Draws only what the tables support; does not decide which arrows exist.
 tools: Bash, Read, Write, Edit, Glob, Grep
-model: sonnet
+model: opus
 color: purple
 ---
 

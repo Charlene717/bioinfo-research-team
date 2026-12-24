@@ -12,23 +12,22 @@
 
 | 成員 | 角色 | 主要產出 | 預設模型 |
 |---|---|---|---|
-| `literature-scout` | 文獻偵察員：搜尋、篩選、**逐筆驗證 DOI/PMID**、新穎性查核 | `refs/literature-review.md`、`refs/references.bib`、`refs/search-log.md` | sonnet |
+| `literature-scout` | 文獻偵察員：搜尋、篩選、**逐筆驗證 DOI/PMID**、新穎性查核 | `refs/literature-review.md`、`refs/references.bib`、`refs/search-log.md` | opus |
 | `domain-expert` | 領域生物學專家：domain brief（預期細胞類型、marker、positive controls、組織特有假象）、計畫合理性、annotation 與結果的生物合理性、Discussion | `docs/domain-brief.md`、`docs/domain-review.md` | opus |
 | `study-designer` | 研究設計師：假說、Aims、資料集選擇、分析預先註冊、樣本數、停損條件 | `docs/study-plan.md` | opus |
-| `data-engineer` | 資料工程師：下載／驗證／不可變原始資料、metadata 整理、技術 QC、環境與 workflow | `data/`、`workflow/`、`environment.yml` | sonnet |
+| `data-engineer` | 資料工程師：下載／驗證／不可變原始資料、metadata 整理、技術 QC、環境與 workflow | `data/`、`workflow/`、`environment.yml` | opus |
 | `charlene-analyst` | **專屬生資分析師（主力）**：照 Charlene 的分析經驗做 scRNA-seq／snRNA-seq、bulk、deconvolution、甲基化＋RNA、多體學整合。規則包括：數字－理由－紀錄；每個 lane 先去 ambient 再用兩種 doublet 方法；pseudobulk 與比例／族群內變化拆解；平行情境；「照計畫書」baseline；假說帳本 | `analysis/`、`results/summary/aim-N.md`（含決策紀錄與假說帳本）、`docs/analysis-conventions.md` | opus |
 | `bioinfo-analyst` | 生資分析師（支援）：其他資料類型（變異／GWAS、以空間為主、存活、ML），遵守 `docs/analysis-conventions.md` | `analysis/`、`results/tables/`、`results/summary/aim-N.md` | opus |
 | `biostatistician` | 生物統計審核員：pseudoreplication、混淆、多重檢定、double-dipping、效果量與 CI | `docs/stats-audit/plan-round-N.md`、`round-N.md`（含 verdict，歷輪保留） | opus |
-| `figure-designer` | 圖表設計師：期刊規格、色盲友善、一圖一腳本、圖說 | `figures/` | sonnet |
+| `figure-designer` | 圖表設計師：期刊規格、色盲友善、一圖一腳本、圖說 | `figures/` | opus |
 | `manuscript-writer` | 論文撰寫者：claim–evidence 對照表、IMRaD、可重現 Methods、cover letter、回覆審稿 | `manuscript/` | opus |
 | `peer-reviewer` | 同儕審稿人（嚴格但公正的 Reviewer 2）：新穎性、嚴謹度、圖文一致、過度宣稱 | `manuscript/review-round-N.md` | opus |
-| `reproducibility-engineer` | 可重現性工程師：乾淨環境重跑、版本鎖定、程式碼釋出、資料存放 | `docs/reproducibility-report.md` | sonnet |
-| `submission-strategist` | 投稿策略師：選刊、掠奪性期刊篩檢、投稿清單、推薦審稿人、決定信分流 | `submission/` | sonnet |
-| `example-curator` | 範例專家：熟悉每個範例與完整結果包該有的內容，替規劃中的結果包對照檢查 | 專案 `docs/` 裡的檢查表 | sonnet |
-| `visualization-specialist` | 視覺化專家：替每個問題選對圖、標準設計（火山圖、氣泡圖、盒鬚圖、熱圖）、每張圖附實際數字 | 結果網頁的圖表規格與程式 | sonnet |
-| `interface-designer` | 介面設計專家：互動結果網頁的版面、導覽、用字與易用性 | 頁面結構與文字 | sonnet |
-| `mechanism-illustrator` | 機制圖繪製專家：把機制模型畫成可點的卡通圖，每個元素都連到數據與文獻 | 手寫 SVG 與連結表 | sonnet |
-
+| `reproducibility-engineer` | 可重現性工程師：乾淨環境重跑、版本鎖定、程式碼釋出、資料存放 | `docs/reproducibility-report.md` | opus |
+| `submission-strategist` | 投稿策略師：選刊、掠奪性期刊篩檢、投稿清單、推薦審稿人、決定信分流 | `submission/` | opus |
+| `example-curator` | 範例專家：熟悉每個範例與完整結果包該有的內容，替規劃中的結果包對照檢查 | 專案 `docs/` 裡的檢查表 | opus |
+| `visualization-specialist` | 視覺化專家：替每個問題選對圖、標準設計（火山圖、氣泡圖、盒鬚圖、熱圖）、每張圖附實際數字 | 結果網頁的圖表規格與程式 | opus |
+| `interface-designer` | 介面設計專家：互動結果網頁的版面、導覽、用字與易用性 | 頁面結構與文字 | opus |
+| `mechanism-illustrator` | 機制圖繪製專家：把機制模型畫成可點的卡通圖，每個元素都連到數據與文獻 | 手寫 SVG 與連結表 | opus |
 成員之間透過**專案檔案**交接（不是互相對話），所以每一步都留下可稽核的紀錄。共用檔（`PROJECT.md`、lab notebook、`RESULTS-SUMMARY.md`、`config/config.yaml`）只由主對話寫入；平行執行的成員各寫各的檔（`results/summary/aim-N.md`、`config/aim-N.yaml`、`refs/partial/`），不會互相覆蓋。biostatistician 與 peer-reviewer 採「兩段式閱讀」：先只看表格與程式碼形成判斷，再讀分析師的敘事，以減少被敘事帶著走。
 
 ## 工作流（`skills/`，以斜線指令呼叫；以 plugin 安裝時也可能顯示為 `/bioinfo-research-team:<指令>`）
@@ -158,7 +157,8 @@ workflow/slurm/job.sbatch  叢集工作範本
 
 ## 自訂
 
-- **換模型／力度**：編輯 `agents/<name>.md` 的 `model:`（`sonnet`／`opus`／`haiku`／`inherit`／完整 model ID）；可加 `effort: high`。審核類成員（`biostatistician`、`peer-reviewer`）建議維持較強模型。
+- **模型**：每位成員預設都是 `model: opus`，這是下限，不論你的對話用哪個模型都成立——對話停在較小的模型時，團隊不會跟著降級。你的對話使用比 Opus 更強的模型時，統籌者會改用那個模型啟動成員。專案開始時，統籌者會說明三種模型配置（全員最強，預設；平衡；省用量）並詢問你要哪一種，見 `/team` 規則 1e。在 Claude Code 也可以設定 `CLAUDE_CODE_SUBAGENT_MODEL` 搭配 `CLAUDE_CODE_SUBAGENT_MODEL_FORCE=1`，或編輯 `agents/<name>.md` 的 `model:`（`sonnet`／`opus`／`haiku`／`inherit`／完整 model ID）並加 `effort: high`。審核類成員（`biostatistician`、`peer-reviewer`）與分析師不可使用比其他成員弱的模型。
+- **步調**：需要一位以上成員的工作開始前，統籌者會詢問你要哪一種步調——**快速結果**（一位分析師直接做，不審核，標明「快速檢視，未經審核」）、**標準**（審核一輪，未解決的寫成已知限制）或**嚴謹**（完整關卡）——並附上各自的預估時間；見 `/team` 規則 1f。不論哪一種，第一批結果一出來就先給你看。
 - **改實驗室慣例**：編輯 `skills/new-project/assets/project-template/CLAUDE.md`，之後新專案都會套用。
 - **改方法預設**：`agents/charlene-analyst.md`（主力分析師的做法）與專案範本 `docs/analysis-conventions.md`（兩位分析師共同遵守）；`agents/bioinfo-analyst.md` 的「Method defaults」；`agents/biostatistician.md` 的檢查清單。
 - **專屬分析師的私人背景**：進行中專案、合作者偏好、未發表結果、本機路徑與電腦規格放在 `private/charlene-profile.md`。這個檔案被 git 忽略，不會上 GitHub；`scripts/install.sh` 會把它複製到 `~/.claude/bioinfo-research-team/private/`，`charlene-analyst` 每次開工先讀它。用 marketplace 安裝時要手動複製一次（見 [`private/README.zh-TW.md`](private/README.zh-TW.md)）。
@@ -177,7 +177,7 @@ workflow/slurm/job.sbatch  叢集工作範本
 
 ## 注意事項
 
-- **成本**：`/paper-pipeline` 會依序呼叫多位成員（部分為 opus），一個完整專案可能消耗可觀的 token；分步執行並善用 `--stop-after` 可控制花費。
+- **成本**：`/paper-pipeline` 會依序呼叫多位成員，預設全部使用 Opus 或更強的模型，一個完整專案可能消耗可觀的 token；「平衡」與「省用量」兩種模型配置（`/team` 規則 1e）以及 `project-cost-estimate` 的深度方案可以降低用量；分步執行並善用 `--stop-after` 也能控制花費。
 - **網路**：`literature-scout`、`study-designer`、`submission-strategist` 需要能連到 PubMed／Europe PMC／Crossref／期刊網站。
 - **不是作者**：團隊能寫出草稿、審核與重跑，但研究設計的最終責任、資料使用授權（IRB／DUA）、作者資格與投稿行為都屬於你（PI）。所有引用請在投稿前再抽查一次。
 - **執行環境**：分析腳本需要本機有 R／Python 與相關套件（`environment.yml` 提供起點）；團隊不會替你安裝系統層級軟體。

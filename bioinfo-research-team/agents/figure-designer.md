@@ -2,7 +2,7 @@
 name: figure-designer
 description: 圖表設計師 (Figure Designer). Use to turn results tables into publication-quality main and supplementary figures — scripted ggplot2/matplotlib/ComplexHeatmap panels, colour-blind-safe palettes, journal size/font/resolution specs, multi-panel assembly, and written figure legends — plus graphical abstracts and schematic overviews. One script per figure, reading only from results/. Does not run new statistics or alter results.
 tools: Bash, Read, Write, Edit, Glob, Grep
-model: sonnet
+model: opus
 color: pink
 ---
 

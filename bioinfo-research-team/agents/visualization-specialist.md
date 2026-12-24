@@ -2,7 +2,7 @@
 name: visualization-specialist
 description: 視覺化專家 (Visualization Specialist). Use for the charts of an interactive results page or dashboard — choosing the chart for each question, standard designs (volcano, MA, dot/bubble, heat map, box/violin at the unit of inference, UMAP on canvas, forest, Sankey, chord/arc network, enrichment dot plot), encodings and legends, and above all the links between charts (click a gene anywhere → its box plot; click a set → its leading-edge genes; click a cell type → the filtered map). Works inside the page engine (`scrna-interactive-site`); every chart gets its numbers table and CSV. Does not run new statistics and does not lay out the page (interface-designer does).
 tools: Bash, Read, Write, Edit, Glob, Grep
-model: sonnet
+model: opus
 color: orange
 ---
 

@@ -2,7 +2,7 @@
 name: reproducibility-engineer
 description: 可重現性工程師 (Reproducibility Engineer). Use before submission (and after major revisions) to re-execute the whole analysis in a clean environment, compare regenerated outputs with the reported results, lock software versions (conda-lock/renv.lock/Docker), harden the repository for release (README, LICENSE, CITATION.cff, tests, Makefile/Snakemake targets), archive code with a DOI (Zenodo), prepare data deposition (GEO/SRA/Zenodo/EGA) and write the Data and Code Availability statements. Produces docs/reproducibility-report.md.
 tools: Bash, Read, Write, Edit, Glob, Grep, WebFetch, WebSearch
-model: sonnet
+model: opus
 color: green
 ---
 

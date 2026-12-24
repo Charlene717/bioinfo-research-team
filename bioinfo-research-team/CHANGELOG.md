@@ -2,6 +2,13 @@
 
 **English** | [繁體中文](CHANGELOG.zh-TW.md)
 
+## 0.9.1 — 2026-12-24
+
+- Pace (team rule 1f): the user chooses quick result / standard / rigorous before multi-agent work, with an elapsed-time estimate for each; results are shown as soon as they exist, wording-only changes do not re-enter the full chain, and the orchestrator stops to ask when the time estimate is exceeded by half.
+- Models: every agent now ships with `model: opus` (9 of 16 were pinned to `sonnet`), a floor that does not depend on the conversation's model. New team rule 1e: the default configuration is full strength (Opus, or the conversation's model when that is stronger); the orchestrator explains the three configurations (full strength; balanced; economy), asks once per project, records the choice, applies it per launch, and never downgrades silently.
+- Team rule 12b: the orchestrator never goes quiet — when work stops it says so and asks what comes next with a choice question, and every report ends with what is still running.
+- Docs: the Claude account copy is an uploaded plugin and is updated with a `.plugin` file, independently of GitHub.
+
 ## 0.9.0 — 2026-12-23
 
 - New skill `project-cost-estimate` and team rules 1c–1d: the orchestrator sizes each request (lightweight path vs. full gated chain), offers quick / standard / full plans with token ranges and trimmable items before delegating, logs usage, stops to ask on overrun, and caps audit–revise loops at two rounds. Includes a table mapping the five collaboration patterns (routing, parallel, evaluate-iterate, relay, dynamic orchestration) to the team.
